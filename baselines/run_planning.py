@@ -4,6 +4,10 @@ Highlights the Economic Planning Horizon challenge for search algorithms.
 """
 import argparse
 import time
+import os
+import sys
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from env.pr_env import PuertoRicoEnv
 from benchmark.metrics_collector import BenchmarkMetricsCollector

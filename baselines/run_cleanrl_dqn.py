@@ -6,13 +6,16 @@ import argparse
 import os
 import time
 
+import sys
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
 import torch
 import torch.nn as nn
 import torch.optim as optim
 import numpy as np
 
 from env.pr_env import PuertoRicoEnv
-from env.wrappers import CleanRLAECWrapper
+from env.wrappers import CleanRLAECWrapper, PBRSWrapper
 from benchmark.metrics_collector import BenchmarkMetricsCollector
 
 def parse_args():
@@ -20,6 +23,7 @@ def parse_args():
     parser.add_argument("--exp-name", type=str, default="dqn_baseline")
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--total-timesteps", type=int, default=50000)
+    parser.add_argument("--use-pbrs", action="store_true", help="Use Potential-Based Reward Shaping")
     return parser.parse_args()
 
 class QNetwork(nn.Module):
@@ -44,6 +48,9 @@ if __name__ == "__main__":
 
     # Setup Environment
     base_env = PuertoRicoEnv(num_players=3, random_seed_mode=True)
+    if args.use_pbrs:
+        base_env = PBRSWrapper(base_env)
+        
     env = CleanRLAECWrapper(base_env)
     
     obs_dim = env.observation_space(env.possible_agents[0])["observation"].shape[0]
