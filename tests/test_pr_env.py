@@ -41,8 +41,8 @@ class TestPuertoRicoAECEnv(unittest.TestCase):
 
 
 class TestAutoSkip(unittest.TestCase):
-    def test_hacienda_auto_use(self):
-        """Test that Hacienda is automatically used when conditions are met."""
+    def test_hacienda_optional(self):
+        """Test that Hacienda is optional (in mask, but not auto-executed)."""
         env = PuertoRicoEnv(num_players=3)
         env.reset()
         game = env.game
@@ -61,20 +61,14 @@ class TestAutoSkip(unittest.TestCase):
         game.players_taken_action = 0
         game._hacienda_used = False
         
-        # Get valid actions - Hacienda action (105) should NOT be in mask
+        # Get valid actions - Hacienda action (105) SHOULD be in mask
         mask = env.valid_action_mask()
-        self.assertFalse(mask[105], "Hacienda action should not be in mask (auto-used)")
+        self.assertTrue(mask[105], "Hacienda action should be available in mask")
         
-        # The auto-action should trigger Hacienda draw
-        # We simulate by calling _execute_auto_actions
-        initial_island_count = len(p.island_board)
+        # The auto-action should NOT trigger Hacienda draw
         auto_executed = env._execute_auto_actions()
         
-        self.assertTrue(auto_executed, "Hacienda should be auto-executed")
-        self.assertEqual(len(p.island_board), initial_island_count + 1, "Should have drawn 1 plantation")
-        self.assertTrue(game._hacienda_used, "Hacienda flag should be set")
-        
-        print("Hacienda auto-use test passed!")
+        self.assertFalse(auto_executed, "Hacienda should NOT be auto-executed")
 
     def test_pass_only_auto_skip(self):
         """Test that pass-only situations are auto-skipped."""

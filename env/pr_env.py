@@ -6,22 +6,17 @@ import numpy as np
 from env.engine import PuertoRicoGame
 from configs.constants import Phase, Role, Good, TileType, BuildingType, BUILDING_DATA, MayorStrategy, VP_CHIPS_SETUP, COLONIST_SUPPLY_SETUP
 
-# Discount factor for potential-based reward shaping (must match PPO gamma)
-SHAPING_GAMMA = 0.99
-
+# Sparse rewards for benchmark
 class PuertoRicoEnv(AECEnv):
     metadata = {'render.modes': ['human'], 'name': 'puerto_rico_v0'}
 
     def __init__(self, num_players: int = 4, max_game_steps: int = 2000,
-                 w_ship: float = 1.0, w_bldg: float = 1.0, w_doub: float = 1.0,
-                 use_pbrs: bool = True):
+                 random_seed_mode: bool = True, fixed_seed: int = 42):
         super(PuertoRicoEnv, self).__init__()
         self.num_players = num_players
         self.max_game_steps = max_game_steps
-        self.w_ship = w_ship
-        self.w_bldg = w_bldg
-        self.w_doub = w_doub
-        self.use_pbrs = use_pbrs  # PBRS 활성화 여부
+        self.random_seed_mode = random_seed_mode
+        self.fixed_seed = fixed_seed
         self.game = None
         
         self.possible_agents = [f"player_{i}" for i in range(self.num_players)]
@@ -49,7 +44,6 @@ class PuertoRicoEnv(AECEnv):
         # 140-162: Mayor - Place colonist on City by BuildingType (140+BuildingType.value)
         # 93-97:   Craftsman - Privilege good selection (Good 0~4)
         # 106-110: Captain Store Warehouse (Good 0~4)
-        # 2026/04/18 CODE REVIEW : where is Captain Store Large Warehouse, Small Warehouse?
         # 111-199: (Reserved for future use)
         return spaces.Discrete(200)
 
@@ -126,11 +120,12 @@ class PuertoRicoEnv(AECEnv):
         return spaces.Dict(obs_space)
 
     def reset(self, seed=None, options=None):
-        if seed is not None:
-            # Note: We should ideally pass seed to the engine, but for now we'll rely on global random
+        # Apply strict seed control for Stochastic Uncertainty experiments
+        final_seed = seed if self.random_seed_mode else self.fixed_seed
+        if final_seed is not None:
             import random
-            random.seed(seed)
-            np.random.seed(seed)
+            random.seed(final_seed)
+            np.random.seed(final_seed)
             
         self.agents = self.possible_agents[:]
         self.rewards = {agent: 0.0 for agent in self.agents}
@@ -138,6 +133,11 @@ class PuertoRicoEnv(AECEnv):
         self.terminations = {agent: False for agent in self.agents}
         self.truncations = {agent: False for agent in self.agents}
         self.infos = {agent: {} for agent in self.agents}
+        
+        self.episode_metrics = {
+            "role_selections": {r.name: 0 for r in Role},
+            "resource_contention_events": 0,
+        }
 
         self.game = PuertoRicoGame(self.num_players)
         self.game.start_game()
@@ -146,11 +146,6 @@ class PuertoRicoEnv(AECEnv):
         # Determine starting player based on engine
         self._agent_selector = agent_selector(self.agents)
         self.agent_selection = f"player_{self.game.current_player_idx}"
-        
-        # Initialize potential tracking for reward shaping
-        self._prev_potentials = {
-            f"player_{i}": self._compute_potential(i) for i in range(self.num_players)
-        }
         
         # Populate initial info
         for agent in self.agents:
@@ -186,19 +181,7 @@ class PuertoRicoEnv(AECEnv):
         p = self.game.players[player_idx]
         phase = self.game.current_phase
         
-        # 1. Hacienda auto-use in Settler phase
-        if phase == Phase.SETTLER:
-            can_hacienda = (
-                p.is_building_occupied(BuildingType.HACIENDA) and 
-                self.game.plantation_stack and 
-                not getattr(self.game, '_hacienda_used', False) and
-                p.empty_island_spaces > 0
-            )
-            if can_hacienda:
-                self.game.action_hacienda_draw(player_idx)
-                return True
-        
-        # 2. Check for pass-only or single-choice situations
+        # 1. Check for pass-only or single-choice situations
         mask = self.valid_action_mask()
         valid_actions = np.where(mask == 1)[0]
         
@@ -270,7 +253,6 @@ class PuertoRicoEnv(AECEnv):
             return
 
         agent = self.agent_selection
-        # AEC bookkeeping: reset this agent's running return before applying current-step rewards.
         self._cumulative_rewards[agent] = 0.0
         self._clear_rewards()
         player_idx = self.agent_name_mapping[agent]
@@ -278,7 +260,9 @@ class PuertoRicoEnv(AECEnv):
         
         try:
             if 0 <= action <= 7:
-                self.game.select_role(player_idx, Role(action))
+                role = Role(action)
+                self.episode_metrics["role_selections"][role.name] += 1
+                self.game.select_role(player_idx, role)
                 
             elif 8 <= action <= 14:
                 # Settler Phase (No Hacienda)
@@ -331,6 +315,10 @@ class PuertoRicoEnv(AECEnv):
                 g_type = Good(action - 106)
                 self.game.action_captain_store_warehouse(player_idx, g_type)
                 
+            elif action == 105:
+                # Hacienda draw
+                self.game.action_hacienda_draw(player_idx)
+                
             elif 120 <= action <= 125:
                 # Mayor Placement (Island) by TileType
                 target_type = TileType(action - 120)
@@ -359,10 +347,6 @@ class PuertoRicoEnv(AECEnv):
                 # Craftsman Privilege
                 g_type = Good(action - 93)
                 self.game.action_craftsman(player_idx, privilege_good=g_type)
-                
-            elif action == 105:
-                # Hacienda Draw (face-down tile)
-                self.game.action_hacienda_draw(player_idx)
                             
         except ValueError as e:
             # Invalid action penalty (reduced to -10 to avoid value function distortion)
@@ -391,7 +375,7 @@ class PuertoRicoEnv(AECEnv):
                 self.infos[a]["final_scores"] = final_scores
 
         elif self._game_step_count >= self.max_game_steps:
-            # Truncation: game took too long (e.g. infinite loops or very slow play)
+            # Truncation: game took too long
             truncated = True
             all_rewards = self._calculate_all_rewards()
             for idx, r in enumerate(all_rewards):
@@ -405,34 +389,16 @@ class PuertoRicoEnv(AECEnv):
                 self.infos[a]["truncated"] = True
 
         else:
-            # Dense reward shaping: acting player gets PBRS formula (γ * Φ(s') - Φ(s))
-            # PBRS가 비활성화된 경우 중간 보상 없이 0을 반환
-            if self.use_pbrs:
-                acting_idx = player_idx
-                new_potential = self._compute_potential(acting_idx)
-                old_potential = self._prev_potentials[f"player_{acting_idx}"]
-                shaping_reward = (SHAPING_GAMMA * new_potential) - old_potential
-                self.rewards[f"player_{acting_idx}"] = shaping_reward * getattr(self, 'shaping_weight', 1.0)
-
-                # Update potentials for all players (state may have changed globally)
-                for i in range(self.num_players):
-                    a_name = f"player_{i}"
-                    self._prev_potentials[a_name] = self._compute_potential(i)
-                    if i != acting_idx:
-                        self.rewards[a_name] = 0.0
-                    self.infos[a_name] = self._get_info()
-            else:
-                # PBRS 비활성화 시: 모든 플레이어에게 0 보상 (종료 시에만 보상)
-                for i in range(self.num_players):
-                    a_name = f"player_{i}"
-                    self.rewards[a_name] = 0.0
-                    self.infos[a_name] = self._get_info()
+            for i in range(self.num_players):
+                a_name = f"player_{i}"
+                self.rewards[a_name] = 0.0
+                self.infos[a_name] = self._get_info()
                 # Expose phase ID as int for hierarchical agent routing
                 self.infos[a_name]["current_phase_id"] = int(
                     self.game.current_phase if self.game.current_phase is not None else 9
                 )
 
-        # Execute auto-actions (pass-only, forced captain, hacienda, etc.)
+        # Execute auto-actions (pass-only, forced captain, etc.)
         while not all(self.terminations.values()) and not all(self.truncations.values()):
             if not self._execute_auto_actions():
                 break
@@ -463,8 +429,6 @@ class PuertoRicoEnv(AECEnv):
         elif self.game.current_phase == Phase.CAPTAIN_STORE:
             self.game.action_captain_store_pass(player_idx)
         elif self.game.current_phase == Phase.MAYOR:
-            # Mayor strategy selection doesn't use Pass action.
-            # All 3 strategies are always valid.
             raise ValueError("Cannot pass in Mayor phase - must select a strategy.")
         elif self.game.current_phase == Phase.CRAFTSMAN:
             self.game.action_craftsman(player_idx, privilege_good=None)
@@ -475,10 +439,9 @@ class PuertoRicoEnv(AECEnv):
         game = self.game
 
         # ═══════════════════════════════════════════════════════════════════════
-        # Global State — semantic encoding (no raw categorical ordinals)
+        # Global State
         # ═══════════════════════════════════════════════════════════════════════
 
-        # Cargo ships: one-hot good type (6 classes: 5 goods + none), load, space
         cargo_ships_good_onehot = np.zeros(18, dtype=np.float32)
         cargo_ships_load = np.zeros(3, dtype=np.float32)
         cargo_ships_space = np.zeros(3, dtype=np.float32)
@@ -492,13 +455,11 @@ class PuertoRicoEnv(AECEnv):
             cargo_ships_load[i] = float(ship.current_load)
             cargo_ships_space[i] = float(ship.capacity - ship.current_load)
 
-        # Trading house: binary per good type + fill count
         trading_house_has_good = np.zeros(5, dtype=np.float32)
         for g in game.trading_house:
             trading_house_has_good[g.value] = 1.0
         trading_house_count = np.array([len(game.trading_house)], dtype=np.float32)
 
-        # Role doubloons and availability
         role_doubloons = np.zeros(8, dtype=np.float32)
         roles_available = np.zeros(8, dtype=np.int8)
         for i in range(8):
@@ -509,13 +470,11 @@ class PuertoRicoEnv(AECEnv):
             except ValueError:
                 pass
 
-        # Face-up plantations: count per tile type (eliminates slot-order dependency)
         face_up_plantation_counts = np.zeros(6, dtype=np.float32)
         for t in game.face_up_plantations:
             if t != TileType.EMPTY:
                 face_up_plantation_counts[t.value] += 1.0
 
-        # Current phase: one-hot (10 classes, index 9 = None/INIT)
         current_phase_onehot = np.zeros(10, dtype=np.float32)
         phase_idx = int(game.current_phase) if game.current_phase is not None else 9
         current_phase_onehot[phase_idx] = 1.0
@@ -540,14 +499,10 @@ class PuertoRicoEnv(AECEnv):
             "vp_chips": np.array([game.vp_chips], dtype=np.float32),
         }
 
-        # ═══════════════════════════════════════════════════════════════════════
-        # Player States — type-based encoding (no slot-position ordinals)
-        # ═══════════════════════════════════════════════════════════════════════
         players_obs = {}
         for i in range(self.num_players):
             p = game.players[i]
 
-            # Island tiles: count + occupied count per tile type (not per-slot)
             island_tile_count = np.zeros(6, dtype=np.float32)
             island_tile_occupied = np.zeros(6, dtype=np.float32)
             for t in p.island_board:
@@ -557,7 +512,6 @@ class PuertoRicoEnv(AECEnv):
                     if t.is_occupied:
                         island_tile_occupied[idx] += 1.0
 
-            # Buildings: binary ownership + colonist count per BuildingType
             has_building = np.zeros(23, dtype=np.float32)
             building_colonists = np.zeros(23, dtype=np.float32)
             for b in p.city_board:
@@ -588,17 +542,14 @@ class PuertoRicoEnv(AECEnv):
 
     def _get_info(self):
         info = {"current_phase": self.game.current_phase.name if self.game.current_phase else "INIT"}
+        info["episode_metrics_live"] = getattr(self, 'episode_metrics', {})
         if getattr(self, 'game', None) and self.game.check_game_end():
             info["final_scores"] = self.game.get_scores()
-            if hasattr(self, '_final_rewards'):
-                info["player_rewards"] = self._final_rewards
+            info["episode_metrics"] = getattr(self, 'episode_metrics', {})
         return info
 
     def _compute_production_capacity(self, p) -> np.ndarray:
-        """Compute per-good production capacity: min(occupied_plantations, building_capacity)."""
         capacity = np.zeros(5, dtype=np.float32)
-
-        # Occupied plantation count per good
         plan_cnt = {g: 0 for g in Good}
         for t in p.island_board:
             if t.is_occupied:
@@ -608,7 +559,6 @@ class PuertoRicoEnv(AECEnv):
                 elif t.tile_type == TileType.SUGAR_PLANTATION:   plan_cnt[Good.SUGAR] += 1
                 elif t.tile_type == TileType.INDIGO_PLANTATION:  plan_cnt[Good.INDIGO] += 1
 
-        # Building capacity per good (colonists in matching production buildings)
         bldg_cap = {g: 0 for g in Good}
         for b in p.city_board:
             bt = b.building_type
@@ -621,7 +571,6 @@ class PuertoRicoEnv(AECEnv):
             elif bt == BuildingType.COFFEE_ROASTER:
                 bldg_cap[Good.COFFEE] += b.colonists
 
-        # Production = min(plantations, building_cap); Corn needs no building
         capacity[Good.COFFEE]  = min(plan_cnt[Good.COFFEE],  bldg_cap[Good.COFFEE])
         capacity[Good.TOBACCO] = min(plan_cnt[Good.TOBACCO], bldg_cap[Good.TOBACCO])
         capacity[Good.CORN]    = plan_cnt[Good.CORN]
@@ -630,7 +579,6 @@ class PuertoRicoEnv(AECEnv):
         return capacity
 
     def _compute_game_progress(self) -> float:
-        """Estimate game progress as 0-1 scalar (VP depletion, city fill, colonist depletion)."""
         game = self.game
         initial_vp = VP_CHIPS_SETUP.get(self.num_players, 75)
         vp_prog = max(0.0, (initial_vp - game.vp_chips)) / initial_vp
@@ -751,7 +699,15 @@ class PuertoRicoEnv(AECEnv):
                 
         elif phase == Phase.SETTLER:
             mask[15] = True # Pass
-            # Note: Hacienda (action 105) is now auto-used, so not included in mask
+            
+            can_hacienda = (
+                p.is_building_occupied(BuildingType.HACIENDA) and 
+                self.game.plantation_stack and 
+                not getattr(self.game, '_hacienda_used', False) and
+                p.empty_island_spaces > 0
+            )
+            if can_hacienda:
+                mask[105] = True
             
             if p.empty_island_spaces > 0:
                 for tile in game.face_up_plantations:
