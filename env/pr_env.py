@@ -373,6 +373,7 @@ class PuertoRicoEnv(AECEnv):
             final_scores = self.game.get_scores()
             for a in self.agents:
                 self.infos[a]["final_scores"] = final_scores
+                self.infos[a]["episode_metrics"] = self.episode_metrics
 
         elif self._game_step_count >= self.max_game_steps:
             # Truncation: game took too long
@@ -387,6 +388,7 @@ class PuertoRicoEnv(AECEnv):
             for a in self.agents:
                 self.infos[a]["final_scores"] = final_scores
                 self.infos[a]["truncated"] = True
+                self.infos[a]["episode_metrics"] = self.episode_metrics
 
         else:
             for i in range(self.num_players):
@@ -412,6 +414,7 @@ class PuertoRicoEnv(AECEnv):
                 final_scores = self.game.get_scores()
                 for a in self.agents:
                     self.infos[a]["final_scores"] = final_scores
+                    self.infos[a]["episode_metrics"] = getattr(self, 'episode_metrics', {})
                 break
 
         self.agent_selection = f"player_{self.game.current_player_idx}"
