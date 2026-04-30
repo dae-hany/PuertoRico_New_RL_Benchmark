@@ -158,7 +158,7 @@ class PuertoRicoEnv(AECEnv):
         # If it's not their turn, technically their mask is all 0.
         # But commonly we just return the full obs dictionary.
         agent_idx = self.agent_name_mapping[agent]
-        if agent_idx == self.game.current_player_idx and not (self.terminations[agent] or self.truncations[agent]):
+        if agent_idx == self.game.current_player_idx and not (self.terminations.get(agent, True) or self.truncations.get(agent, True)):
             mask = self.valid_action_mask().astype(np.int8)
         else:
             mask = np.zeros(200, dtype=np.int8)
@@ -246,8 +246,8 @@ class PuertoRicoEnv(AECEnv):
 
     def step(self, action):
         if (
-            self.terminations[self.agent_selection]
-            or self.truncations[self.agent_selection]
+            self.terminations.get(self.agent_selection, True)
+            or self.truncations.get(self.agent_selection, True)
         ):
             self._was_dead_step(action)
             return
