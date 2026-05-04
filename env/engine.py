@@ -85,6 +85,8 @@ class PuertoRicoGame:
         # Discarded plantations
         self.plantation_discard: List[TileType] = []
 
+        self.contention_events = 0
+
         self._setup_players()
 
     def _init_plantation_stack(self) -> List[TileType]:
@@ -453,6 +455,9 @@ class PuertoRicoGame:
             
             kinds_produced = []
             for g in Good:
+                if production[g] > self.goods_supply[g]:
+                    self.contention_events += (production[g] - self.goods_supply[g])
+                    
                 amount = min(production[g], self.goods_supply[g])
                 if amount > 0:
                     p.add_good(g, amount)
@@ -516,6 +521,14 @@ class PuertoRicoGame:
                 
             # Process sale
             from configs.constants import GOOD_PRICES
+            
+            # Check for forced down-sell contention
+            for g, count in p.goods.items():
+                if count > 0 and GOOD_PRICES[g] > GOOD_PRICES[sell_good]:
+                    if g in self.trading_house and not has_office:
+                        self.contention_events += 1
+                        break
+            
             price = GOOD_PRICES[sell_good]
             
             if has_privilege:
@@ -529,6 +542,22 @@ class PuertoRicoGame:
             p.add_doubloons(price)
             self.trading_house.append(sell_good)
             
+        else:
+            p = self.players[player_idx]
+            if sum(p.goods.values()) > 0:
+                if len(self.trading_house) >= 4:
+                    self.contention_events += 1
+                else:
+                    has_office = p.is_building_occupied(BuildingType.OFFICE)
+                    blocked = True
+                    for g, count in p.goods.items():
+                        if count > 0:
+                            if not (g in self.trading_house and not has_office):
+                                blocked = False
+                                break
+                    if blocked:
+                        self.contention_events += 1
+
         self._advance_phase_turn()
 
     def action_hacienda_draw(self, player_idx: int):
@@ -853,6 +882,7 @@ class PuertoRicoGame:
                 
             discard = p.goods[g] - keep
             if discard > 0:
+                self.contention_events += discard
                 p.remove_good(g, discard)
                 self.goods_supply[g] += discard
                 

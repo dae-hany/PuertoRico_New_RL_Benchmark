@@ -359,6 +359,7 @@ class PuertoRicoEnv(AECEnv):
             return
 
         self._game_step_count += 1
+        self.episode_metrics["resource_contention_events"] = getattr(self.game, 'contention_events', 0)
         done = self.game.check_game_end()
         truncated = False
 
