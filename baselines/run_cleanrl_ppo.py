@@ -1,13 +1,13 @@
 """
 CleanRL-style PPO Baseline for Puerto Rico RL Benchmark.
-Demonstrates On-policy Stability Analysis in a multi-agent environment with Action Drafting.
+Refactored to use highly efficient torch.multiprocessing with Shared Memory (Zero-copy IPC).
+Utilizes 38 CPU cores for massive data collection (114 simultaneous trajectories).
 """
 import argparse
 import os
 import random
 import time
 import sys
-from collections import defaultdict
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
@@ -15,28 +15,38 @@ import numpy as np
 import torch
 import torch.nn as nn
 import torch.optim as optim
+import torch.multiprocessing as mp
 from torch.distributions.categorical import Categorical
 
 from env.pr_env import PuertoRicoEnv
-from env.wrappers import CleanRLAECWrapper, PBRSWrapper
+from env.wrappers import CleanRLAECWrapper
 from benchmark.metrics_collector import BenchmarkMetricsCollector
+
+NUM_PLAYERS = 3
+NUM_WORKERS = 38
+TOTAL_TRAJECTORIES = NUM_WORKERS * NUM_PLAYERS
+STEPS_PER_ENV = 512
+BATCH_SIZE = TOTAL_TRAJECTORIES * STEPS_PER_ENV
+MINIBATCH_SIZE = 4096
+UPDATE_EPOCHS = 4
+
+# Pipe command constants
+CMD_STEP = 0
+CMD_SET_WEIGHTS = 1
+CMD_CLOSE = 2
 
 def parse_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--exp-name", type=str, default="ppo_baseline")
+    parser.add_argument("--exp-name", type=str, default="ppo_mp_baseline")
     parser.add_argument("--seed", type=int, default=1)
-    parser.add_argument("--total-timesteps", type=int, default=50000)
+    parser.add_argument("--total-timesteps", type=int, default=1000000)
     parser.add_argument("--learning-rate", type=float, default=2.5e-4)
-    parser.add_argument("--num-steps", type=int, default=1024, help="Steps per agent per update")
-    parser.add_argument("--update-epochs", type=int, default=4)
-    parser.add_argument("--minibatch-size", type=int, default=256)
     parser.add_argument("--gamma", type=float, default=0.99)
     parser.add_argument("--gae-lambda", type=float, default=0.95)
     parser.add_argument("--clip-coef", type=float, default=0.2)
     parser.add_argument("--ent-coef", type=float, default=0.01)
     parser.add_argument("--vf-coef", type=float, default=0.5)
     parser.add_argument("--max-grad-norm", type=float, default=0.5)
-    parser.add_argument("--use-pbrs", action="store_true", help="Use Potential-Based Reward Shaping")
     return parser.parse_args()
 
 def layer_init(layer, std=np.sqrt(2), bias_const=0.0):
@@ -56,190 +66,261 @@ class Agent(nn.Module):
         self.actor = layer_init(nn.Linear(256, action_dim), std=0.01)
         self.critic = layer_init(nn.Linear(256, 1), std=1)
 
-    def get_value(self, x):
-        return self.critic(self.network(x))
-
     def get_action_and_value(self, x, mask, action=None):
         hidden = self.network(x)
         logits = self.actor(hidden)
-        
-        # Apply mask
         logits = logits + (mask - 1.0) * 1e8
-        
         probs = Categorical(logits=logits)
         if action is None:
             action = probs.sample()
         return action, probs.log_prob(action), probs.entropy(), self.critic(hidden)
 
-class RolloutBuffer:
-    def __init__(self, num_steps, obs_dim, device):
-        self.obs = torch.zeros((num_steps, obs_dim)).to(device)
-        self.masks = torch.zeros((num_steps, 200)).to(device)
-        self.actions = torch.zeros((num_steps,)).to(device)
-        self.logprobs = torch.zeros((num_steps,)).to(device)
-        self.rewards = torch.zeros((num_steps,)).to(device)
-        self.values = torch.zeros((num_steps,)).to(device)
-        self.dones = torch.zeros((num_steps,)).to(device)
-        self.ptr = 0
-        self.num_steps = num_steps
+def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action_dim):
+    """
+    Independent worker process running its own AEC environment.
+    All 3 players are controlled by the local learner agent (Pure Self-Play).
+    """
+    base_env = PuertoRicoEnv(num_players=NUM_PLAYERS, random_seed_mode=True)
+    env = CleanRLAECWrapper(base_env)
+    local_agent = Agent(obs_dim, action_dim)
+    local_agent.eval()
 
-    def insert_step(self, obs, mask, action, logprob, value):
-        if self.ptr < self.num_steps:
-            self.obs[self.ptr] = obs
-            self.masks[self.ptr] = mask
-            self.actions[self.ptr] = action
-            self.logprobs[self.ptr] = logprob
-            self.values[self.ptr] = value
+    s_obs, s_mask, s_act, s_logp, s_rew, s_done, s_val, s_next_val = shared_bufs
 
-    def insert_reward_done(self, reward, done):
-        if self.ptr < self.num_steps:
-            self.rewards[self.ptr] = reward
-            self.dones[self.ptr] = done
-            self.ptr += 1
+    env_initialized = False
+    agent_generator = None
+    agent_name = None
+    
+    while True:
+        cmd, data = conn.recv()
+
+        if cmd == CMD_SET_WEIGHTS:
+            local_agent.load_state_dict(data)
+            continue
+        elif cmd == CMD_CLOSE:
+            break
+        elif cmd == CMD_STEP:
+            if not env_initialized:
+                env.reset()
+                agent_generator = iter(env.agent_iter())
+                agent_name = None
+                env_initialized = True
+
+            step_idx_array = {b_id: 0 for b_id in buffer_indices}
+            traj_mapping = {i: buffer_indices[i] for i in range(NUM_PLAYERS)}
+            finished_buffers = 0
             
-    def is_full(self):
-        return self.ptr >= self.num_steps
+            collected_stats = []
 
-if __name__ == "__main__":
+            while True:
+                # Advance to next agent turn
+                if agent_name is None:
+                    try:
+                        agent_name = next(agent_generator)
+                    except StopIteration:
+                        env.reset()
+                        agent_generator = iter(env.agent_iter())
+                        agent_name = next(agent_generator)
+
+                obs, reward, termination, truncation, info = env.last()
+                p_idx = int(agent_name.split("_")[1])
+                b_idx = traj_mapping[p_idx]
+                s_idx = step_idx_array[b_idx]
+
+                if termination or truncation:
+                    if "episode_metrics" in info and p_idx == 0:
+                        collected_stats.append(info["episode_metrics"])
+                        
+                    if s_idx <= STEPS_PER_ENV:
+                        if s_idx > 0:
+                            s_rew[b_idx, s_idx - 1] = reward
+                            s_done[b_idx, s_idx - 1] = 1.0
+                        if s_idx == STEPS_PER_ENV:
+                            s_next_val[b_idx] = 0.0
+                            finished_buffers += 1
+                            step_idx_array[b_idx] = STEPS_PER_ENV + 1
+                            if finished_buffers == len(buffer_indices):
+                                conn.send({"stats": collected_stats})
+                                break
+                    env.step(None)
+                    agent_name = None
+                    continue
+
+                if s_idx <= STEPS_PER_ENV:
+                    if s_idx > 0:
+                        s_rew[b_idx, s_idx - 1] = reward
+                        s_done[b_idx, s_idx - 1] = 0.0
+
+                    flat_obs = obs["observation"]
+                    mask = obs["action_mask"]
+                    obs_t = torch.as_tensor(flat_obs, dtype=torch.float32).unsqueeze(0)
+                    mask_t = torch.as_tensor(mask, dtype=torch.float32).unsqueeze(0)
+
+                    if s_idx == STEPS_PER_ENV:
+                        with torch.no_grad():
+                            _, _, _, val = local_agent.get_action_and_value(obs_t, mask_t)
+                        s_next_val[b_idx] = val.item()
+                        finished_buffers += 1
+                        step_idx_array[b_idx] = STEPS_PER_ENV + 1
+                        if finished_buffers == len(buffer_indices):
+                            conn.send({"stats": collected_stats})
+                            break
+                            
+                        # Step forward to unblock other agents
+                        with torch.no_grad():
+                            action, _, _, _ = local_agent.get_action_and_value(obs_t, mask_t)
+                        env.step(action.item())
+                        agent_name = None
+                        continue
+
+                    # Normal collection step
+                    with torch.no_grad():
+                        action, logp, _, val = local_agent.get_action_and_value(obs_t, mask_t)
+
+                    s_obs[b_idx, s_idx] = torch.from_numpy(flat_obs)
+                    s_mask[b_idx, s_idx] = torch.from_numpy(mask)
+                    s_act[b_idx, s_idx] = action.item()
+                    s_logp[b_idx, s_idx] = logp.item()
+                    s_val[b_idx, s_idx] = val.item()
+
+                    env.step(action.item())
+                    agent_name = None
+                    step_idx_array[b_idx] += 1
+
+def train():
     args = parse_args()
-    run_name = f"{args.exp_name}_{args.seed}_{int(time.time())}"
+    
+    try:
+        mp.set_start_method('spawn', force=True)
+    except RuntimeError:
+        pass
+
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    run_name = f"{args.exp_name}_{args.seed}_{int(time.time())}"
+    collector = BenchmarkMetricsCollector(run_name)
 
     random.seed(args.seed)
     np.random.seed(args.seed)
     torch.manual_seed(args.seed)
-    
-    # Setup Environment
-    base_env = PuertoRicoEnv(num_players=3, random_seed_mode=False, fixed_seed=args.seed)
-    if args.use_pbrs:
-        base_env = PBRSWrapper(base_env)
-    env = CleanRLAECWrapper(base_env)
-    
-    obs_dim = env.observation_space(env.possible_agents[0])["observation"].shape[0]
-    action_dim = env.action_space(env.possible_agents[0]).n
-    
+
+    temp_base_env = PuertoRicoEnv(num_players=NUM_PLAYERS)
+    temp_env = CleanRLAECWrapper(temp_base_env)
+    obs_dim = temp_env.observation_space(temp_env.possible_agents[0])["observation"].shape[0]
+    action_dim = temp_env.action_space(temp_env.possible_agents[0]).n
+    del temp_env
+    del temp_base_env
+
+    # Shared Memory Buffers
+    shared_bufs = (
+        torch.zeros((TOTAL_TRAJECTORIES, STEPS_PER_ENV, obs_dim)).share_memory_(),
+        torch.zeros((TOTAL_TRAJECTORIES, STEPS_PER_ENV, action_dim)).share_memory_(),
+        torch.zeros((TOTAL_TRAJECTORIES, STEPS_PER_ENV)).share_memory_(),
+        torch.zeros((TOTAL_TRAJECTORIES, STEPS_PER_ENV)).share_memory_(),
+        torch.zeros((TOTAL_TRAJECTORIES, STEPS_PER_ENV)).share_memory_(),
+        torch.zeros((TOTAL_TRAJECTORIES, STEPS_PER_ENV)).share_memory_(),
+        torch.zeros((TOTAL_TRAJECTORIES, STEPS_PER_ENV)).share_memory_(),
+        torch.zeros(TOTAL_TRAJECTORIES).share_memory_(),
+    )
+
     agent = Agent(obs_dim, action_dim).to(device)
     optimizer = optim.Adam(agent.parameters(), lr=args.learning_rate, eps=1e-5)
-    
-    collector = BenchmarkMetricsCollector(run_name)
-    
-    # Per-agent buffers
-    buffers = {a: RolloutBuffer(args.num_steps, obs_dim, device) for a in env.possible_agents}
-    pending_transition = {a: False for a in env.possible_agents}
-    
+
+    processes, conns = [], []
+    for i in range(NUM_WORKERS):
+        parent_conn, child_conn = mp.Pipe()
+        b_idx_list = [i * 3, i * 3 + 1, i * 3 + 2]
+        p = mp.Process(target=rollout_worker, args=(i, b_idx_list, child_conn, shared_bufs, obs_dim, action_dim))
+        p.start()
+        processes.append(p)
+        conns.append(parent_conn)
+
     global_step = 0
-    env.reset(seed=args.seed)
-    episode_length = 0
-    
-    print(f"Starting PPO training on {device}...")
-    
-    while global_step < args.total_timesteps:
-        # Check if any buffer is full to trigger update
-        if any(buffers[a].is_full() for a in env.possible_agents):
-            b_obs_list, b_masks_list, b_actions_list, b_logprobs_list = [], [], [], []
-            b_returns_list, b_advantages_list = [], []
+    total_updates = args.total_timesteps // BATCH_SIZE
+    train_start = time.time()
+
+    print(f"Starting Multi-processed PPO on {device} with {NUM_WORKERS} workers ({TOTAL_TRAJECTORIES} envs)...")
+
+    try:
+        for update in range(1, total_updates + 1):
+            # LR Annealing
+            frac = 1.0 - (update - 1.0) / total_updates
+            lrnow = frac * args.learning_rate
+            optimizer.param_groups[0]["lr"] = lrnow
+
+            # Broadcast weights
+            shared_weights = {k: v.cpu() for k, v in agent.state_dict().items()}
+            for conn in conns:
+                conn.send((CMD_SET_WEIGHTS, shared_weights))
+                conn.send((CMD_STEP, None))
+
+            # Wait for all workers to finish collecting
+            results = [conn.recv() for conn in conns]
             
-            for a in env.possible_agents:
-                buf = buffers[a]
-                if buf.ptr == 0: continue
-                
-                with torch.no_grad():
-                    advantages = torch.zeros(buf.ptr).to(device)
-                    lastgaelam = 0
-                    for t in reversed(range(buf.ptr)):
-                        if t == buf.ptr - 1:
-                            nextnonterminal = 1.0 - buf.dones[t]
-                            nextvalues = 0.0 # Bootstrapping approximation for simplicity
-                        else:
-                            nextnonterminal = 1.0 - buf.dones[t]
-                            nextvalues = buf.values[t + 1]
-                        delta = buf.rewards[t] + args.gamma * nextvalues * nextnonterminal - buf.values[t]
-                        advantages[t] = lastgaelam = delta + args.gamma * args.gae_lambda * nextnonterminal * lastgaelam
-                    returns = advantages + buf.values[:buf.ptr]
-                
-                b_obs_list.append(buf.obs[:buf.ptr])
-                b_masks_list.append(buf.masks[:buf.ptr])
-                b_actions_list.append(buf.actions[:buf.ptr])
-                b_logprobs_list.append(buf.logprobs[:buf.ptr])
-                b_returns_list.append(returns)
-                b_advantages_list.append(advantages)
-            
-            b_obs = torch.cat(b_obs_list)
-            b_masks = torch.cat(b_masks_list)
-            b_actions = torch.cat(b_actions_list)
-            b_logprobs = torch.cat(b_logprobs_list)
-            b_returns = torch.cat(b_returns_list)
-            b_advantages = torch.cat(b_advantages_list)
-            
-            # Optimize
-            b_inds = np.arange(len(b_obs))
-            for epoch in range(args.update_epochs):
+            # Log metrics
+            for res in results:
+                for stats in res["stats"]:
+                    if stats:
+                        # Dummy info dict to satisfy collector
+                        dummy_info = {"episode_metrics": stats}
+                        collector.add_episode_data(dummy_info, 1)
+
+            # Retrieve from shared memory
+            obs_b, mask_b, act_b, logp_b, rew_b, done_b, val_b, next_val_arr = [b.clone() for b in shared_bufs]
+
+            # GAE
+            advantages = torch.zeros_like(rew_b)
+            lastgaelam = 0
+            for t in reversed(range(STEPS_PER_ENV)):
+                nextnonterminal = 1.0 - done_b[:, t]
+                nextvalues = next_val_arr if t == STEPS_PER_ENV - 1 else val_b[:, t + 1]
+                delta = rew_b[:, t] + args.gamma * nextvalues * nextnonterminal - val_b[:, t]
+                advantages[:, t] = lastgaelam = delta + args.gamma * args.gae_lambda * nextnonterminal * lastgaelam
+            returns_b = advantages + val_b
+
+            obs_t = obs_b.reshape(-1, obs_dim).to(device)
+            mask_t = mask_b.reshape(-1, action_dim).to(device)
+            act_t = act_b.reshape(-1).to(device)
+            logp_t = logp_b.reshape(-1).to(device)
+            adv_t = advantages.reshape(-1).to(device)
+            ret_t = returns_b.reshape(-1).to(device)
+
+            b_inds = np.arange(BATCH_SIZE)
+            losses_pg, losses_v, losses_ent = [], [], []
+
+            for epoch in range(UPDATE_EPOCHS):
                 np.random.shuffle(b_inds)
-                for start in range(0, len(b_obs), args.minibatch_size):
-                    end = start + args.minibatch_size
-                    mb_inds = b_inds[start:end]
-                    
-                    _, newlogprob, entropy, newvalue = agent.get_action_and_value(
-                        b_obs[mb_inds], b_masks[mb_inds], b_actions[mb_inds]
-                    )
-                    logratio = newlogprob - b_logprobs[mb_inds]
-                    ratio = logratio.exp()
-                    
-                    mb_advantages = b_advantages[mb_inds]
-                    if len(mb_advantages) > 1:
-                        mb_advantages = (mb_advantages - mb_advantages.mean()) / (mb_advantages.std() + 1e-8)
-                    
-                    pg_loss1 = -mb_advantages * ratio
-                    pg_loss2 = -mb_advantages * torch.clamp(ratio, 1 - args.clip_coef, 1 + args.clip_coef)
-                    pg_loss = torch.max(pg_loss1, pg_loss2).mean()
-                    
-                    v_loss = 0.5 * ((newvalue.view(-1) - b_returns[mb_inds]) ** 2).mean()
-                    ent_loss = entropy.mean()
-                    
-                    loss = pg_loss - args.ent_coef * ent_loss + v_loss * args.vf_coef
-                    
+                for start in range(0, BATCH_SIZE, MINIBATCH_SIZE):
+                    end = start + MINIBATCH_SIZE
+                    mb = b_inds[start:end]
+
+                    _, newlogp, entropy, newval = agent.get_action_and_value(obs_t[mb], mask_t[mb], act_t[mb])
+                    ratio = (newlogp - logp_t[mb]).exp()
+                    mb_adv = (adv_t[mb] - adv_t[mb].mean()) / (adv_t[mb].std() + 1e-8)
+
+                    pg_loss = torch.max(-mb_adv * ratio, -mb_adv * torch.clamp(ratio, 1 - args.clip_coef, 1 + args.clip_coef)).mean()
+                    v_loss = 0.5 * ((newval.view(-1) - ret_t[mb]) ** 2).mean()
+                    loss = pg_loss - args.ent_coef * entropy.mean() + v_loss * args.vf_coef
+
                     optimizer.zero_grad()
                     loss.backward()
                     nn.utils.clip_grad_norm_(agent.parameters(), args.max_grad_norm)
                     optimizer.step()
 
-            # Reset buffers
-            for a in env.possible_agents:
-                buffers[a].ptr = 0
-                pending_transition[a] = False
+                    losses_pg.append(pg_loss.item())
+                    losses_v.append(v_loss.item())
+                    losses_ent.append(entropy.mean().item())
 
-        # --- ROLLOUT PHASE ---
-        agent_name = env.agent_selection
-        obs_dict, reward, termination, truncation, info = env.last()
-        done = termination or truncation
-        
-        # Assign reward and done to the pending transition of this agent
-        if pending_transition[agent_name]:
-            buffers[agent_name].insert_reward_done(reward, done)
-            pending_transition[agent_name] = False
-        
-        if done:
-            if all(env.terminations.values()) or all(env.truncations.values()):
-                collector.add_episode_data(info, episode_length)
-                episode_length = 0
-                env.reset()
-            else:
-                env.step(None)
-            continue
-            
-        episode_length += 1
-        
-        obs = torch.Tensor(obs_dict["observation"]).to(device)
-        mask = torch.Tensor(obs_dict["action_mask"]).to(device)
-        
-        with torch.no_grad():
-            action, logprob, _, value = agent.get_action_and_value(obs.unsqueeze(0), mask.unsqueeze(0))
-            
-        buffers[agent_name].insert_step(obs, mask, action.squeeze(), logprob.squeeze(), value.squeeze())
-        pending_transition[agent_name] = True
-        
-        env.step(action.item())
-        global_step += 1
+            global_step += BATCH_SIZE
+            elapsed = time.time() - train_start
+            fps = global_step / elapsed
+            print(f"Update {update}/{total_updates} | Step: {global_step} | FPS: {int(fps)} | Loss(P/V/E): {np.mean(losses_pg):.3f}/{np.mean(losses_v):.3f}/{np.mean(losses_ent):.3f}")
 
-    collector.save_report()
-    print("Training completed.")
+    finally:
+        collector.save_report()
+        for conn in conns:
+            conn.send((CMD_CLOSE, None))
+        for p in processes:
+            p.join()
+
+if __name__ == "__main__":
+    train()

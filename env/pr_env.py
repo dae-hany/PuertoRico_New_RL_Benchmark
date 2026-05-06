@@ -137,6 +137,12 @@ class PuertoRicoEnv(AECEnv):
         self.episode_metrics = {
             "role_selections": {r.name: 0 for r in Role},
             "resource_contention_events": 0,
+            "detailed_contention": {
+                "blocked_production": 0,
+                "blocked_trading": 0,
+                "wasted_goods": 0
+            },
+            "player_stats": {}
         }
 
         self.game = PuertoRicoGame(self.num_players)
@@ -359,12 +365,32 @@ class PuertoRicoEnv(AECEnv):
             return
 
         self._game_step_count += 1
-        self.episode_metrics["resource_contention_events"] = getattr(self.game, 'contention_events', 0)
+        # Update detailed contention
+        self.episode_metrics["detailed_contention"]["blocked_production"] = getattr(self.game, 'contention_blocked_production', 0)
+        self.episode_metrics["detailed_contention"]["blocked_trading"] = getattr(self.game, 'contention_blocked_trading', 0)
+        self.episode_metrics["detailed_contention"]["wasted_goods"] = getattr(self.game, 'contention_wasted_goods', 0)
+        self.episode_metrics["resource_contention_events"] = sum(self.episode_metrics["detailed_contention"].values())
         done = self.game.check_game_end()
         truncated = False
 
         if done:
             # Natural game end
+            
+            # Fetch scores
+            scores = self.game.get_scores()
+            for idx, p in enumerate(self.game.players):
+                agent_name = f"player_{idx}"
+                total_vp, tie_breaker, shipping_vp, building_vp, bonus_vp = scores[idx]
+                self.episode_metrics["player_stats"][agent_name] = {
+                    "total_vp": total_vp,
+                    "tie_breaker": tie_breaker,
+                    "shipping_vp": shipping_vp,
+                    "building_vp": building_vp,
+                    "bonus_vp": bonus_vp,
+                    "goods_produced": p.goods_produced,
+                    "doubloons_earned": p.doubloons_earned
+                }
+                
             all_rewards = self._calculate_all_rewards()
             for idx, r in enumerate(all_rewards):
                 agent_name = f"player_{idx}"
@@ -604,7 +630,7 @@ class PuertoRicoEnv(AECEnv):
         Dense shaping is handled separately via potentials in step().
         """
         scores = self.game.get_scores()
-        totals = [vp + tb * 0.0001 for vp, tb in scores]
+        totals = [total_vp + tb * 0.0001 for total_vp, tb, _, _, _ in scores]
         
         rewards = []
         for i in range(self.num_players):

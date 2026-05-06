@@ -9,6 +9,10 @@ class Player:
         self.vp_chips = 0
         self.unplaced_colonists = 0
         
+        # Trackers
+        self.goods_produced = 0
+        self.doubloons_earned = 0
+        
         # 12 Island Spaces
         self.island_board: List[IslandTile] = []
         
@@ -38,6 +42,7 @@ class Player:
 
     def add_doubloons(self, amount: int):
         self.doubloons += amount
+        self.doubloons_earned += amount
         
     def pay_doubloons(self, amount: int):
         if amount > self.doubloons:
@@ -49,6 +54,7 @@ class Player:
 
     def add_good(self, good: Good, amount: int = 1):
         self.goods[good] += amount
+        self.goods_produced += amount
 
     def remove_good(self, good: Good, amount: int = 1):
         if amount > self.goods[good]:

@@ -85,7 +85,9 @@ class PuertoRicoGame:
         # Discarded plantations
         self.plantation_discard: List[TileType] = []
 
-        self.contention_events = 0
+        self.contention_blocked_production = 0
+        self.contention_blocked_trading = 0
+        self.contention_wasted_goods = 0
 
         self._setup_players()
 
@@ -210,15 +212,18 @@ class PuertoRicoGame:
                 return True
         return False
 
-    def get_scores(self) -> List[Tuple[int, int]]:
-        """Calculates final scores for all players. Returns List of (VP, TieBreaker)."""
+    def get_scores(self) -> List[Tuple[int, int, int, int, int]]:
+        """Calculates final scores for all players. Returns List of (TotalVP, TieBreaker, ShippingVP, BuildingVP, BonusVP)."""
         scores = []
         for p in self.players:
-            score = p.vp_chips
+            shipping_vp = p.vp_chips
+            building_vp = 0
+            bonus_vp = 0
             
             # Base building VPs
             for b in p.city_board:
-                score += BUILDING_DATA[b.building_type][1]
+                if b.building_type != BuildingType.OCCUPIED_SPACE:
+                    building_vp += BUILDING_DATA[b.building_type][1]
                 
             # Large Building Bonuses (must be occupied)
             for b in p.city_board:
@@ -234,36 +239,37 @@ class PuertoRicoGame:
                             if produces_good:
                                 # Small vs Large production
                                 if other_b.building_type in (BuildingType.SMALL_INDIGO_PLANT, BuildingType.SMALL_SUGAR_MILL):
-                                    score += 1
+                                    bonus_vp += 1
                                 else:
-                                    score += 2
+                                    bonus_vp += 2
                                     
                     elif b_type == BuildingType.RESIDENCE:
                         # Depends on filled island spaces (plantations + quarries)
                         filled_island = len(p.island_board)
                         if filled_island <= 9:
-                            score += 4
+                            bonus_vp += 4
                         elif filled_island == 10:
-                            score += 5
+                            bonus_vp += 5
                         elif filled_island == 11:
-                            score += 6
+                            bonus_vp += 6
                         elif filled_island == 12:
-                            score += 7
+                            bonus_vp += 7
                             
                     elif b_type == BuildingType.FORTRESS:
                         total_col = p.total_colonists_owned
-                        score += total_col // 3
+                        bonus_vp += total_col // 3
                         
                     elif b_type == BuildingType.CUSTOMS_HOUSE:
-                        score += p.vp_chips // 4
+                        bonus_vp += p.vp_chips // 4
                         
                     elif b_type == BuildingType.CITY_HALL:
                         # 1 VP per violet building
                         violet_count = sum(1 for v_b in p.city_board if v_b.building_type != BuildingType.OCCUPIED_SPACE and BUILDING_DATA[v_b.building_type][5] is None)
-                        score += violet_count
+                        bonus_vp += violet_count
                         
+            total_vp = shipping_vp + building_vp + bonus_vp
             tie_breaker = p.doubloons + sum(p.goods.values())
-            scores.append((score, tie_breaker))
+            scores.append((total_vp, tie_breaker, shipping_vp, building_vp, bonus_vp))
         return scores
 
     def select_role(self, player_idx: int, role: Role):
@@ -456,7 +462,7 @@ class PuertoRicoGame:
             kinds_produced = []
             for g in Good:
                 if production[g] > self.goods_supply[g]:
-                    self.contention_events += (production[g] - self.goods_supply[g])
+                    self.contention_blocked_production += (production[g] - self.goods_supply[g])
                     
                 amount = min(production[g], self.goods_supply[g])
                 if amount > 0:
@@ -526,7 +532,7 @@ class PuertoRicoGame:
             for g, count in p.goods.items():
                 if count > 0 and GOOD_PRICES[g] > GOOD_PRICES[sell_good]:
                     if g in self.trading_house and not has_office:
-                        self.contention_events += 1
+                        self.contention_blocked_trading += 1
                         break
             
             price = GOOD_PRICES[sell_good]
@@ -546,7 +552,7 @@ class PuertoRicoGame:
             p = self.players[player_idx]
             if sum(p.goods.values()) > 0:
                 if len(self.trading_house) >= 4:
-                    self.contention_events += 1
+                    self.contention_blocked_trading += 1
                 else:
                     has_office = p.is_building_occupied(BuildingType.OFFICE)
                     blocked = True
@@ -556,7 +562,7 @@ class PuertoRicoGame:
                                 blocked = False
                                 break
                     if blocked:
-                        self.contention_events += 1
+                        self.contention_blocked_trading += 1
 
         self._advance_phase_turn()
 
@@ -882,7 +888,7 @@ class PuertoRicoGame:
                 
             discard = p.goods[g] - keep
             if discard > 0:
-                self.contention_events += discard
+                self.contention_wasted_goods += discard
                 p.remove_good(g, discard)
                 self.goods_supply[g] += discard
                 

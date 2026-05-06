@@ -1,6 +1,7 @@
 """
 CleanRL-style Double DQN Baseline for Puerto Rico RL Benchmark.
-Demonstrates Experience Obsolescence in Off-Policy learning.
+Refactored to use highly efficient torch.multiprocessing.
+Utilizes 38 CPU cores for massive asynchronous data collection.
 """
 import argparse
 import os
@@ -10,21 +11,31 @@ import sys
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
+import numpy as np
 import torch
 import torch.nn as nn
 import torch.optim as optim
-import torch.nn.functional as F
-import numpy as np
+import torch.multiprocessing as mp
 
 from env.pr_env import PuertoRicoEnv
-from env.wrappers import CleanRLAECWrapper, PBRSWrapper
+from env.wrappers import CleanRLAECWrapper
 from benchmark.metrics_collector import BenchmarkMetricsCollector
+
+NUM_PLAYERS = 3
+NUM_WORKERS = 38
+STEPS_PER_WORKER = 128  # Transitions collected per worker per iteration
+BATCH_ADDED_PER_ITER = NUM_WORKERS * STEPS_PER_WORKER
+
+# Pipe command constants
+CMD_STEP = 0
+CMD_SET_WEIGHTS = 1
+CMD_CLOSE = 2
 
 def parse_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--exp-name", type=str, default="dqn_baseline")
+    parser.add_argument("--exp-name", type=str, default="dqn_mp_baseline")
     parser.add_argument("--seed", type=int, default=1)
-    parser.add_argument("--total-timesteps", type=int, default=50000)
+    parser.add_argument("--total-timesteps", type=int, default=1000000)
     parser.add_argument("--learning-rate", type=float, default=2.5e-4)
     parser.add_argument("--buffer-size", type=int, default=100000)
     parser.add_argument("--gamma", type=float, default=0.99)
@@ -35,7 +46,6 @@ def parse_args():
     parser.add_argument("--exploration-fraction", type=float, default=0.5)
     parser.add_argument("--learning-starts", type=int, default=10000)
     parser.add_argument("--train-frequency", type=int, default=4)
-    parser.add_argument("--use-pbrs", action="store_true", help="Use Potential-Based Reward Shaping")
     return parser.parse_args()
 
 class QNetwork(nn.Module):
@@ -68,17 +78,40 @@ class ReplayBuffer:
         self.rewards = torch.zeros((capacity,), dtype=torch.float32).to(device)
         self.dones = torch.zeros((capacity,), dtype=torch.float32).to(device)
 
-    def add(self, obs, mask, action, reward, next_obs, next_mask, done):
-        self.obs[self.ptr] = obs
-        self.masks[self.ptr] = mask
-        self.actions[self.ptr] = action
-        self.rewards[self.ptr] = reward
-        self.next_obs[self.ptr] = next_obs
-        self.next_masks[self.ptr] = next_mask
-        self.dones[self.ptr] = done
-        
-        self.ptr = (self.ptr + 1) % self.capacity
-        self.size = min(self.size + 1, self.capacity)
+    def add_batch(self, obs, mask, action, reward, next_obs, next_mask, done):
+        batch_size = obs.shape[0]
+        if self.ptr + batch_size <= self.capacity:
+            self.obs[self.ptr:self.ptr+batch_size] = obs
+            self.masks[self.ptr:self.ptr+batch_size] = mask
+            self.actions[self.ptr:self.ptr+batch_size] = action
+            self.rewards[self.ptr:self.ptr+batch_size] = reward
+            self.next_obs[self.ptr:self.ptr+batch_size] = next_obs
+            self.next_masks[self.ptr:self.ptr+batch_size] = next_mask
+            self.dones[self.ptr:self.ptr+batch_size] = done
+            self.ptr = (self.ptr + batch_size) % self.capacity
+            self.size = min(self.size + batch_size, self.capacity)
+        else:
+            # Handle wrap-around
+            overflow = (self.ptr + batch_size) - self.capacity
+            remain = batch_size - overflow
+            self.obs[self.ptr:] = obs[:remain]
+            self.masks[self.ptr:] = mask[:remain]
+            self.actions[self.ptr:] = action[:remain]
+            self.rewards[self.ptr:] = reward[:remain]
+            self.next_obs[self.ptr:] = next_obs[:remain]
+            self.next_masks[self.ptr:] = next_mask[:remain]
+            self.dones[self.ptr:] = done[:remain]
+            
+            self.obs[:overflow] = obs[remain:]
+            self.masks[:overflow] = mask[remain:]
+            self.actions[:overflow] = action[remain:]
+            self.rewards[:overflow] = reward[remain:]
+            self.next_obs[:overflow] = next_obs[remain:]
+            self.next_masks[:overflow] = next_mask[remain:]
+            self.dones[:overflow] = done[remain:]
+            
+            self.ptr = overflow
+            self.size = self.capacity
 
     def sample(self, batch_size):
         idx = np.random.randint(0, self.size, size=batch_size)
@@ -96,109 +129,238 @@ def linear_schedule(start_e, end_e, duration, t):
     slope = (end_e - start_e) / duration
     return max(slope * t + start_e, end_e)
 
-if __name__ == "__main__":
+def rollout_worker(worker_id, conn, obs_dim, action_dim):
+    base_env = PuertoRicoEnv(num_players=NUM_PLAYERS, random_seed_mode=True)
+    env = CleanRLAECWrapper(base_env)
+    q_network = QNetwork(obs_dim, action_dim)
+    q_network.eval()
+    
+    epsilon = 1.0
+
+    # Local buffers
+    l_obs = np.zeros((STEPS_PER_WORKER, obs_dim), dtype=np.float32)
+    l_mask = np.zeros((STEPS_PER_WORKER, 200), dtype=np.float32)
+    l_act = np.zeros((STEPS_PER_WORKER,), dtype=np.int64)
+    l_rew = np.zeros((STEPS_PER_WORKER,), dtype=np.float32)
+    l_next_obs = np.zeros((STEPS_PER_WORKER, obs_dim), dtype=np.float32)
+    l_next_mask = np.zeros((STEPS_PER_WORKER, 200), dtype=np.float32)
+    l_done = np.zeros((STEPS_PER_WORKER,), dtype=np.float32)
+    
+    env_initialized = False
+    agent_generator = None
+    agent_name = None
+    pending_transitions = {}
+    
+    while True:
+        cmd, data = conn.recv()
+        
+        if cmd == CMD_SET_WEIGHTS:
+            state_dict, eps = data
+            q_network.load_state_dict(state_dict)
+            epsilon = eps
+            continue
+        elif cmd == CMD_CLOSE:
+            break
+        elif cmd == CMD_STEP:
+            if not env_initialized:
+                env.reset()
+                agent_generator = iter(env.agent_iter())
+                agent_name = None
+                env_initialized = True
+                
+            step_count = 0
+            collected_stats = []
+
+            while step_count < STEPS_PER_WORKER:
+                if agent_name is None:
+                    try:
+                        agent_name = next(agent_generator)
+                    except StopIteration:
+                        # Terminal state for pending transitions
+                        for a in pending_transitions:
+                            if pending_transitions[a] is not None:
+                                p_obs, p_mask, p_act = pending_transitions[a]
+                                l_obs[step_count] = p_obs
+                                l_mask[step_count] = p_mask
+                                l_act[step_count] = p_act
+                                l_rew[step_count] = env.rewards[a]
+                                l_next_obs[step_count] = np.zeros(obs_dim)
+                                l_next_mask[step_count] = np.zeros(200)
+                                l_done[step_count] = 1.0
+                                step_count += 1
+                                pending_transitions[a] = None
+                                if step_count >= STEPS_PER_WORKER:
+                                    break
+                                    
+                        env.reset()
+                        agent_generator = iter(env.agent_iter())
+                        agent_name = next(agent_generator)
+                        if step_count >= STEPS_PER_WORKER:
+                            break
+
+                obs, reward, termination, truncation, info = env.last()
+                done = termination or truncation
+                
+                if done:
+                    p_idx = int(agent_name.split("_")[1])
+                    if "episode_metrics" in info and p_idx == 0:
+                        collected_stats.append(info["episode_metrics"])
+                
+                # Resolve pending transition for this agent
+                if agent_name in pending_transitions and pending_transitions[agent_name] is not None:
+                    p_obs, p_mask, p_act = pending_transitions[agent_name]
+                    l_obs[step_count] = p_obs
+                    l_mask[step_count] = p_mask
+                    l_act[step_count] = p_act
+                    l_rew[step_count] = reward
+                    l_next_obs[step_count] = obs["observation"]
+                    l_next_mask[step_count] = obs["action_mask"]
+                    l_done[step_count] = float(done)
+                    step_count += 1
+                    pending_transitions[agent_name] = None
+                    
+                if step_count >= STEPS_PER_WORKER:
+                    # Current turn must be deferred
+                    break
+
+                if done:
+                    env.step(None)
+                    agent_name = None
+                    continue
+
+                flat_obs = obs["observation"]
+                mask = obs["action_mask"]
+                
+                # Epsilon-greedy
+                if random.random() < epsilon:
+                    valid_actions = np.where(mask == 1)[0]
+                    action = random.choice(valid_actions) if len(valid_actions) > 0 else 15
+                else:
+                    obs_t = torch.as_tensor(flat_obs, dtype=torch.float32).unsqueeze(0)
+                    mask_t = torch.as_tensor(mask, dtype=torch.float32).unsqueeze(0)
+                    with torch.no_grad():
+                        q_vals = q_network(obs_t, mask_t)
+                        action = torch.argmax(q_vals, dim=1).item()
+
+                pending_transitions[agent_name] = (flat_obs, mask, action)
+                env.step(action)
+                agent_name = None
+                
+            # Send collected batch back
+            conn.send({
+                "batch": (l_obs, l_mask, l_act, l_rew, l_next_obs, l_next_mask, l_done),
+                "stats": collected_stats
+            })
+
+def train():
     args = parse_args()
-    run_name = f"{args.exp_name}_{args.seed}_{int(time.time())}"
+    
+    try:
+        mp.set_start_method('spawn', force=True)
+    except RuntimeError:
+        pass
+
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    run_name = f"{args.exp_name}_{args.seed}_{int(time.time())}"
+    collector = BenchmarkMetricsCollector(run_name)
 
     random.seed(args.seed)
     np.random.seed(args.seed)
     torch.manual_seed(args.seed)
 
-    base_env = PuertoRicoEnv(num_players=3, random_seed_mode=False, fixed_seed=args.seed)
-    if args.use_pbrs:
-        base_env = PBRSWrapper(base_env)
-        
-    env = CleanRLAECWrapper(base_env)
-    
-    obs_dim = env.observation_space(env.possible_agents[0])["observation"].shape[0]
-    action_dim = env.action_space(env.possible_agents[0]).n
-    
+    temp_base_env = PuertoRicoEnv(num_players=NUM_PLAYERS)
+    temp_env = CleanRLAECWrapper(temp_base_env)
+    obs_dim = temp_env.observation_space(temp_env.possible_agents[0])["observation"].shape[0]
+    action_dim = temp_env.action_space(temp_env.possible_agents[0]).n
+    del temp_env
+    del temp_base_env
+
     q_network = QNetwork(obs_dim, action_dim).to(device)
     target_network = QNetwork(obs_dim, action_dim).to(device)
     target_network.load_state_dict(q_network.state_dict())
     
     optimizer = optim.Adam(q_network.parameters(), lr=args.learning_rate)
     rb = ReplayBuffer(args.buffer_size, obs_dim, device)
-    
-    collector = BenchmarkMetricsCollector(run_name)
-    
-    env.reset(seed=args.seed)
-    
-    global_step = 0
-    episode_length = 0
-    
-    # Store previous state/action for each agent to form complete transitions
-    # Dict format: agent -> (obs, mask, action)
-    pending_transitions = {}
-    
-    print(f"Starting Double DQN training on {device}...")
-    
-    while global_step < args.total_timesteps:
-        agent_name = env.agent_selection
-        obs_dict, reward, termination, truncation, info = env.last()
-        done = termination or truncation
-        
-        obs = torch.Tensor(obs_dict["observation"]).to(device)
-        mask = torch.Tensor(obs_dict["action_mask"]).to(device)
-        
-        # If this agent has a pending transition, complete it and add to replay buffer
-        if agent_name in pending_transitions:
-            p_obs, p_mask, p_action = pending_transitions[agent_name]
-            rb.add(p_obs, p_mask, p_action, reward, obs, mask, done)
-            del pending_transitions[agent_name]
-            
-        if done:
-            if all(env.terminations.values()) or all(env.truncations.values()):
-                collector.add_episode_data(info, episode_length)
-                episode_length = 0
-                env.reset()
-            else:
-                env.step(None)
-            continue
-            
-        episode_length += 1
-        
-        # Epsilon-greedy action selection
-        epsilon = linear_schedule(args.start_e, args.end_e, args.exploration_fraction * args.total_timesteps, global_step)
-        if random.random() < epsilon:
-            valid_actions = np.where(obs_dict["action_mask"] == 1)[0]
-            action = int(np.random.choice(valid_actions)) if len(valid_actions) > 0 else 15
-        else:
-            with torch.no_grad():
-                q_values = q_network(obs.unsqueeze(0), mask.unsqueeze(0))
-                action = torch.argmax(q_values, dim=1).item()
-                
-        # Save pending transition
-        pending_transitions[agent_name] = (obs, mask, action)
-        
-        env.step(action)
-        
-        # Training logic
-        if global_step > args.learning_starts and global_step % args.train_frequency == 0:
-            b_obs, b_masks, b_actions, b_rewards, b_next_obs, b_next_masks, b_dones = rb.sample(args.batch_size)
-            
-            with torch.no_grad():
-                # Double DQN logic
-                next_online_q = q_network(b_next_obs, b_next_masks)
-                next_actions = torch.argmax(next_online_q, dim=1)
-                
-                next_target_q = target_network(b_next_obs, b_next_masks)
-                max_next_q = next_target_q.gather(1, next_actions.unsqueeze(1)).squeeze(1)
-                
-                target_q = b_rewards + args.gamma * max_next_q * (1 - b_dones)
-                
-            current_q = q_network(b_obs, b_masks).gather(1, b_actions.unsqueeze(1)).squeeze(1)
-            loss = F.mse_loss(current_q, target_q)
-            
-            optimizer.zero_grad()
-            loss.backward()
-            optimizer.step()
-            
-        if global_step % args.target_network_frequency == 0:
-            target_network.load_state_dict(q_network.state_dict())
-            
-        global_step += 1
 
-    collector.save_report()
-    print("Training completed.")
+    processes, conns = [], []
+    for i in range(NUM_WORKERS):
+        parent_conn, child_conn = mp.Pipe()
+        p = mp.Process(target=rollout_worker, args=(i, child_conn, obs_dim, action_dim))
+        p.start()
+        processes.append(p)
+        conns.append(parent_conn)
+
+    global_step = 0
+    train_start = time.time()
+    
+    # Pre-calculate schedule duration
+    schedule_duration = args.total_timesteps * args.exploration_fraction
+
+    print(f"Starting Multi-processed DQN on {device} with {NUM_WORKERS} workers...")
+
+    try:
+        while global_step < args.total_timesteps:
+            epsilon = linear_schedule(args.start_e, args.end_e, schedule_duration, global_step)
+            
+            # Broadcast weights and epsilon
+            shared_weights = {k: v.cpu() for k, v in q_network.state_dict().items()}
+            for conn in conns:
+                conn.send((CMD_SET_WEIGHTS, (shared_weights, epsilon)))
+                conn.send((CMD_STEP, None))
+
+            # Receive transitions
+            results = [conn.recv() for conn in conns]
+            
+            for res in results:
+                b_obs, b_mask, b_act, b_rew, b_nobs, b_nmask, b_done = res["batch"]
+                rb.add_batch(
+                    torch.from_numpy(b_obs).to(device),
+                    torch.from_numpy(b_mask).to(device),
+                    torch.from_numpy(b_act).to(device),
+                    torch.from_numpy(b_rew).to(device),
+                    torch.from_numpy(b_nobs).to(device),
+                    torch.from_numpy(b_nmask).to(device),
+                    torch.from_numpy(b_done).to(device)
+                )
+                for stats in res["stats"]:
+                    if stats:
+                        collector.add_episode_data({"episode_metrics": stats}, 1)
+                        
+            global_step += BATCH_ADDED_PER_ITER
+            
+            # Training Phase
+            if global_step > args.learning_starts:
+                num_updates = BATCH_ADDED_PER_ITER // args.train_frequency
+                losses = []
+                for _ in range(num_updates):
+                    obs_b, masks_b, actions_b, rewards_b, next_obs_b, next_masks_b, dones_b = rb.sample(args.batch_size)
+                    
+                    with torch.no_grad():
+                        target_max, _ = target_network(next_obs_b, next_masks_b).max(dim=1)
+                        td_target = rewards_b + args.gamma * target_max * (1 - dones_b)
+                        
+                    old_val = q_network(obs_b, masks_b).gather(1, actions_b.unsqueeze(1)).squeeze(1)
+                    loss = nn.functional.mse_loss(td_target, old_val)
+                    
+                    optimizer.zero_grad()
+                    loss.backward()
+                    optimizer.step()
+                    losses.append(loss.item())
+                    
+                # Update target network
+                if global_step % args.target_network_frequency < BATCH_ADDED_PER_ITER:
+                    target_network.load_state_dict(q_network.state_dict())
+                    
+                elapsed = time.time() - train_start
+                fps = global_step / elapsed
+                print(f"Step: {global_step}/{args.total_timesteps} | FPS: {int(fps)} | Eps: {epsilon:.3f} | Loss: {np.mean(losses):.4f}")
+
+    finally:
+        collector.save_report()
+        for conn in conns:
+            conn.send((CMD_CLOSE, None))
+        for p in processes:
+            p.join()
+
+if __name__ == "__main__":
+    train()
