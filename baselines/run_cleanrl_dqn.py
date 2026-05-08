@@ -39,13 +39,13 @@ def parse_args():
     parser.add_argument("--learning-rate", type=float, default=2.5e-4)
     parser.add_argument("--buffer-size", type=int, default=100000)
     parser.add_argument("--gamma", type=float, default=0.99)
-    parser.add_argument("--target-network-frequency", type=int, default=1000)
-    parser.add_argument("--batch-size", type=int, default=128)
+    parser.add_argument("--target-network-frequency", type=int, default=5000)
+    parser.add_argument("--batch-size", type=int, default=512)
     parser.add_argument("--start-e", type=float, default=1.0)
     parser.add_argument("--end-e", type=float, default=0.05)
     parser.add_argument("--exploration-fraction", type=float, default=0.5)
     parser.add_argument("--learning-starts", type=int, default=10000)
-    parser.add_argument("--train-frequency", type=int, default=4)
+    parser.add_argument("--train-frequency", type=int, default=16)
     return parser.parse_args()
 
 class QNetwork(nn.Module):
@@ -114,7 +114,7 @@ class ReplayBuffer:
             self.size = self.capacity
 
     def sample(self, batch_size):
-        idx = np.random.randint(0, self.size, size=batch_size)
+        idx = torch.randint(0, self.size, (batch_size,), device=self.device)
         return (
             self.obs[idx],
             self.masks[idx],
@@ -353,7 +353,7 @@ def train():
                     losses.append(loss.item())
                     
                 # Update target network
-                if global_step % args.target_network_frequency < BATCH_ADDED_PER_ITER:
+                if (global_step // args.target_network_frequency) > ((global_step - BATCH_ADDED_PER_ITER) // args.target_network_frequency):
                     target_network.load_state_dict(q_network.state_dict())
                     
                 elapsed = time.time() - train_start
