@@ -409,6 +409,21 @@ class PuertoRicoEnv(AECEnv):
         elif self._game_step_count >= self.max_game_steps:
             # Truncation: game took too long
             truncated = True
+            
+            scores = self.game.get_scores()
+            for idx, p in enumerate(self.game.players):
+                agent_name = f"player_{idx}"
+                total_vp, tie_breaker, shipping_vp, building_vp, bonus_vp = scores[idx]
+                self.episode_metrics["player_stats"][agent_name] = {
+                    "total_vp": total_vp,
+                    "tie_breaker": tie_breaker,
+                    "shipping_vp": shipping_vp,
+                    "building_vp": building_vp,
+                    "bonus_vp": bonus_vp,
+                    "goods_produced": p.goods_produced,
+                    "doubloons_earned": p.doubloons_earned
+                }
+
             all_rewards = self._calculate_all_rewards()
             for idx, r in enumerate(all_rewards):
                 agent_name = f"player_{idx}"
@@ -437,6 +452,20 @@ class PuertoRicoEnv(AECEnv):
                 break
             # Check game end after each auto-action
             if self.game.check_game_end():
+                scores = self.game.get_scores()
+                for idx, p in enumerate(self.game.players):
+                    agent_name = f"player_{idx}"
+                    total_vp, tie_breaker, shipping_vp, building_vp, bonus_vp = scores[idx]
+                    self.episode_metrics["player_stats"][agent_name] = {
+                        "total_vp": total_vp,
+                        "tie_breaker": tie_breaker,
+                        "shipping_vp": shipping_vp,
+                        "building_vp": building_vp,
+                        "bonus_vp": bonus_vp,
+                        "goods_produced": p.goods_produced,
+                        "doubloons_earned": p.doubloons_earned
+                    }
+
                 all_rewards = self._calculate_all_rewards()
                 for idx, r in enumerate(all_rewards):
                     agent_name = f"player_{idx}"
