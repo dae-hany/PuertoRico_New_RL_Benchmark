@@ -26,8 +26,8 @@ def get_latest_report(agent_prefix):
         return json.load(f)
 
 mcts_data = get_latest_report("mcts_baseline")
-ppo_data = get_latest_report("ppo_baseline")
-dqn_data = get_latest_report("dqn_baseline")
+ppo_data = get_latest_report("ppo_mp_baseline")
+dqn_data = get_latest_report("dqn_mp_baseline")
 
 data = {
     "MCTS (Planning)": mcts_data,
@@ -73,7 +73,7 @@ for agent, d in data.items():
 df_cont = pd.DataFrame(contention_data)
 
 plt.figure(figsize=(8, 6))
-sns.barplot(data=df_cont, x="Agent", y="Avg Contention", palette=["#2ecc71", "#3498db", "#e74c3c"])
+sns.barplot(data=df_cont, x="Agent", y="Avg Contention", hue="Agent", palette=["#2ecc71", "#3498db", "#e74c3c"], legend=False)
 plt.title("Resource Scarcity: Indirect Interference (Contention)", fontsize=16, pad=20)
 plt.ylabel("Avg Contention Events / Episode")
 plt.xlabel("")
@@ -88,7 +88,7 @@ perf_data = []
 for agent, d in data.items():
     ep_len = d["avg_episode_length"]
     # get max score among players
-    max_score = max(d["agent_performance"][p]["avg_score"] for p in ["player_0", "player_1", "player_2"])
+    max_score = max(d["agent_performance"][p]["avg_total_vp"] for p in ["player_0", "player_1", "player_2"])
     perf_data.append({"Agent": agent, "Avg Episode Length": ep_len, "Max Player Score": max_score})
 
 df_perf = pd.DataFrame(perf_data)
