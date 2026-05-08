@@ -11,12 +11,14 @@ class PuertoRicoEnv(AECEnv):
     metadata = {'render.modes': ['human'], 'name': 'puerto_rico_v0'}
 
     def __init__(self, num_players: int = 4, max_game_steps: int = 2000,
-                 random_seed_mode: bool = True, fixed_seed: int = 42):
+                 random_seed_mode: bool = True, fixed_seed: int = 42,
+                 doubloon_per_round: int = 1):
         super(PuertoRicoEnv, self).__init__()
         self.num_players = num_players
         self.max_game_steps = max_game_steps
         self.random_seed_mode = random_seed_mode
         self.fixed_seed = fixed_seed
+        self.doubloon_per_round = doubloon_per_round
         self.game = None
         
         self.possible_agents = [f"player_{i}" for i in range(self.num_players)]
@@ -136,6 +138,7 @@ class PuertoRicoEnv(AECEnv):
         
         self.episode_metrics = {
             "role_selections": {r.name: 0 for r in Role},
+            "role_selections_by_round": {},
             "resource_contention_events": 0,
             "detailed_contention": {
                 "blocked_production": 0,
@@ -145,7 +148,7 @@ class PuertoRicoEnv(AECEnv):
             "player_stats": {}
         }
 
-        self.game = PuertoRicoGame(self.num_players)
+        self.game = PuertoRicoGame(self.num_players, doubloon_per_round=self.doubloon_per_round)
         self.game.start_game()
         self._game_step_count = 0
         
@@ -271,7 +274,13 @@ class PuertoRicoEnv(AECEnv):
         try:
             if 0 <= action <= 7:
                 role = Role(action)
+                # Track total role selections
                 self.episode_metrics["role_selections"][role.name] += 1
+                # Track role selections by round
+                round_num = self.game.round_number
+                if round_num not in self.episode_metrics["role_selections_by_round"]:
+                    self.episode_metrics["role_selections_by_round"][round_num] = {r.name: 0 for r in Role}
+                self.episode_metrics["role_selections_by_round"][round_num][role.name] += 1
                 self.game.select_role(player_idx, role)
                 
             elif 8 <= action <= 14:

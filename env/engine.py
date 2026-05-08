@@ -13,7 +13,7 @@ from env.components import CargoShip
 from env.player import Player
 
 class PuertoRicoGame:
-    def __init__(self, num_players: int):
+    def __init__(self, num_players: int, doubloon_per_round: int = 1):
         if num_players not in [2, 3, 4, 5]:
             raise ValueError("Puerto Rico only supports 2, 3, 4, or 5 players.")
         
@@ -59,6 +59,8 @@ class PuertoRicoGame:
                 self.building_supply[b_type] = data[3]
         
         # Roles and Doubloons
+        self.doubloon_per_round = doubloon_per_round
+        self.round_number = 0
         self.available_roles: List[Role] = self._init_roles()
         self.role_doubloons: Dict[Role, int] = {role: 0 for role in self.available_roles}
         self.roles_in_play: List[Role] = [] # Roles currently picked by players this round
@@ -183,9 +185,10 @@ class PuertoRicoGame:
 
     def _end_round(self):
         """Ends the current round, updates governor, adds doubloons to unpicked roles."""
-        # Add 1 doubloon to each unused role
+        # Add doubloon_per_round doubloons to each unused role
         for role in self.available_roles:
-            self.role_doubloons[role] += 1
+            self.role_doubloons[role] += self.doubloon_per_round
+        self.round_number += 1
             
         # Return used roles
         self.available_roles.extend(self.roles_in_play)
