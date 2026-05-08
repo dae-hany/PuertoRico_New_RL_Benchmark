@@ -34,8 +34,6 @@ class MaxNNode:
         self.children = []
         self.visits = 0
         self.value_sums = np.zeros(num_players)
-        self.untried_actions = None
-        self.is_expanded = False
 
     def get_ucb(self, c_param, player_idx):
         if self.visits == 0:
@@ -52,42 +50,45 @@ class MCTSAgent:
 
     def search(self, root_env):
         root = MaxNNode(num_players=self.num_players)
-        
-        obs, _, _, _, _ = root_env.last()
-        mask = obs["action_mask"]
-        root.untried_actions = np.where(mask == 1)[0].tolist()
-        if not root.untried_actions:
-            root.untried_actions = [15]
-            
         for _ in range(self.simulations):
             node = root
             env_clone = copy.deepcopy(root_env)
             
-            # 1. Selection
-            while node.untried_actions is not None and len(node.untried_actions) == 0 and len(node.children) > 0:
-                p_idx = int(env_clone.agent_selection.split("_")[1])
-                node = max(node.children, key=lambda c: c.get_ucb(self.ucb_c, p_idx))
-                env_clone.step(node.action)
+            # Determinization: Reshuffle hidden information (Plantation stack) to prevent cheating
+            if env_clone.game.plantation_stack:
+                random.shuffle(env_clone.game.plantation_stack)
+            
+            # 1. Selection & 2. Expansion
+            while True:
+                obs, _, term, trunc, _ = env_clone.last()
+                done = term or trunc
                 
-            # 2. Expansion
-            obs, _, term, trunc, _ = env_clone.last()
-            done = term or trunc
-            if not done:
-                if node.untried_actions is None:
-                    mask = obs["action_mask"]
-                    node.untried_actions = np.where(mask == 1)[0].tolist()
-                    if not node.untried_actions:
-                        node.untried_actions = [15]
-                        
-                if len(node.untried_actions) > 0:
-                    action = random.choice(node.untried_actions)
-                    node.untried_actions.remove(action)
+                if done:
+                    break
                     
+                mask = obs["action_mask"]
+                valid_actions = np.where(mask == 1)[0].tolist()
+                if not valid_actions:
+                    valid_actions = [15]
+                    
+                tried_actions = [c.action for c in node.children]
+                untried = [a for a in valid_actions if a not in tried_actions]
+                
+                if untried:
+                    action = random.choice(untried)
                     child = MaxNNode(action=action, parent=node, num_players=self.num_players)
                     node.children.append(child)
                     node = child
-                    
                     env_clone.step(action)
+                    break
+                else:
+                    valid_children = [c for c in node.children if c.action in valid_actions]
+                    if not valid_children:
+                        break
+                        
+                    p_idx = int(env_clone.agent_selection.split("_")[1])
+                    node = max(valid_children, key=lambda c: c.get_ucb(self.ucb_c, p_idx))
+                    env_clone.step(node.action)
                     
             # 3. Simulation
             depth = 0
