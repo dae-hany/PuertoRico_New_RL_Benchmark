@@ -151,41 +151,49 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
                         s_rew[b_idx, s_idx - 1] = reward
                         s_done[b_idx, s_idx - 1] = 0.0
 
-                    flat_obs = obs["observation"]
-                    mask = obs["action_mask"]
-                    obs_t = torch.as_tensor(flat_obs, dtype=torch.float32).unsqueeze(0)
-                    mask_t = torch.as_tensor(mask, dtype=torch.float32).unsqueeze(0)
+                flat_obs = obs["observation"]
+                mask = obs["action_mask"]
+                obs_t = torch.as_tensor(flat_obs, dtype=torch.float32).unsqueeze(0)
+                mask_t = torch.as_tensor(mask, dtype=torch.float32).unsqueeze(0)
 
-                    if s_idx == STEPS_PER_ENV:
-                        with torch.no_grad():
-                            _, _, _, val = local_agent.get_action_and_value(obs_t, mask_t)
-                        s_next_val[b_idx] = val.item()
-                        finished_buffers += 1
-                        step_idx_array[b_idx] = STEPS_PER_ENV + 1
-                        if finished_buffers == len(buffer_indices):
-                            conn.send({"stats": collected_stats})
-                            break
-                            
-                        # Step forward to unblock other agents
-                        with torch.no_grad():
-                            action, _, _, _ = local_agent.get_action_and_value(obs_t, mask_t)
-                        env.step(action.item())
-                        agent_name = None
-                        continue
-
-                    # Normal collection step
+                if s_idx == STEPS_PER_ENV:
                     with torch.no_grad():
-                        action, logp, _, val = local_agent.get_action_and_value(obs_t, mask_t)
-
-                    s_obs[b_idx, s_idx] = torch.from_numpy(flat_obs)
-                    s_mask[b_idx, s_idx] = torch.from_numpy(mask)
-                    s_act[b_idx, s_idx] = action.item()
-                    s_logp[b_idx, s_idx] = logp.item()
-                    s_val[b_idx, s_idx] = val.item()
-
+                        _, _, _, val = local_agent.get_action_and_value(obs_t, mask_t)
+                    s_next_val[b_idx] = val.item()
+                    finished_buffers += 1
+                    step_idx_array[b_idx] = STEPS_PER_ENV + 1
+                    if finished_buffers == len(buffer_indices):
+                        conn.send({"stats": collected_stats})
+                        break
+                        
+                    # Step forward to unblock other agents
+                    with torch.no_grad():
+                        action, _, _, _ = local_agent.get_action_and_value(obs_t, mask_t)
                     env.step(action.item())
                     agent_name = None
-                    step_idx_array[b_idx] += 1
+                    continue
+
+                elif s_idx > STEPS_PER_ENV:
+                    # Agent already finished collecting, just step to unblock others
+                    with torch.no_grad():
+                        action, _, _, _ = local_agent.get_action_and_value(obs_t, mask_t)
+                    env.step(action.item())
+                    agent_name = None
+                    continue
+
+                # Normal collection step
+                with torch.no_grad():
+                    action, logp, _, val = local_agent.get_action_and_value(obs_t, mask_t)
+
+                s_obs[b_idx, s_idx] = torch.from_numpy(flat_obs)
+                s_mask[b_idx, s_idx] = torch.from_numpy(mask)
+                s_act[b_idx, s_idx] = action.item()
+                s_logp[b_idx, s_idx] = logp.item()
+                s_val[b_idx, s_idx] = val.item()
+
+                env.step(action.item())
+                agent_name = None
+                step_idx_array[b_idx] += 1
 
 def train():
     args = parse_args()
