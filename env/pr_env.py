@@ -243,6 +243,10 @@ class PuertoRicoEnv(AECEnv):
                     for _ in range(cap - b.colonists):
                         empty_slots.append((True, i))
             
+            if p.unplaced_colonists == 0 or len(empty_slots) == 0:
+                self.game._advance_phase_turn()
+                return True
+
             if p.unplaced_colonists >= len(empty_slots) and len(empty_slots) > 0:
                 is_city, slot_idx = empty_slots[0]
                 self.game.action_mayor_place_colonist(player_idx, is_city=is_city, slot_idx=slot_idx)
