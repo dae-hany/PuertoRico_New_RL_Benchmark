@@ -1,0 +1,788 @@
+{
+  "A": {
+    "agent": "MCTS",
+    "n_simulations": 30,
+    "doubloon_per_round": 1,
+    "n_episodes": 30,
+    "role_selections_by_round": {
+      "0": {
+        "SETTLER": 3,
+        "MAYOR": 26,
+        "BUILDER": 19,
+        "CRAFTSMAN": 17,
+        "TRADER": 15,
+        "CAPTAIN": 10
+      },
+      "1": {
+        "SETTLER": 6,
+        "MAYOR": 27,
+        "BUILDER": 13,
+        "CRAFTSMAN": 21,
+        "TRADER": 6,
+        "CAPTAIN": 17
+      },
+      "2": {
+        "SETTLER": 2,
+        "MAYOR": 20,
+        "BUILDER": 15,
+        "CRAFTSMAN": 24,
+        "TRADER": 13,
+        "CAPTAIN": 16
+      },
+      "3": {
+        "SETTLER": 4,
+        "MAYOR": 20,
+        "BUILDER": 8,
+        "CRAFTSMAN": 23,
+        "TRADER": 14,
+        "CAPTAIN": 21
+      },
+      "4": {
+        "SETTLER": 13,
+        "MAYOR": 17,
+        "BUILDER": 11,
+        "CRAFTSMAN": 21,
+        "TRADER": 12,
+        "CAPTAIN": 16
+      },
+      "5": {
+        "SETTLER": 5,
+        "MAYOR": 22,
+        "BUILDER": 10,
+        "CRAFTSMAN": 24,
+        "TRADER": 11,
+        "CAPTAIN": 18
+      },
+      "6": {
+        "SETTLER": 10,
+        "MAYOR": 16,
+        "BUILDER": 12,
+        "CRAFTSMAN": 21,
+        "TRADER": 9,
+        "CAPTAIN": 22
+      },
+      "7": {
+        "SETTLER": 11,
+        "MAYOR": 17,
+        "BUILDER": 9,
+        "CRAFTSMAN": 19,
+        "TRADER": 16,
+        "CAPTAIN": 18
+      },
+      "8": {
+        "SETTLER": 6,
+        "MAYOR": 17,
+        "BUILDER": 12,
+        "CRAFTSMAN": 21,
+        "TRADER": 13,
+        "CAPTAIN": 21
+      },
+      "9": {
+        "SETTLER": 8,
+        "MAYOR": 18,
+        "BUILDER": 12,
+        "CRAFTSMAN": 21,
+        "TRADER": 10,
+        "CAPTAIN": 21
+      },
+      "10": {
+        "SETTLER": 10,
+        "MAYOR": 12,
+        "BUILDER": 12,
+        "CRAFTSMAN": 25,
+        "TRADER": 12,
+        "CAPTAIN": 19
+      },
+      "11": {
+        "SETTLER": 9,
+        "MAYOR": 14,
+        "BUILDER": 13,
+        "CRAFTSMAN": 24,
+        "TRADER": 10,
+        "CAPTAIN": 20
+      },
+      "12": {
+        "SETTLER": 9,
+        "MAYOR": 14,
+        "BUILDER": 9,
+        "CRAFTSMAN": 21,
+        "TRADER": 12,
+        "CAPTAIN": 25
+      },
+      "13": {
+        "SETTLER": 6,
+        "MAYOR": 16,
+        "BUILDER": 17,
+        "CRAFTSMAN": 20,
+        "TRADER": 12,
+        "CAPTAIN": 19
+      },
+      "14": {
+        "SETTLER": 6,
+        "MAYOR": 14,
+        "BUILDER": 14,
+        "CRAFTSMAN": 24,
+        "TRADER": 13,
+        "CAPTAIN": 19
+      },
+      "15": {
+        "SETTLER": 9,
+        "MAYOR": 15,
+        "BUILDER": 11,
+        "CRAFTSMAN": 19,
+        "TRADER": 10,
+        "CAPTAIN": 26
+      },
+      "16": {
+        "SETTLER": 10,
+        "MAYOR": 7,
+        "BUILDER": 17,
+        "CRAFTSMAN": 22,
+        "TRADER": 15,
+        "CAPTAIN": 19
+      },
+      "17": {
+        "SETTLER": 11,
+        "MAYOR": 7,
+        "BUILDER": 17,
+        "CRAFTSMAN": 18,
+        "TRADER": 11,
+        "CAPTAIN": 23
+      },
+      "18": {
+        "SETTLER": 11,
+        "MAYOR": 11,
+        "BUILDER": 16,
+        "CRAFTSMAN": 12,
+        "TRADER": 9,
+        "CAPTAIN": 19
+      },
+      "19": {
+        "SETTLER": 6,
+        "MAYOR": 5,
+        "BUILDER": 15,
+        "CRAFTSMAN": 13,
+        "TRADER": 7,
+        "CAPTAIN": 17
+      },
+      "20": {
+        "SETTLER": 2,
+        "MAYOR": 4,
+        "BUILDER": 7,
+        "CRAFTSMAN": 6,
+        "TRADER": 5,
+        "CAPTAIN": 6
+      },
+      "21": {
+        "SETTLER": 4,
+        "MAYOR": 3,
+        "BUILDER": 6,
+        "CRAFTSMAN": 5,
+        "TRADER": 0,
+        "CAPTAIN": 6
+      },
+      "22": {
+        "SETTLER": 0,
+        "MAYOR": 3,
+        "BUILDER": 2,
+        "CRAFTSMAN": 1,
+        "TRADER": 2,
+        "CAPTAIN": 1
+      },
+      "23": {
+        "SETTLER": 0,
+        "MAYOR": 0,
+        "BUILDER": 2,
+        "CRAFTSMAN": 1,
+        "TRADER": 1,
+        "CAPTAIN": 2
+      },
+      "24": {
+        "SETTLER": 0,
+        "MAYOR": 0,
+        "BUILDER": 1,
+        "CRAFTSMAN": 0,
+        "TRADER": 1,
+        "CAPTAIN": 1
+      }
+    },
+    "max_doubloons_by_role": {
+      "SETTLER": 7,
+      "MAYOR": 8,
+      "BUILDER": 5,
+      "CRAFTSMAN": 3,
+      "TRADER": 6,
+      "CAPTAIN": 4
+    },
+    "avg_rounds_per_game": 20.333333333333332,
+    "avg_steps_per_game": 151.2,
+    "total_rounds": [
+      19,
+      22,
+      20,
+      23,
+      17,
+      19,
+      19,
+      20,
+      22,
+      25,
+      21,
+      19,
+      19,
+      20,
+      22,
+      18,
+      20,
+      20,
+      20,
+      22,
+      20,
+      20,
+      20,
+      20,
+      20,
+      18,
+      24,
+      21,
+      22,
+      18
+    ],
+    "kl_divergence_series": {
+      "0": 0.049001485216896706,
+      "1": 0.029311256379676357,
+      "2": 0.02530411350570036,
+      "3": 0.028598137900922752,
+      "4": 0.04402389522642913,
+      "5": 0.009035242375923448,
+      "6": 0.04084422406013522,
+      "7": 0.04539299475244695,
+      "8": 0.01595956635316915,
+      "9": 0.019440457233612936,
+      "10": 0.05482781133498791,
+      "11": 0.037981424149867535,
+      "12": 0.060311584692718134,
+      "13": 0.01936210972249283,
+      "14": 0.025741619058944894,
+      "15": 0.05642204684340657,
+      "16": 0.12168992845037727,
+      "17": 0.1400903592755359,
+      "18": 0.09955347887187506,
+      "19": 0.14519512585427688,
+      "20": 0.06188416550940462,
+      "21": 1.4386331646741384,
+      "22": 0.6696558781183326,
+      "23": 2.9818130312022255,
+      "24": 5.080179175670623
+    }
+  },
+  "B": {
+    "agent": "MCTS",
+    "n_simulations": 30,
+    "doubloon_per_round": 0,
+    "n_episodes": 30,
+    "role_selections_by_round": {
+      "0": {
+        "SETTLER": 4,
+        "MAYOR": 28,
+        "BUILDER": 22,
+        "CRAFTSMAN": 20,
+        "TRADER": 5,
+        "CAPTAIN": 11
+      },
+      "1": {
+        "SETTLER": 2,
+        "MAYOR": 26,
+        "BUILDER": 16,
+        "CRAFTSMAN": 24,
+        "TRADER": 10,
+        "CAPTAIN": 12
+      },
+      "2": {
+        "SETTLER": 4,
+        "MAYOR": 23,
+        "BUILDER": 14,
+        "CRAFTSMAN": 22,
+        "TRADER": 8,
+        "CAPTAIN": 19
+      },
+      "3": {
+        "SETTLER": 5,
+        "MAYOR": 15,
+        "BUILDER": 11,
+        "CRAFTSMAN": 27,
+        "TRADER": 11,
+        "CAPTAIN": 21
+      },
+      "4": {
+        "SETTLER": 4,
+        "MAYOR": 18,
+        "BUILDER": 12,
+        "CRAFTSMAN": 24,
+        "TRADER": 7,
+        "CAPTAIN": 25
+      },
+      "5": {
+        "SETTLER": 9,
+        "MAYOR": 11,
+        "BUILDER": 11,
+        "CRAFTSMAN": 26,
+        "TRADER": 11,
+        "CAPTAIN": 22
+      },
+      "6": {
+        "SETTLER": 3,
+        "MAYOR": 10,
+        "BUILDER": 14,
+        "CRAFTSMAN": 25,
+        "TRADER": 10,
+        "CAPTAIN": 28
+      },
+      "7": {
+        "SETTLER": 1,
+        "MAYOR": 12,
+        "BUILDER": 14,
+        "CRAFTSMAN": 25,
+        "TRADER": 15,
+        "CAPTAIN": 23
+      },
+      "8": {
+        "SETTLER": 6,
+        "MAYOR": 14,
+        "BUILDER": 15,
+        "CRAFTSMAN": 23,
+        "TRADER": 8,
+        "CAPTAIN": 24
+      },
+      "9": {
+        "SETTLER": 4,
+        "MAYOR": 13,
+        "BUILDER": 15,
+        "CRAFTSMAN": 24,
+        "TRADER": 11,
+        "CAPTAIN": 23
+      },
+      "10": {
+        "SETTLER": 7,
+        "MAYOR": 11,
+        "BUILDER": 12,
+        "CRAFTSMAN": 27,
+        "TRADER": 12,
+        "CAPTAIN": 21
+      },
+      "11": {
+        "SETTLER": 3,
+        "MAYOR": 13,
+        "BUILDER": 11,
+        "CRAFTSMAN": 29,
+        "TRADER": 9,
+        "CAPTAIN": 25
+      },
+      "12": {
+        "SETTLER": 9,
+        "MAYOR": 14,
+        "BUILDER": 7,
+        "CRAFTSMAN": 26,
+        "TRADER": 9,
+        "CAPTAIN": 25
+      },
+      "13": {
+        "SETTLER": 10,
+        "MAYOR": 11,
+        "BUILDER": 9,
+        "CRAFTSMAN": 25,
+        "TRADER": 6,
+        "CAPTAIN": 29
+      },
+      "14": {
+        "SETTLER": 4,
+        "MAYOR": 12,
+        "BUILDER": 13,
+        "CRAFTSMAN": 27,
+        "TRADER": 12,
+        "CAPTAIN": 22
+      },
+      "15": {
+        "SETTLER": 10,
+        "MAYOR": 9,
+        "BUILDER": 10,
+        "CRAFTSMAN": 22,
+        "TRADER": 11,
+        "CAPTAIN": 28
+      },
+      "16": {
+        "SETTLER": 9,
+        "MAYOR": 6,
+        "BUILDER": 16,
+        "CRAFTSMAN": 22,
+        "TRADER": 14,
+        "CAPTAIN": 23
+      },
+      "17": {
+        "SETTLER": 6,
+        "MAYOR": 7,
+        "BUILDER": 14,
+        "CRAFTSMAN": 21,
+        "TRADER": 10,
+        "CAPTAIN": 20
+      },
+      "18": {
+        "SETTLER": 5,
+        "MAYOR": 8,
+        "BUILDER": 16,
+        "CRAFTSMAN": 15,
+        "TRADER": 2,
+        "CAPTAIN": 20
+      },
+      "19": {
+        "SETTLER": 2,
+        "MAYOR": 4,
+        "BUILDER": 9,
+        "CRAFTSMAN": 13,
+        "TRADER": 3,
+        "CAPTAIN": 14
+      },
+      "20": {
+        "SETTLER": 4,
+        "MAYOR": 2,
+        "BUILDER": 5,
+        "CRAFTSMAN": 6,
+        "TRADER": 1,
+        "CAPTAIN": 6
+      },
+      "21": {
+        "SETTLER": 2,
+        "MAYOR": 0,
+        "BUILDER": 1,
+        "CRAFTSMAN": 1,
+        "TRADER": 0,
+        "CAPTAIN": 2
+      },
+      "22": {
+        "SETTLER": 0,
+        "MAYOR": 0,
+        "BUILDER": 0,
+        "CRAFTSMAN": 1,
+        "TRADER": 1,
+        "CAPTAIN": 1
+      }
+    },
+    "max_doubloons_by_role": {
+      "SETTLER": 0,
+      "MAYOR": 0,
+      "BUILDER": 0,
+      "CRAFTSMAN": 0,
+      "TRADER": 0,
+      "CAPTAIN": 0
+    },
+    "avg_rounds_per_game": 19.466666666666665,
+    "avg_steps_per_game": 122.53333333333333,
+    "total_rounds": [
+      20,
+      21,
+      17,
+      18,
+      19,
+      21,
+      20,
+      19,
+      19,
+      21,
+      20,
+      20,
+      19,
+      19,
+      18,
+      17,
+      20,
+      21,
+      23,
+      19,
+      21,
+      17,
+      19,
+      21,
+      17,
+      20,
+      18,
+      22,
+      20,
+      18
+    ],
+    "kl_divergence_series": {
+      "0": 0.05198356346173663,
+      "1": 0.02447361570507964,
+      "2": 0.0017898273336442103,
+      "3": 0.03438391045568635,
+      "4": 0.02380367116096128,
+      "5": 0.08570611692056754,
+      "6": 0.08339669943637623,
+      "7": 0.08625456304181274,
+      "8": 0.03676431255751868,
+      "9": 0.03904351683249223,
+      "10": 0.07117542910775232,
+      "11": 0.05576558374632354,
+      "12": 0.09523445864218022,
+      "13": 0.12874870355608758,
+      "14": 0.051676380672118334,
+      "15": 0.14102032959339816,
+      "16": 0.16650315891712247,
+      "17": 0.10313001924878258,
+      "18": 0.1264230859741829,
+      "19": 0.11394208896241258,
+      "20": 0.20299646002213767,
+      "21": 3.468115978559606,
+      "22": 4.2390017824073585
+    }
+  },
+  "C": {
+    "agent": "MCTS",
+    "n_simulations": 30,
+    "doubloon_per_round": 5,
+    "n_episodes": 30,
+    "role_selections_by_round": {
+      "0": {
+        "SETTLER": 3,
+        "MAYOR": 23,
+        "BUILDER": 16,
+        "CRAFTSMAN": 16,
+        "TRADER": 19,
+        "CAPTAIN": 13
+      },
+      "1": {
+        "SETTLER": 9,
+        "MAYOR": 18,
+        "BUILDER": 14,
+        "CRAFTSMAN": 16,
+        "TRADER": 14,
+        "CAPTAIN": 19
+      },
+      "2": {
+        "SETTLER": 13,
+        "MAYOR": 17,
+        "BUILDER": 18,
+        "CRAFTSMAN": 15,
+        "TRADER": 9,
+        "CAPTAIN": 18
+      },
+      "3": {
+        "SETTLER": 10,
+        "MAYOR": 18,
+        "BUILDER": 12,
+        "CRAFTSMAN": 19,
+        "TRADER": 14,
+        "CAPTAIN": 17
+      },
+      "4": {
+        "SETTLER": 17,
+        "MAYOR": 15,
+        "BUILDER": 12,
+        "CRAFTSMAN": 16,
+        "TRADER": 9,
+        "CAPTAIN": 21
+      },
+      "5": {
+        "SETTLER": 6,
+        "MAYOR": 22,
+        "BUILDER": 16,
+        "CRAFTSMAN": 17,
+        "TRADER": 11,
+        "CAPTAIN": 18
+      },
+      "6": {
+        "SETTLER": 6,
+        "MAYOR": 21,
+        "BUILDER": 15,
+        "CRAFTSMAN": 21,
+        "TRADER": 6,
+        "CAPTAIN": 21
+      },
+      "7": {
+        "SETTLER": 3,
+        "MAYOR": 22,
+        "BUILDER": 10,
+        "CRAFTSMAN": 17,
+        "TRADER": 17,
+        "CAPTAIN": 21
+      },
+      "8": {
+        "SETTLER": 4,
+        "MAYOR": 21,
+        "BUILDER": 17,
+        "CRAFTSMAN": 15,
+        "TRADER": 12,
+        "CAPTAIN": 21
+      },
+      "9": {
+        "SETTLER": 11,
+        "MAYOR": 18,
+        "BUILDER": 12,
+        "CRAFTSMAN": 19,
+        "TRADER": 10,
+        "CAPTAIN": 20
+      },
+      "10": {
+        "SETTLER": 6,
+        "MAYOR": 22,
+        "BUILDER": 10,
+        "CRAFTSMAN": 26,
+        "TRADER": 7,
+        "CAPTAIN": 19
+      },
+      "11": {
+        "SETTLER": 7,
+        "MAYOR": 13,
+        "BUILDER": 14,
+        "CRAFTSMAN": 25,
+        "TRADER": 8,
+        "CAPTAIN": 23
+      },
+      "12": {
+        "SETTLER": 2,
+        "MAYOR": 22,
+        "BUILDER": 9,
+        "CRAFTSMAN": 24,
+        "TRADER": 10,
+        "CAPTAIN": 23
+      },
+      "13": {
+        "SETTLER": 10,
+        "MAYOR": 11,
+        "BUILDER": 15,
+        "CRAFTSMAN": 25,
+        "TRADER": 6,
+        "CAPTAIN": 23
+      },
+      "14": {
+        "SETTLER": 7,
+        "MAYOR": 12,
+        "BUILDER": 14,
+        "CRAFTSMAN": 21,
+        "TRADER": 11,
+        "CAPTAIN": 25
+      },
+      "15": {
+        "SETTLER": 11,
+        "MAYOR": 11,
+        "BUILDER": 12,
+        "CRAFTSMAN": 23,
+        "TRADER": 8,
+        "CAPTAIN": 19
+      },
+      "16": {
+        "SETTLER": 7,
+        "MAYOR": 4,
+        "BUILDER": 14,
+        "CRAFTSMAN": 22,
+        "TRADER": 9,
+        "CAPTAIN": 25
+      },
+      "17": {
+        "SETTLER": 4,
+        "MAYOR": 13,
+        "BUILDER": 13,
+        "CRAFTSMAN": 20,
+        "TRADER": 6,
+        "CAPTAIN": 19
+      },
+      "18": {
+        "SETTLER": 3,
+        "MAYOR": 5,
+        "BUILDER": 14,
+        "CRAFTSMAN": 15,
+        "TRADER": 12,
+        "CAPTAIN": 17
+      },
+      "19": {
+        "SETTLER": 2,
+        "MAYOR": 6,
+        "BUILDER": 10,
+        "CRAFTSMAN": 8,
+        "TRADER": 4,
+        "CAPTAIN": 15
+      },
+      "20": {
+        "SETTLER": 2,
+        "MAYOR": 3,
+        "BUILDER": 6,
+        "CRAFTSMAN": 3,
+        "TRADER": 1,
+        "CAPTAIN": 6
+      },
+      "21": {
+        "SETTLER": 1,
+        "MAYOR": 0,
+        "BUILDER": 3,
+        "CRAFTSMAN": 1,
+        "TRADER": 1,
+        "CAPTAIN": 3
+      }
+    },
+    "max_doubloons_by_role": {
+      "SETTLER": 75,
+      "MAYOR": 30,
+      "BUILDER": 45,
+      "CRAFTSMAN": 20,
+      "TRADER": 50,
+      "CAPTAIN": 20
+    },
+    "avg_rounds_per_game": 19.233333333333334,
+    "avg_steps_per_game": 163.56666666666666,
+    "total_rounds": [
+      20,
+      20,
+      22,
+      17,
+      20,
+      18,
+      20,
+      15,
+      19,
+      19,
+      19,
+      20,
+      21,
+      15,
+      18,
+      19,
+      19,
+      18,
+      21,
+      21,
+      20,
+      22,
+      16,
+      19,
+      20,
+      17,
+      22,
+      21,
+      20,
+      19
+    ],
+    "kl_divergence_series": {
+      "0": 0.07873411158721037,
+      "1": 0.0022612953457064947,
+      "2": 0.017056398692133087,
+      "3": 0.005183328719625763,
+      "4": 0.035449700688115204,
+      "5": 0.020411091556492976,
+      "6": 0.05553076517351631,
+      "7": 0.07344308962690207,
+      "8": 0.04307224035140308,
+      "9": 0.010832989667664307,
+      "10": 0.07216894517471203,
+      "11": 0.058917975475819284,
+      "12": 0.12351827616255306,
+      "13": 0.07860348610983339,
+      "14": 0.04449084832178961,
+      "15": 0.04854311221829508,
+      "16": 0.16047485896372626,
+      "17": 0.06940941191268046,
+      "18": 0.11995423596963063,
+      "19": 0.10882003264326973,
+      "20": 0.12432933067710636,
+      "21": 2.045482606091919
+    }
+  }
+}
