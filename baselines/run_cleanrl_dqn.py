@@ -150,6 +150,7 @@ def rollout_worker(worker_id, conn, obs_dim, action_dim):
     agent_generator = None
     agent_name = None
     pending_transitions = {}
+    episode_length = 0
     
     while True:
         cmd, data = conn.recv()
@@ -167,6 +168,7 @@ def rollout_worker(worker_id, conn, obs_dim, action_dim):
                 agent_generator = iter(env.agent_iter())
                 agent_name = None
                 env_initialized = True
+                episode_length = 0
                 
             step_count = 0
             collected_stats = []
@@ -195,6 +197,7 @@ def rollout_worker(worker_id, conn, obs_dim, action_dim):
                         env.reset()
                         agent_generator = iter(env.agent_iter())
                         agent_name = next(agent_generator)
+                        episode_length = 0
                         if step_count >= STEPS_PER_WORKER:
                             break
 
@@ -204,7 +207,7 @@ def rollout_worker(worker_id, conn, obs_dim, action_dim):
                 if done:
                     p_idx = int(agent_name.split("_")[1])
                     if "episode_metrics" in info and p_idx == 0:
-                        collected_stats.append(info["episode_metrics"])
+                        collected_stats.append((info["episode_metrics"], episode_length))
                 
                 # Resolve pending transition for this agent
                 if agent_name in pending_transitions and pending_transitions[agent_name] is not None:
@@ -225,6 +228,7 @@ def rollout_worker(worker_id, conn, obs_dim, action_dim):
 
                 if done:
                     env.step(None)
+                    episode_length += 1
                     agent_name = None
                     continue
 
@@ -244,6 +248,7 @@ def rollout_worker(worker_id, conn, obs_dim, action_dim):
 
                 pending_transitions[agent_name] = (flat_obs, mask, action)
                 env.step(action)
+                episode_length += 1
                 agent_name = None
                 
             # Send collected batch back
@@ -322,9 +327,9 @@ def train():
                     torch.from_numpy(b_nmask).to(device),
                     torch.from_numpy(b_done).to(device)
                 )
-                for stats in res["stats"]:
+                for stats, ep_len in res["stats"]:
                     if stats:
-                        collector.add_episode_data({"episode_metrics": stats}, 1)
+                        collector.add_episode_data({"episode_metrics": stats}, ep_len)
                         
             global_step += BATCH_ADDED_PER_ITER
             

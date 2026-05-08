@@ -90,6 +90,7 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
     env_initialized = False
     agent_generator = None
     agent_name = None
+    episode_length = 0
     
     while True:
         cmd, data = conn.recv()
@@ -105,6 +106,7 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
                 agent_generator = iter(env.agent_iter())
                 agent_name = None
                 env_initialized = True
+                episode_length = 0
 
             step_idx_array = {b_id: 0 for b_id in buffer_indices}
             traj_mapping = {i: buffer_indices[i] for i in range(NUM_PLAYERS)}
@@ -121,6 +123,7 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
                         env.reset()
                         agent_generator = iter(env.agent_iter())
                         agent_name = next(agent_generator)
+                        episode_length = 0
 
                 obs, reward, termination, truncation, info = env.last()
                 p_idx = int(agent_name.split("_")[1])
@@ -129,7 +132,7 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
 
                 if termination or truncation:
                     if "episode_metrics" in info and p_idx == 0:
-                        collected_stats.append(info["episode_metrics"])
+                        collected_stats.append((info["episode_metrics"], episode_length))
                         
                     if s_idx <= STEPS_PER_ENV:
                         if s_idx > 0:
@@ -143,6 +146,7 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
                                 conn.send({"stats": collected_stats})
                                 break
                     env.step(None)
+                    episode_length += 1
                     agent_name = None
                     continue
 
@@ -170,6 +174,7 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
                     with torch.no_grad():
                         action, _, _, _ = local_agent.get_action_and_value(obs_t, mask_t)
                     env.step(action.item())
+                    episode_length += 1
                     agent_name = None
                     continue
 
@@ -178,6 +183,7 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
                     with torch.no_grad():
                         action, _, _, _ = local_agent.get_action_and_value(obs_t, mask_t)
                     env.step(action.item())
+                    episode_length += 1
                     agent_name = None
                     continue
 
@@ -192,6 +198,7 @@ def rollout_worker(worker_id, buffer_indices, conn, shared_bufs, obs_dim, action
                 s_val[b_idx, s_idx] = val.item()
 
                 env.step(action.item())
+                episode_length += 1
                 agent_name = None
                 step_idx_array[b_idx] += 1
 
@@ -266,11 +273,11 @@ def train():
             
             # Log metrics
             for res in results:
-                for stats in res["stats"]:
+                for stats, ep_len in res["stats"]:
                     if stats:
                         # Dummy info dict to satisfy collector
                         dummy_info = {"episode_metrics": stats}
-                        collector.add_episode_data(dummy_info, 1)
+                        collector.add_episode_data(dummy_info, ep_len)
 
             # Retrieve from shared memory
             obs_b, mask_b, act_b, logp_b, rew_b, done_b, val_b, next_val_arr = [b.clone() for b in shared_bufs]
