@@ -362,6 +362,20 @@ def train():
 
     finally:
         collector.save_report()
+
+        # Save trained agent
+        save_dir = os.path.join(collector.output_dir, run_name)
+        os.makedirs(save_dir, exist_ok=True)
+        model_path = os.path.join(save_dir, "agent.pt")
+        torch.save({
+            "model_state_dict": q_network.state_dict(),
+            "obs_dim": obs_dim,
+            "action_dim": action_dim,
+            "args": vars(args),
+            "global_step": global_step,
+        }, model_path)
+        print(f"DQN agent saved to {model_path}")
+
         for conn in conns:
             conn.send((CMD_CLOSE, None))
         for p in processes:

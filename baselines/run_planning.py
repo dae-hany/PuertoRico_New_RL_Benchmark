@@ -175,5 +175,15 @@ if __name__ == "__main__":
                 traceback.print_exc()
 
     collector.save_report()
+
+    # Save experiment config (MCTS has no learnable weights)
+    import json
+    save_dir = os.path.join(collector.output_dir, run_name)
+    os.makedirs(save_dir, exist_ok=True)
+    config_path = os.path.join(save_dir, "config.json")
+    with open(config_path, "w") as f:
+        json.dump(vars(args), f, indent=4)
+    print(f"MCTS config saved to {config_path}")
+
     elapsed = time.time() - start_time
     print(f"MCTS Evaluation completed in {elapsed:.2f} seconds.")
