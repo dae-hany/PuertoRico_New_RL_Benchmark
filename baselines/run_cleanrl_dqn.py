@@ -35,9 +35,9 @@ def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument("--exp-name", type=str, default="dqn_mp_baseline")
     parser.add_argument("--seed", type=int, default=1)
-    parser.add_argument("--total-timesteps", type=int, default=1000000)
+    parser.add_argument("--total-timesteps", type=int, default=3000000)  # ~617 iterations; more time for Q-value propagation under sparse rewards
     parser.add_argument("--learning-rate", type=float, default=2.5e-4)
-    parser.add_argument("--buffer-size", type=int, default=100000)
+    parser.add_argument("--buffer-size", type=int, default=200000)  # larger buffer to retain sparse terminal rewards longer
     parser.add_argument("--gamma", type=float, default=0.99)
     parser.add_argument("--target-network-frequency", type=int, default=5000)
     parser.add_argument("--batch-size", type=int, default=512)
