@@ -127,10 +127,11 @@ class ActionValueAgent(nn.Module):
         BuildingType.UNIVERSITY: 'builder',
     }
     
-    def __init__(self, action_dim: int = 200):
+    def __init__(self, action_dim: int = 200, use_role_doubloon_value: bool = True):
         super().__init__()
         self.action_dim = action_dim
         self._env = None  # Will be set externally
+        self._use_role_doubloon_value = use_role_doubloon_value
         
     def set_env(self, env):
         """Set the environment reference for state access."""
@@ -343,8 +344,10 @@ class ActionValueAgent(nn.Module):
             bonus = self._DOUBLOON_TO_VP * decay
         
         # Add role money bonus (if any on the role card)
-        role_doubloons = game.role_doubloons.get(role, 0)
-        bonus += role_doubloons * self._DOUBLOON_TO_VP * decay
+        # use_role_doubloon_value=False 시 이 로직을 비활성화 (ablation용)
+        if self._use_role_doubloon_value:
+            role_doubloons = game.role_doubloons.get(role, 0)
+            bonus += role_doubloons * self._DOUBLOON_TO_VP * decay
         
         return bonus
     

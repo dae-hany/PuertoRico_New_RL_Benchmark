@@ -40,7 +40,7 @@ from experiments.non_stationarity.run_experiment import (
 # ─── Experiment Configuration ─────────────────────────────────────────────────
 
 N_SIMULATIONS = 30   # MCTS simulation count per decision (vs 1000 in baseline)
-N_EPISODES    = 30   # Episodes per Case
+N_EPISODES    = 200   # Episodes per Case
 NUM_PLAYERS   = 3
 MAX_GAME_STEPS = 2000
 

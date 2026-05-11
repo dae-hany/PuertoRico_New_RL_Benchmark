@@ -21,6 +21,7 @@ import sys
 import os
 import json
 import time
+import argparse
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
@@ -72,9 +73,14 @@ def kl_divergence_symmetric(p: np.ndarray, q: np.ndarray, eps: float = 1e-8) -> 
 
 # ─── Core: Run one Case ───────────────────────────────────────────────────────
 
-def run_case(case_name: str, doubloon_per_round: int, n_episodes: int) -> dict:
+def run_case(case_name: str, doubloon_per_round: int, n_episodes: int,
+             use_role_doubloon_value: bool = True) -> dict:
     """
     주어진 Case에 대해 n_episodes 게임을 실행하고 결과를 반환한다.
+
+    Args:
+        use_role_doubloon_value: False이면 ActionValueAgent가 role 카드 위의
+            doubloon 누적량을 가치 계산에 포함하지 않는다 (ablation 조건).
 
     Returns:
         {
@@ -92,7 +98,10 @@ def run_case(case_name: str, doubloon_per_round: int, n_episodes: int) -> dict:
     )
 
     # 3명의 ActionValueAgent 준비
-    agents = [ActionValueAgent() for _ in range(NUM_PLAYERS)]
+    agents = [
+        ActionValueAgent(use_role_doubloon_value=use_role_doubloon_value)
+        for _ in range(NUM_PLAYERS)
+    ]
     for agent in agents:
         agent.set_env(env)
         agent.eval()
@@ -167,7 +176,6 @@ def run_case(case_name: str, doubloon_per_round: int, n_episodes: int) -> dict:
         "episode_lengths": episode_lengths,
         "total_rounds": total_rounds_per_episode,
     }
-
 
 # ─── Analysis: KL Divergence across rounds ────────────────────────────────────
 
@@ -366,12 +374,17 @@ def plot_kl_divergence(all_results: dict, save_path: str,
     plt.close(fig)
 
 
-def plot_results(all_results: dict, save_path: str):
-    """Compatibility wrapper: saves all three plots to the results directory."""
+def plot_results(all_results: dict, save_path: str, plot_suffix: str = ""):
+    """Compatibility wrapper: saves all three plots to the results directory.
+
+    Args:
+        plot_suffix: 파일명 suffix (ablation 모드 시 '_no_role_doubloon').
+                     기존 결과 파일을 덮어쓰지 않기 위해 사용.
+    """
     results_dir = os.path.dirname(save_path)
-    plot_heatmap(all_results, os.path.join(results_dir, "plot_heatmap.png"))
-    plot_max_doubloons(all_results, os.path.join(results_dir, "plot_max_doubloons.png"))
-    plot_kl_divergence(all_results, os.path.join(results_dir, "plot_kl_divergence.png"))
+    plot_heatmap(all_results,     os.path.join(results_dir, f"plot_heatmap{plot_suffix}.png"))
+    plot_max_doubloons(all_results, os.path.join(results_dir, f"plot_max_doubloons{plot_suffix}.png"))
+    plot_kl_divergence(all_results, os.path.join(results_dir, f"plot_kl_divergence{plot_suffix}.png"))
 
 
 
@@ -380,6 +393,33 @@ def plot_results(all_results: dict, save_path: str):
 # ─── Main ─────────────────────────────────────────────────────────────────────
 
 def main():
+    parser = argparse.ArgumentParser(
+        description="Non-Stationarity Experiment for Puerto Rico RL Benchmark"
+    )
+    parser.add_argument(
+        "--no-role-doubloon-value",
+        action="store_true",
+        default=False,
+        help=(
+            "Ablation 모드: ActionValueAgent가 role 카드 위의 "
+            "doubloon 누적량을 가치 계산에서 제외한다. "
+            "결과는 non_stationarity_no_role_doubloon_raw.json으로 저장된다."
+        ),
+    )
+    args = parser.parse_args()
+    use_role_doubloon_value = not args.no_role_doubloon_value
+
+    # 출력 파일명: ablation 모드일 때 별도 파일에 저장 (기존 결과 보존)
+    if use_role_doubloon_value:
+        json_filename  = "non_stationarity_raw.json"
+        plot_suffix    = ""  # 기존 플롯 파일명 그대로
+    else:
+        json_filename  = "non_stationarity_no_role_doubloon_raw.json"
+        plot_suffix    = "_no_role_doubloon"
+
+    print(f"[Mode] use_role_doubloon_value = {use_role_doubloon_value}")
+    print(f"[Output JSON] {json_filename}")
+
     os.makedirs(RESULTS_DIR, exist_ok=True)
 
     all_results = {}
@@ -389,7 +429,10 @@ def main():
         print(f"\n{'='*60}")
         print(f"Running Case {case_name} (doubloon_per_round={doubloon_val})")
         print(f"{'='*60}")
-        result = run_case(case_name, doubloon_val, N_EPISODES)
+        result = run_case(
+            case_name, doubloon_val, N_EPISODES,
+            use_role_doubloon_value=use_role_doubloon_value,
+        )
         all_results[case_name] = result
 
     print(f"\nTotal elapsed: {time.time() - total_start:.1f}s")
@@ -406,7 +449,7 @@ def main():
     print(f"  {avg_rounds_a:.1f} rounds/game")
 
     # ── Save JSON ────────────────────────────────────────────────────────────
-    json_path = os.path.join(RESULTS_DIR, "non_stationarity_raw.json")
+    json_path = os.path.join(RESULTS_DIR, json_filename)
     # numpy types를 JSON 직렬화 가능하게 변환
     def convert(obj):
         if isinstance(obj, (np.integer,)):
@@ -441,8 +484,10 @@ def main():
     print(f"\n[JSON saved] {json_path}")
 
     # ── Plot ─────────────────────────────────────────────────────────────────
-    plot_path = os.path.join(RESULTS_DIR, "non_stationarity_plots.png")
-    plot_results(all_results, plot_path)
+    plot_path = os.path.join(
+        RESULTS_DIR, f"non_stationarity{plot_suffix}_plots.png"
+    )
+    plot_results(all_results, plot_path, plot_suffix=plot_suffix)
 
     print("\n=== Experiment Complete ===")
 
