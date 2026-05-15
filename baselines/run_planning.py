@@ -43,10 +43,11 @@ class MaxNNode:
         return q_value + explore
 
 class MCTSAgent:
-    def __init__(self, num_players, simulations, ucb_c):
+    def __init__(self, num_players, simulations, ucb_c, max_depth=50):
         self.num_players = num_players
         self.simulations = simulations
         self.ucb_c = ucb_c
+        self.max_depth = max_depth
 
     def search(self, root_env):
         root = MaxNNode(num_players=self.num_players)
@@ -95,7 +96,7 @@ class MCTSAgent:
             while True:
                 obs, _, term, trunc, _ = env_clone.last()
                 done = term or trunc
-                if done or depth >= 50:
+                if done or depth >= self.max_depth:
                     break
                 mask = obs["action_mask"]
                 valid = np.where(mask == 1)[0]

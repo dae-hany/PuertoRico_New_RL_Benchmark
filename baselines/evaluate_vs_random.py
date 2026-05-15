@@ -25,6 +25,8 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from env.pr_env import PuertoRicoEnv
 from env.wrappers import CleanRLAECWrapper
+from agents.action_value_agent import ActionValueAgent
+from baselines.run_planning import MCTSAgent
 
 NUM_PLAYERS = 3
 
@@ -110,11 +112,7 @@ def select_random_action(mask):
     return int(random.choice(valid)) if len(valid) > 0 else 15
 
 
-# ─────────────────────────────────────────────────────────────
-# Game loop
-# ─────────────────────────────────────────────────────────────
-
-def run_games(agent, algo, trained_seat, n_games, device):
+def run_games(agent_or_path, algo, trained_seat, n_games, device):
     """
     Run n_games with the trained agent fixed at `trained_seat`.
     The other 2 seats play randomly.
@@ -127,6 +125,10 @@ def run_games(agent, algo, trained_seat, n_games, device):
     for game_idx in range(n_games):
         base_env = PuertoRicoEnv(num_players=NUM_PLAYERS, random_seed_mode=True)
         env = CleanRLAECWrapper(base_env)
+        
+        if algo == "ActionValueAgent":
+            agent_or_path.set_env(base_env)
+            
         env.reset()
 
         episode_metrics = None
@@ -146,7 +148,17 @@ def run_games(agent, algo, trained_seat, n_games, device):
             mask = obs["action_mask"]
 
             if p_idx == trained_seat:
-                action = select_trained_action(agent, algo, flat_obs, mask, device)
+                if algo in ["PPO", "DQN"]:
+                    action = select_trained_action(agent_or_path, algo, flat_obs, mask, device)
+                elif algo == "ActionValueAgent":
+                    # ActionValueAgent has get_action_and_value
+                    obs_t = torch.as_tensor(flat_obs, dtype=torch.float32).unsqueeze(0)
+                    mask_t = torch.as_tensor(mask, dtype=torch.float32).unsqueeze(0)
+                    action_t, _, _, _ = agent_or_path.get_action_and_value(obs_t, mask_t)
+                    action = int(action_t.item())
+                elif algo == "MCTSAgent":
+                    # MCTSAgent needs state
+                    action = agent_or_path.search(env.unwrapped)
             else:
                 action = select_random_action(mask)
 
@@ -191,12 +203,22 @@ def run_games(agent, algo, trained_seat, n_games, device):
 # Per-checkpoint evaluation
 # ─────────────────────────────────────────────────────────────
 
-def evaluate(checkpoint_path, n_games_per_seat, device):
-    agent, algo, obs_dim, action_dim = load_agent(checkpoint_path, device)
+def evaluate(checkpoint_path, algo, n_games_per_seat, device):
+    if algo in ["PPO", "DQN"]:
+        agent, loaded_algo, obs_dim, action_dim = load_agent(checkpoint_path, device)
+        algo = loaded_algo
+    elif algo == "ActionValueAgent":
+        agent = ActionValueAgent()
+        obs_dim = action_dim = "N/A"
+    elif algo == "MCTSAgent":
+        agent = MCTSAgent(num_players=NUM_PLAYERS, simulations=30, ucb_c=1.4)
+        obs_dim = action_dim = "N/A"
+    else:
+        raise ValueError(f"Unknown algo: {algo}")
 
     print(f"\n{'='*60}")
     print(f"Algorithm : {algo}")
-    print(f"Checkpoint: {checkpoint_path}")
+    print(f"Checkpoint: {checkpoint_path if checkpoint_path else 'None (Heuristic/Search)'}")
     print(f"obs_dim={obs_dim}, action_dim={action_dim}, device={device}")
     print(f"Games per seat: {n_games_per_seat}  (Total: {n_games_per_seat * NUM_PLAYERS})")
     print(f"{'='*60}")
@@ -248,21 +270,32 @@ def main():
                         help="Directory to save the JSON result file")
     args = parser.parse_args()
 
-    checkpoints = {}
+    parser.add_argument("--include-ava", action="store_true",
+                        help="Include ActionValueAgent in evaluation")
+    parser.add_argument("--include-mcts", action="store_true",
+                        help="Include MCTSAgent in evaluation")
+    args = parser.parse_args()
+
+    eval_targets = []
     if args.ppo_checkpoint:
-        checkpoints["PPO"] = args.ppo_checkpoint
+        eval_targets.append(("PPO", args.ppo_checkpoint))
     if args.dqn_checkpoint:
-        checkpoints["DQN"] = args.dqn_checkpoint
-    if not checkpoints:
-        parser.error("Provide at least one of --ppo-checkpoint or --dqn-checkpoint.")
+        eval_targets.append(("DQN", args.dqn_checkpoint))
+    if args.include_ava:
+        eval_targets.append(("ActionValueAgent", None))
+    if args.include_mcts:
+        eval_targets.append(("MCTSAgent", None))
+        
+    if not eval_targets:
+        parser.error("Provide at least one of --ppo-checkpoint, --dqn-checkpoint, --include-ava, or --include-mcts.")
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     all_results = {}
     t0 = time.time()
 
-    for _, path in checkpoints.items():
-        algo, results = evaluate(path, args.n_games, device)
-        all_results[algo] = results
+    for algo, path in eval_targets:
+        evaluated_algo, results = evaluate(path, algo, args.n_games, device)
+        all_results[evaluated_algo] = results
 
     os.makedirs(args.output_dir, exist_ok=True)
     out_path = os.path.join(args.output_dir, f"eval_vs_random_{int(time.time())}.json")
