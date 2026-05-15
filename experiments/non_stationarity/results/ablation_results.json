@@ -1,0 +1,57 @@
+{
+    "Full_vs_Ablatedx2": {
+        "Full": {
+            "win_rate": 0.4756666666666666,
+            "avg_vp": 43.664,
+            "std_vp": 10.79347506598315,
+            "doubloon_2plus_pick_rate": 0.47772722463231404,
+            "avg_doubloons_earned": 40.954
+        },
+        "Ablated": {
+            "win_rate": 0.5243333333333332,
+            "avg_vp": 37.94,
+            "std_vp": 10.355887214526817,
+            "doubloon_2plus_pick_rate": 0.10808380065601524,
+            "avg_doubloons_earned": 20.141
+        }
+    },
+    "Ablated_vs_Fullx2": {
+        "Ablated": {
+            "win_rate": 0.185,
+            "avg_vp": 35.18,
+            "std_vp": 9.554454458523523,
+            "doubloon_2plus_pick_rate": 0.07849652164884229,
+            "avg_doubloons_earned": 20.736
+        },
+        "Full": {
+            "win_rate": 0.815,
+            "avg_vp": 41.35,
+            "std_vp": 11.137571548591731,
+            "doubloon_2plus_pick_rate": 0.3090540961478559,
+            "avg_doubloons_earned": 33.608
+        }
+    },
+    "Full_vs_Ablated_vs_Random": {
+        "Full": {
+            "win_rate": 0.683,
+            "avg_vp": 42.414,
+            "std_vp": 11.004662829909874,
+            "doubloon_2plus_pick_rate": 0.40249594155844154,
+            "avg_doubloons_earned": 39.486
+        },
+        "Random": {
+            "win_rate": 0.038,
+            "avg_vp": 26.092,
+            "std_vp": 7.628075510900505,
+            "doubloon_2plus_pick_rate": 0.18628246753246752,
+            "avg_doubloons_earned": 19.456
+        },
+        "Ablated": {
+            "win_rate": 0.279,
+            "avg_vp": 35.748,
+            "std_vp": 10.44837288767969,
+            "doubloon_2plus_pick_rate": 0.10927353896103896,
+            "avg_doubloons_earned": 21.65
+        }
+    }
+}
