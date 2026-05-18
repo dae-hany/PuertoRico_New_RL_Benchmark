@@ -1,0 +1,38 @@
+{
+    "Random": {
+        "n_games": 500,
+        "blocked_production_mean": 5.806,
+        "blocked_production_std": 7.867424229059979,
+        "blocked_trading_mean": 7.144,
+        "blocked_trading_std": 5.54610349705088,
+        "wasted_goods_mean": 7.326,
+        "wasted_goods_std": 6.239208603661204
+    },
+    "ActionValueAgent": {
+        "n_games": 500,
+        "blocked_production_mean": 0.204,
+        "blocked_production_std": 0.8979888640734918,
+        "blocked_trading_mean": 4.848,
+        "blocked_trading_std": 2.727800579221289,
+        "wasted_goods_mean": 4.156,
+        "wasted_goods_std": 4.106539175510201
+    },
+    "PPO": {
+        "n_games": 500,
+        "blocked_production_mean": 21.562,
+        "blocked_production_std": 53.58233063240157,
+        "blocked_trading_mean": 0.0,
+        "blocked_trading_std": 0.0,
+        "wasted_goods_mean": 1.216,
+        "wasted_goods_std": 1.531451598973993
+    },
+    "MCTSAgent": {
+        "n_games": 200,
+        "blocked_production_mean": 1.83,
+        "blocked_production_std": 2.9649789206670594,
+        "blocked_trading_mean": 6.955,
+        "blocked_trading_std": 4.112538753616797,
+        "wasted_goods_mean": 7.655,
+        "wasted_goods_std": 5.473205185263933
+    }
+}
