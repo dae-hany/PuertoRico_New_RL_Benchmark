@@ -1,0 +1,32 @@
+{
+    "10": {
+        "win_rate": 0.34666666666666635,
+        "total_vp_mean": 38.06333333333333,
+        "shipping_vp_mean": 23.55,
+        "building_vp_mean": 13.953333333333333
+    },
+    "20": {
+        "win_rate": 0.34333333333333305,
+        "total_vp_mean": 38.94,
+        "shipping_vp_mean": 25.323333333333334,
+        "building_vp_mean": 13.06
+    },
+    "50": {
+        "win_rate": 0.3566666666666664,
+        "total_vp_mean": 43.38666666666666,
+        "shipping_vp_mean": 26.9,
+        "building_vp_mean": 13.77
+    },
+    "100": {
+        "win_rate": 0.34999999999999987,
+        "total_vp_mean": 44.82333333333333,
+        "shipping_vp_mean": 27.28,
+        "building_vp_mean": 14.366666666666667
+    },
+    "200": {
+        "win_rate": 0.3566666666666665,
+        "total_vp_mean": 47.056666666666665,
+        "shipping_vp_mean": 27.666666666666668,
+        "building_vp_mean": 15.69
+    }
+}
