@@ -415,36 +415,6 @@ class PuertoRicoEnv(AECEnv):
                 self.infos[a]["final_scores"] = final_scores
                 self.infos[a]["episode_metrics"] = self.episode_metrics
 
-        elif self._game_step_count >= self.max_game_steps:
-            # Truncation: game took too long
-            truncated = True
-            
-            scores = self.game.get_scores()
-            for idx, p in enumerate(self.game.players):
-                agent_name = f"player_{idx}"
-                total_vp, tie_breaker, shipping_vp, building_vp, bonus_vp = scores[idx]
-                self.episode_metrics["player_stats"][agent_name] = {
-                    "total_vp": total_vp,
-                    "tie_breaker": tie_breaker,
-                    "shipping_vp": shipping_vp,
-                    "building_vp": building_vp,
-                    "bonus_vp": bonus_vp,
-                    "goods_produced": p.goods_produced,
-                    "doubloons_earned": p.doubloons_earned
-                }
-
-            all_rewards = self._calculate_all_rewards()
-            for idx, r in enumerate(all_rewards):
-                agent_name = f"player_{idx}"
-                self.rewards[agent_name] = r * 0.5  # Discount truncated rewards
-                self.truncations[agent_name] = True
-
-            final_scores = self.game.get_scores()
-            for a in self.agents:
-                self.infos[a]["final_scores"] = final_scores
-                self.infos[a]["truncated"] = True
-                self.infos[a]["episode_metrics"] = self.episode_metrics
-
         else:
             for i in range(self.num_players):
                 a_name = f"player_{i}"
