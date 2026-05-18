@@ -42,8 +42,8 @@ def plot_learning_curves(csv_path, output_dir):
     else:
         df = pd.read_csv(csv_path)
 
-    plt.figure(figsize=(10, 6))
-    plt.patch.set_facecolor("white")
+    fig = plt.figure(figsize=(10, 6))
+    fig.patch.set_facecolor("white")
     ax = plt.axes()
     ax.set_facecolor("#F8F8F8")
     for sp in ax.spines.values(): sp.set_edgecolor("#CCCCCC")
