@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import MagicMock
 import numpy as np
 from pettingzoo.test import api_test
 
@@ -145,6 +146,42 @@ class TestAutoSkip(unittest.TestCase):
         else:
             # Multiple options exist, auto-skip shouldn't happen
             print(f"Skipping captain forced test - {len(captain_actions)} options available")
+
+
+class TestRewards(unittest.TestCase):
+    def _make_env_with_scores(self, score_tuples):
+        env = PuertoRicoEnv.__new__(PuertoRicoEnv)
+        env.num_players = len(score_tuples)
+        env.game = MagicMock()
+        env.game.get_scores.return_value = score_tuples
+        return env
+
+    def test_clear_winner(self):
+        env = self._make_env_with_scores([(30, 5, 0, 0, 0), (25, 8, 0, 0, 0), (20, 3, 0, 0, 0)])
+        self.assertEqual(env._calculate_all_rewards(), [1.0, 0.0, -1.0])
+
+    def test_vp_tie_different_tb(self):
+        # Players 0 and 1 tied on VP; player 1 has higher tb → player 1 wins
+        env = self._make_env_with_scores([(30, 5, 0, 0, 0), (30, 8, 0, 0, 0), (20, 3, 0, 0, 0)])
+        self.assertEqual(env._calculate_all_rewards(), [0.0, 1.0, -1.0])
+
+    def test_three_way_tie(self):
+        env = self._make_env_with_scores([(25, 5, 0, 0, 0), (25, 5, 0, 0, 0), (25, 5, 0, 0, 0)])
+        self.assertTrue(all(r == 0.0 for r in env._calculate_all_rewards()))
+
+    def test_two_way_tie_for_first(self):
+        env = self._make_env_with_scores([(30, 5, 0, 0, 0), (30, 5, 0, 0, 0), (20, 3, 0, 0, 0)])
+        result = env._calculate_all_rewards()
+        self.assertAlmostEqual(result[0], 0.5)
+        self.assertAlmostEqual(result[1], 0.5)
+        self.assertAlmostEqual(result[2], -1.0)
+
+    def test_two_way_tie_for_second(self):
+        env = self._make_env_with_scores([(30, 5, 0, 0, 0), (25, 8, 0, 0, 0), (25, 8, 0, 0, 0)])
+        result = env._calculate_all_rewards()
+        self.assertAlmostEqual(result[0], 1.0)
+        self.assertAlmostEqual(result[1], -0.5)
+        self.assertAlmostEqual(result[2], -0.5)
 
 
 if __name__ == "__main__":

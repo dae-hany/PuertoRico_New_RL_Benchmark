@@ -638,29 +638,31 @@ class PuertoRicoEnv(AECEnv):
         return min(1.0, max(vp_prog, city_prog, col_prog))
 
     def _calculate_all_rewards(self) -> list[float]:
-        """Terminal reward: Winner-Takes-All (+1/-1/-1) + score margin.
-        Dense shaping is handled separately via potentials in step().
+        """Terminal reward: rank-based sparse signal (+1 / 0 / -1).
+        Ties (identical vp and tb) share the average of their rank rewards.
+        tb is used only as a tiebreaker in the sort key, never added to rewards.
         """
-        scores = self.game.get_scores()
-        totals = [total_vp + tb * 0.0001 for total_vp, tb, _, _, _ in scores]
-        
-        rewards = []
-        for i in range(self.num_players):
-            my_total = totals[i]
-            max_opp_total = max(totals[j] for j in range(self.num_players) if j != i)
-            
-            better_than_me = sum(1 for t in totals if t > my_total)
-            
-            if better_than_me == 0:
-                base_reward = 1.0   # 1st place
-            else:
-                base_reward = -1.0  # Losers
-                
-            # Increased margin weight for better score differentiation
-            margin = (my_total - max_opp_total) * 0.02
-            
-            rewards.append(base_reward + margin)
-            
+        scores = self.game.get_scores()  # [(total_vp, tb, ...), ...]
+
+        ranked = sorted(range(self.num_players),
+                        key=lambda i: (scores[i][0], scores[i][1]),
+                        reverse=True)
+
+        nominal = [1.0, 0.0, -1.0]
+
+        rewards = [0.0] * self.num_players
+        i = 0
+        while i < self.num_players:
+            j = i
+            while j < self.num_players and \
+                    (scores[ranked[j]][0], scores[ranked[j]][1]) == \
+                    (scores[ranked[i]][0], scores[ranked[i]][1]):
+                j += 1
+            avg = sum(nominal[k] for k in range(i, j)) / (j - i)
+            for k in range(i, j):
+                rewards[ranked[k]] = avg
+            i = j
+
         return rewards
 
     def valid_action_mask(self):
