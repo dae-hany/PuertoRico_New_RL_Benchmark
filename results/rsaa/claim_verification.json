@@ -1,0 +1,122 @@
+{
+  "Settler": {
+    "early": {
+      "n": 50,
+      "fraction_positive": 0.56,
+      "p_value": 0.202978,
+      "status": "INCONCLUSIVE"
+    },
+    "mid": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    },
+    "late": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    }
+  },
+  "Mayor": {
+    "early": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    },
+    "mid": {
+      "n": 50,
+      "fraction_positive": 0.54,
+      "p_value": 0.756978,
+      "status": "INCONCLUSIVE"
+    },
+    "late": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    }
+  },
+  "Builder": {
+    "early": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    },
+    "mid": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    },
+    "late": {
+      "n": 50,
+      "fraction_positive": 0.6,
+      "p_value": 0.404702,
+      "status": "INCONCLUSIVE"
+    }
+  },
+  "Craftsman": {
+    "early": {
+      "n": 50,
+      "fraction_positive": 0.48,
+      "p_value": 0.285951,
+      "status": "INCONCLUSIVE"
+    },
+    "mid": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    },
+    "late": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    }
+  },
+  "Trader": {
+    "early": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    },
+    "mid": {
+      "n": 50,
+      "fraction_positive": 0.68,
+      "p_value": 0.023495,
+      "status": "SUPPORTED"
+    },
+    "late": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    }
+  },
+  "Captain": {
+    "early": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    },
+    "mid": {
+      "n": 0,
+      "fraction_positive": null,
+      "p_value": null,
+      "status": "NO_DATA"
+    },
+    "late": {
+      "n": 50,
+      "fraction_positive": 0.44,
+      "p_value": 0.226811,
+      "status": "INCONCLUSIVE"
+    }
+  }
+}
