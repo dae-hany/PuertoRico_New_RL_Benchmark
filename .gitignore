@@ -32,3 +32,4 @@ checkpoints/
 ### --- Project Specific --- ###
 rule_documents/
 .agents/
+experiments_legacy/
