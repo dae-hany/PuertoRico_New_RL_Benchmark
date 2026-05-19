@@ -10,7 +10,7 @@ from configs.constants import Phase, Role, Good, TileType, BuildingType, BUILDIN
 class PuertoRicoEnv(AECEnv):
     metadata = {'render.modes': ['human'], 'name': 'puerto_rico_v0'}
 
-    def __init__(self, num_players: int = 4, max_game_steps: int = 2000,
+    def __init__(self, num_players: int = 3, max_game_steps: int = 2000,
                  random_seed_mode: bool = True, fixed_seed: int = 42,
                  doubloon_per_round: int = 1):
         super(PuertoRicoEnv, self).__init__()
