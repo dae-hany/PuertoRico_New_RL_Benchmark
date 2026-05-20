@@ -10,15 +10,11 @@ from configs.constants import Phase, Role, Good, TileType, BuildingType, BUILDIN
 class PuertoRicoEnv(AECEnv):
     metadata = {'render.modes': ['human'], 'name': 'puerto_rico_v0'}
 
-    def __init__(self, num_players: int = 3, max_game_steps: int = 2000,
-                 random_seed_mode: bool = True, fixed_seed: int = 42,
-                 doubloon_per_round: int = 1):
+    def __init__(self, num_players: int = 3, random_seed_mode: bool = True, fixed_seed: int = 42):
         super(PuertoRicoEnv, self).__init__()
         self.num_players = num_players
-        self.max_game_steps = max_game_steps
         self.random_seed_mode = random_seed_mode
         self.fixed_seed = fixed_seed
-        self.doubloon_per_round = doubloon_per_round
         self.game = None
 
         self.possible_agents = [f"player_{i}" for i in range(self.num_players)]
@@ -138,7 +134,7 @@ class PuertoRicoEnv(AECEnv):
             "player_stats": {}
         }
 
-        self.game = PuertoRicoGame(self.num_players, doubloon_per_round=self.doubloon_per_round)
+        self.game = PuertoRicoGame(self.num_players)
         self.game.start_game()
         self._game_step_count = 0
 
