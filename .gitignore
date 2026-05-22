@@ -26,3 +26,5 @@ checkpoints/
 .idea/
 .DS_Store
 *.swp
+
+paper/
