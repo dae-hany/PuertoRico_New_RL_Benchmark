@@ -32,9 +32,6 @@ class PPOAgent(nn.Module):
 
     Architecture:
       obs(293) → Embed(LayerNorm+ReLU) → N× ResidualBlock → separate Actor/Critic heads.
-
-    Standard configuration: hidden_dim=512, num_res_blocks=3 (~2.3M params).
-    Empirically, 3 residual blocks outperform 5 (see report/Ecosystem_League_1776657967).
     """
     def __init__(self, obs_dim: int, action_dim: int = 200, hidden_dim: int = 512, num_res_blocks: int = 3):
         super(PPOAgent, self).__init__()
