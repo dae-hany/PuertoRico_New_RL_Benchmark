@@ -1,4 +1,0 @@
-2026-05-19 21:50:04,316 [INFO] __main__: 수집 시작: total_games=1000, pool_size=48, checkpoint_interval=50, prelim_games=200
-2026-05-19 21:50:04,316 [INFO] utils.rsaa.data_collector: 페이즈 임계값 계산 시작 (200게임 예비 실행)...
-2026-05-19 21:50:32,716 [INFO] utils.rsaa.data_collector: 페이즈 임계값 저장 완료: p33=0.3333, p67=0.7273 (총 11580개 이벤트 기반)
-2026-05-19 21:50:32,717 [INFO] utils.rsaa.data_collector: 총 1000게임 중 1000게임 남음. 48 워커로 병렬 실행 시작.
