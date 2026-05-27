@@ -6,3 +6,4 @@ from agents.trade_building_agent import TradeBuildingAgent
 from agents.heuristic_bots import RandomBot
 from agents.dqn_agent import DoubleDQNAgent, ReplayBuffer
 from agents.baselines import RandomAgent
+from agents.mcts_agent import MCTSAgent

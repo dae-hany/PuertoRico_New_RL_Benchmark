@@ -1,0 +1,259 @@
+{
+  "label": "MCTS(sims=200)-vs-Random",
+  "n_games": 20,
+  "win_rates": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "win_ci_95": [
+    [
+      0.8388698745050667,
+      1.0
+    ],
+    [
+      0.0,
+      0.16113012549493322
+    ],
+    [
+      0.0,
+      0.16113012549493322
+    ]
+  ],
+  "mean_vp": [
+    37.55,
+    22.1,
+    22.65
+  ],
+  "std_vp": [
+    8.434897746860953,
+    6.556675987114202,
+    6.255197838597913
+  ],
+  "mean_ep_len": 309.75,
+  "std_ep_len": 76.07553811837285,
+  "mean_mcts_time_s": 2.045647304160138,
+  "elapsed_s": 5322.8,
+  "raw_games": [
+    {
+      "game_idx": 0,
+      "winner": 0,
+      "vps": [
+        26,
+        16,
+        10
+      ],
+      "ep_steps": 256,
+      "avg_mcts_time": 2.0901640454641552
+    },
+    {
+      "game_idx": 1,
+      "winner": 0,
+      "vps": [
+        44,
+        23,
+        29
+      ],
+      "ep_steps": 376,
+      "avg_mcts_time": 2.0956970250387466
+    },
+    {
+      "game_idx": 2,
+      "winner": 0,
+      "vps": [
+        45,
+        22,
+        22
+      ],
+      "ep_steps": 323,
+      "avg_mcts_time": 2.118205494468497
+    },
+    {
+      "game_idx": 3,
+      "winner": 0,
+      "vps": [
+        48,
+        37,
+        25
+      ],
+      "ep_steps": 387,
+      "avg_mcts_time": 2.186135213830779
+    },
+    {
+      "game_idx": 4,
+      "winner": 0,
+      "vps": [
+        45,
+        24,
+        23
+      ],
+      "ep_steps": 377,
+      "avg_mcts_time": 2.1306988352725673
+    },
+    {
+      "game_idx": 5,
+      "winner": 0,
+      "vps": [
+        39,
+        23,
+        37
+      ],
+      "ep_steps": 309,
+      "avg_mcts_time": 2.0950967797785536
+    },
+    {
+      "game_idx": 6,
+      "winner": 0,
+      "vps": [
+        33,
+        26,
+        17
+      ],
+      "ep_steps": 299,
+      "avg_mcts_time": 2.109078030385205
+    },
+    {
+      "game_idx": 7,
+      "winner": 0,
+      "vps": [
+        29,
+        23,
+        22
+      ],
+      "ep_steps": 269,
+      "avg_mcts_time": 2.1851131184866013
+    },
+    {
+      "game_idx": 8,
+      "winner": 0,
+      "vps": [
+        49,
+        33,
+        21
+      ],
+      "ep_steps": 210,
+      "avg_mcts_time": 2.072119070449844
+    },
+    {
+      "game_idx": 9,
+      "winner": 0,
+      "vps": [
+        37,
+        17,
+        14
+      ],
+      "ep_steps": 420,
+      "avg_mcts_time": 2.1546985893737656
+    },
+    {
+      "game_idx": 10,
+      "winner": 0,
+      "vps": [
+        40,
+        29,
+        26
+      ],
+      "ep_steps": 376,
+      "avg_mcts_time": 2.197629293216367
+    },
+    {
+      "game_idx": 11,
+      "winner": 0,
+      "vps": [
+        44,
+        18,
+        30
+      ],
+      "ep_steps": 442,
+      "avg_mcts_time": 2.110139346012832
+    },
+    {
+      "game_idx": 12,
+      "winner": 0,
+      "vps": [
+        22,
+        5,
+        17
+      ],
+      "ep_steps": 115,
+      "avg_mcts_time": 1.9253259967015104
+    },
+    {
+      "game_idx": 13,
+      "winner": 0,
+      "vps": [
+        39,
+        21,
+        29
+      ],
+      "ep_steps": 345,
+      "avg_mcts_time": 1.8280928803542595
+    },
+    {
+      "game_idx": 14,
+      "winner": 0,
+      "vps": [
+        47,
+        25,
+        26
+      ],
+      "ep_steps": 293,
+      "avg_mcts_time": 1.837399693776584
+    },
+    {
+      "game_idx": 15,
+      "winner": 0,
+      "vps": [
+        42,
+        22,
+        29
+      ],
+      "ep_steps": 287,
+      "avg_mcts_time": 1.7829594309976498
+    },
+    {
+      "game_idx": 16,
+      "winner": 0,
+      "vps": [
+        33,
+        22,
+        22
+      ],
+      "ep_steps": 288,
+      "avg_mcts_time": 1.942112466148453
+    },
+    {
+      "game_idx": 17,
+      "winner": 0,
+      "vps": [
+        41,
+        23,
+        20
+      ],
+      "ep_steps": 339,
+      "avg_mcts_time": 2.009517871149871
+    },
+    {
+      "game_idx": 18,
+      "winner": 0,
+      "vps": [
+        24,
+        15,
+        17
+      ],
+      "ep_steps": 270,
+      "avg_mcts_time": 2.127155780016134
+    },
+    {
+      "game_idx": 19,
+      "winner": 0,
+      "vps": [
+        24,
+        18,
+        17
+      ],
+      "ep_steps": 214,
+      "avg_mcts_time": 1.9045960458578588
+    }
+  ]
+}

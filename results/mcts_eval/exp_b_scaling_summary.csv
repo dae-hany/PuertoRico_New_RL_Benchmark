@@ -1,0 +1,4 @@
+num_simulations,max_rollout_depth,games_per_config,win_rate,win_lo,win_hi,mean_vp,std_vp,mean_ep_len,mean_mcts_time_s
+50,50,20,1.0,0.8389,1.0,35.1,11.71,327.2,0.534
+100,50,20,1.0,0.8389,1.0,34.25,7.38,304.4,1.096
+200,50,20,1.0,0.8389,1.0,37.55,8.43,309.8,2.046
