@@ -10,11 +10,13 @@ Usage:
 Agent tokens:
   ppo    — PPOAgent loaded from --checkpoint
   random — RandomBot (stateless uniform-random)
-  ava    — ActionValueAgent (one-step lookahead heuristic)
+  ava    — ActionValueAgent (one-step lookahead heuristic, pure Δ_i⁺ greedy)
+  mcts   — MCTSAgent (Max^N UCT planning, uses --mcts_sims / --mcts_depth)
 
 Outputs:
   - Formatted table to stdout
-  - JSON result file to results/eval_<timestamp>.json
+  - JSON result file saved to --out_dir
+  - If --log_roles: role distribution JSON saved alongside
 """
 
 import argparse
@@ -35,6 +37,8 @@ from env.wrappers import CleanRLAECWrapper
 from agents.ppo_agent import PPOAgent
 from agents.heuristic_bots import RandomBot
 from agents.action_value_agent import ActionValueAgent
+from agents.mcts_agent import MCTSAgent
+from configs.constants import Role
 
 OBS_DIM = 293
 ACT_DIM = 200
@@ -63,7 +67,9 @@ def make_env(seed=None):
 
 # ── agent builder ─────────────────────────────────────────────────────────────
 
-def build_agents(tokens: list[str], checkpoint: str, device: str) -> list:
+def build_agents(tokens: list[str], checkpoint: str, device: str,
+                 mcts_sims: int = 200, mcts_depth: int = 100,
+                 checkpoint2: str | None = None) -> list:
     agents = []
     ppo_loaded = None
 
@@ -83,12 +89,27 @@ def build_agents(tokens: list[str], checkpoint: str, device: str) -> list:
                 print(f"Loaded PPO checkpoint: {checkpoint}  "
                       f"(step={ckpt.get('step', '?')})")
             agents.append(ppo_loaded)
+        elif tok == "ppo2":
+            if checkpoint2 is None:
+                raise ValueError("--checkpoint2 is required when using 'ppo2' agent token")
+            if not os.path.exists(checkpoint2):
+                raise FileNotFoundError(f"Checkpoint2 not found: {checkpoint2}")
+            ckpt2 = torch.load(checkpoint2, map_location=device)
+            ppo2 = PPOAgent(obs_dim=OBS_DIM, action_dim=ACT_DIM).to(device)
+            ppo2.load_state_dict(ckpt2["model_state"])
+            ppo2.eval()
+            agents.append(ppo2)
+            print(f"Loaded PPO2 checkpoint: {checkpoint2}  (step={ckpt2.get('step', '?')})")
         elif tok == "random":
             agents.append(RandomBot())
         elif tok == "ava":
             agents.append(ActionValueAgent())
+        elif tok == "mcts":
+            agents.append(MCTSAgent(num_simulations=mcts_sims,
+                                    max_rollout_depth=mcts_depth))
+            print(f"MCTS agent: sims={mcts_sims}, depth={mcts_depth}")
         else:
-            raise ValueError(f"Unknown agent token '{tok}'. Use: ppo, random, ava")
+            raise ValueError(f"Unknown agent token '{tok}'. Use: ppo, ppo2, random, ava, mcts")
 
     if len(agents) != 3:
         raise ValueError(f"Need exactly 3 agents for a 3-player game, got {len(agents)}")
@@ -97,10 +118,13 @@ def build_agents(tokens: list[str], checkpoint: str, device: str) -> list:
 
 # ── single episode ────────────────────────────────────────────────────────────
 
-def run_episode(agents: list, seed: int | None, device: str) -> dict:
+def run_episode(agents: list, seed: int | None, device: str,
+                log_roles: bool = False) -> dict:
     env = make_env(seed)
     env.reset()
     ep_steps = 0
+    # role_counts[player_idx][role_idx] tallied when action <= 7 (role selection)
+    role_counts = [[0] * 8 for _ in range(3)] if log_roles else None
 
     while env.agents:
         agent_name = env.agent_selection
@@ -124,7 +148,12 @@ def run_episode(agents: list, seed: int | None, device: str) -> dict:
 
         with torch.no_grad():
             action_t, _, _, _ = agent.get_action_and_value(obs_t, mask_t)
-        env.step(int(action_t.item()))
+        action = int(action_t.item())
+
+        if log_roles and action <= 7:
+            role_counts[p_idx][action] += 1
+
+        env.step(action)
         ep_steps += 1
 
     base    = env.unwrapped
@@ -134,31 +163,39 @@ def run_episode(agents: list, seed: int | None, device: str) -> dict:
     winners = [i for i, s in enumerate(scores)
                if s[0] == best_vp and s[1] == best_tb]
 
-    return {
+    result = {
         "winner":    winners[0] if len(winners) == 1 else -1,
         "winners":   winners,
         "total_vp":  [s[0] for s in scores],
         "ep_steps":  ep_steps,
     }
+    if log_roles:
+        result["role_counts"] = role_counts
+    return result
 
 
 # ── main evaluation ───────────────────────────────────────────────────────────
 
 def evaluate(agents: list, n_games: int, tokens: list[str],
-             device: str, seed_offset: int) -> dict:
+             device: str, seed_offset: int, log_roles: bool = False) -> dict:
     wins   = [0] * 3
     vps    = [[] for _ in range(3)]
     ep_lens = []
+    role_totals = [[0] * 8 for _ in range(3)] if log_roles else None
 
     t0 = time.time()
     for g in range(n_games):
         seed  = g + seed_offset
-        stats = run_episode(agents, seed, device)
+        stats = run_episode(agents, seed, device, log_roles=log_roles)
         for w in stats["winners"]:
             wins[w] += 1.0 / len(stats["winners"])
         for i, vp in enumerate(stats["total_vp"]):
             vps[i].append(vp)
         ep_lens.append(stats["ep_steps"])
+        if log_roles:
+            for p in range(3):
+                for r in range(8):
+                    role_totals[p][r] += stats["role_counts"][p][r]
 
         if (g + 1) % max(1, n_games // 10) == 0:
             elapsed = time.time() - t0
@@ -179,6 +216,12 @@ def evaluate(agents: list, n_games: int, tokens: list[str],
         "std_ep_len":  float(np.std(ep_lens)),
         "elapsed_s":   round(elapsed, 1),
     }
+    if log_roles:
+        role_names = [r.name for r in Role]
+        result["role_distributions"] = [
+            {role_names[r]: role_totals[p][r] for r in range(len(role_names))}
+            for p in range(3)
+        ]
     return result
 
 
@@ -225,15 +268,23 @@ def parse_args():
     p = argparse.ArgumentParser(description="Puerto Rico Agent Evaluation")
     p.add_argument("--checkpoint", type=str, default="",
                    help="Path to PPO checkpoint (.pt), required if 'ppo' is in --agents")
+    p.add_argument("--checkpoint2", type=str, default=None,
+                   help="Second PPO checkpoint for head-to-head comparison (used with ppo2 token)")
     p.add_argument("--agents", nargs=3, default=["ppo", "random", "random"],
                    metavar="AGENT",
-                   help="3 agent tokens: ppo | random | ava (e.g. ppo random random)")
+                   help="3 agent tokens: ppo | ppo2 | random | ava | mcts")
     p.add_argument("--n_games",    type=int, default=1000)
     p.add_argument("--device",     type=str, default="auto")
     p.add_argument("--seed",       type=int, default=0,
                    help="Seed offset for episode RNG")
     p.add_argument("--out_dir",    type=str, default="results",
                    help="Directory for output JSON")
+    p.add_argument("--mcts_sims",  type=int, default=200,
+                   help="MCTS simulation budget per move (used when 'mcts' token present)")
+    p.add_argument("--mcts_depth", type=int, default=100,
+                   help="MCTS max rollout depth (use None for full rollout)")
+    p.add_argument("--log_roles",  action="store_true",
+                   help="Track and save role selection distributions per player")
     return p.parse_args()
 
 
@@ -247,8 +298,11 @@ def main():
     print(f"Device: {device}")
     print(f"Agents: {args.agents}")
 
-    agents = build_agents(args.agents, args.checkpoint, device)
-    result = evaluate(agents, args.n_games, args.agents, device, args.seed)
+    agents = build_agents(args.agents, args.checkpoint, device,
+                          mcts_sims=args.mcts_sims, mcts_depth=args.mcts_depth,
+                          checkpoint2=args.checkpoint2)
+    result = evaluate(agents, args.n_games, args.agents, device, args.seed,
+                      log_roles=args.log_roles)
     print_results(result)
 
     os.makedirs(args.out_dir, exist_ok=True)
@@ -257,6 +311,16 @@ def main():
     with open(out_path, "w") as f:
         json.dump(result, f, indent=2)
     print(f"  Results saved → {out_path}")
+
+    if args.log_roles:
+        roles_path = os.path.join(args.out_dir, f"roles_{ts}.json")
+        roles_data = {
+            "tokens": args.agents,
+            "role_distributions": result["role_distributions"],
+        }
+        with open(roles_path, "w") as f:
+            json.dump(roles_data, f, indent=2)
+        print(f"  Role distributions → {roles_path}")
 
 
 if __name__ == "__main__":

@@ -50,17 +50,21 @@ N_PLAYERS = 3
 
 # ── environment factory ────────────────────────────────────────────────────────
 
-def make_env():
+def make_env(obs_mode: str = 'full'):
     env = PuertoRicoEnv(num_players=N_PLAYERS, random_seed_mode=True)
-    return CleanRLAECWrapper(env)
+    return CleanRLAECWrapper(env, obs_mode=obs_mode)
 
 
 # ── single-env rollout collection ─────────────────────────────────────────────
 
-def collect_rollout_one_env(env, agent, num_steps: int, device: str):
+def collect_rollout_one_env(env, agent, num_steps: int, device: str,
+                             training_mode: str = 'self_play'):
     """
     Collect num_steps AEC steps from one environment using the shared policy.
-    Returns arrays and episode-level statistics.
+
+    training_mode='self_play'   — all agents use shared policy (standard)
+    training_mode='fixed_random'— only player_0 trained; opponents use RandomBot
+                                  (exactly num_steps player_0 transitions stored)
     """
     obs_buf  = np.zeros((num_steps, OBS_DIM), dtype=np.float32)
     act_buf  = np.zeros(num_steps,            dtype=np.int64)
@@ -74,6 +78,8 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str):
     ep_vps    = []
     ep_lens   = []
     ep_step_count = 0
+
+    random_bots = [RandomBot(), RandomBot()] if training_mode == 'fixed_random' else None
 
     env.reset()
     step = 0
@@ -107,6 +113,18 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str):
         obs_t  = torch.FloatTensor(flat).unsqueeze(0).to(device)
         mask_t = torch.FloatTensor(mask).unsqueeze(0).to(device)
 
+        if training_mode == 'fixed_random':
+            p_idx = int(agent_name.split('_')[1])
+            if p_idx != 0:
+                with torch.no_grad():
+                    action_t, _, _, _ = random_bots[p_idx - 1].get_action_and_value(obs_t, mask_t)
+                env.step(int(action_t.item()))
+                ep_step_count += 1
+                if not env.agents:
+                    env.reset()
+                    ep_step_count = 0
+                continue
+
         with torch.no_grad():
             action, logp, _, value = agent.get_action_and_value(obs_t, mask_t)
 
@@ -134,13 +152,24 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str):
     # Bootstrap value at end of rollout
     bootstrap_val = 0.0
     if env.agents:
-        cur = env.agent_selection
-        if not env.terminations.get(cur, False) and not env.truncations.get(cur, False):
-            obs  = env.observe(cur)
-            obs_t  = torch.FloatTensor(obs["observation"]).unsqueeze(0).to(device)
-            mask_t = torch.FloatTensor(obs["action_mask"]).unsqueeze(0).to(device)
-            with torch.no_grad():
-                bootstrap_val = float(agent.get_value(obs_t).item())
+        if training_mode == 'fixed_random':
+            # Always bootstrap from player_0's perspective (rollout may end on an opponent's turn)
+            if ("player_0" in env.agents and
+                    not env.terminations.get("player_0", False) and
+                    not env.truncations.get("player_0", False)):
+                obs = env.observe("player_0")
+                obs_t  = torch.FloatTensor(obs["observation"]).unsqueeze(0).to(device)
+                mask_t = torch.FloatTensor(obs["action_mask"]).unsqueeze(0).to(device)
+                with torch.no_grad():
+                    bootstrap_val = float(agent.get_value(obs_t).item())
+        else:
+            cur = env.agent_selection
+            if not env.terminations.get(cur, False) and not env.truncations.get(cur, False):
+                obs  = env.observe(cur)
+                obs_t  = torch.FloatTensor(obs["observation"]).unsqueeze(0).to(device)
+                mask_t = torch.FloatTensor(obs["action_mask"]).unsqueeze(0).to(device)
+                with torch.no_grad():
+                    bootstrap_val = float(agent.get_value(obs_t).item())
 
     return (obs_buf, act_buf, logp_buf, val_buf, rew_buf, done_buf, mask_buf,
             bootstrap_val, ep_wins, ep_vps, ep_lens)
@@ -215,13 +244,13 @@ def ppo_update(agent, optimizer, obs_buf, act_buf, logp_buf, adv_buf, ret_buf,
 
 # ── in-training evaluation (PPO vs Random × 2) ────────────────────────────────
 
-def run_eval(agent, n_episodes: int, device: str) -> dict:
+def run_eval(agent, n_episodes: int, device: str, obs_mode: str = 'full') -> dict:
     """Run n_episodes of PPO (player_0) vs 2 RandomBots. Returns stats dict."""
     random_agents = [RandomBot(), RandomBot()]
     wins, vps, ep_lens = [], [], []
 
     for _ in range(n_episodes):
-        env = make_env()
+        env = make_env(obs_mode=obs_mode)
         env.reset()
         ep_step = 0
 
@@ -313,7 +342,7 @@ def train(args):
     )
 
     # Build envs once; reuse across rollouts
-    envs = [make_env() for _ in range(args.num_envs)]
+    envs = [make_env(obs_mode=args.obs_mode) for _ in range(args.num_envs)]
 
     global_step      = 0
     update_count     = 0
@@ -339,7 +368,8 @@ def train(args):
 
         for env in envs:
             (o, a, lp, v, r, d, m, bv,
-             ew, evp, el) = collect_rollout_one_env(env, agent, args.n_steps, device)
+             ew, evp, el) = collect_rollout_one_env(env, agent, args.n_steps, device,
+                                                     training_mode=args.training_mode)
             all_obs.append(o);  all_act.append(a);   all_logp.append(lp)
             all_val.append(v);  all_rew.append(r);   all_done.append(d)
             all_mask.append(m); all_boot.append(bv)
@@ -403,7 +433,7 @@ def train(args):
             agent.eval()
             print(f"  [eval] running {args.eval_episodes} games…", flush=True)
             t_eval = time.time()
-            stats = run_eval(agent, args.eval_episodes, device)
+            stats = run_eval(agent, args.eval_episodes, device, obs_mode=args.obs_mode)
             elapsed_eval = time.time() - t_eval
             with open(eval_csv, "a", newline="") as f:
                 csv.writer(f).writerow([
@@ -480,6 +510,14 @@ def parse_args():
     p.add_argument("--out_dir",         type=str,   default="results/ppo_v2")
     p.add_argument("--device",          type=str,   default="auto")
     p.add_argument("--use_wandb",       action="store_true", default=False)
+    p.add_argument("--obs_mode",        type=str, default="full",
+                   choices=["full", "self_only"],
+                   help="Observation mode: full (all players visible) or "
+                        "self_only (opponent dims zeroed, for RQ3-C2 ablation)")
+    p.add_argument("--training_mode",   type=str, default="self_play",
+                   choices=["self_play", "fixed_random"],
+                   help="self_play: shared policy for all agents (standard self-play); "
+                        "fixed_random: only player_0 trained, opponents are fixed RandomBot")
     return p.parse_args()
 
 

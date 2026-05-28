@@ -11,18 +11,28 @@ class CleanRLAECWrapper(BaseWrapper):
     Specifically, this flattens the nested dictionary observation into a 1D array
     while keeping the action_mask available in the info dict or separate,
     depending on how CleanRL handles invalid action masking.
-    
+
     Standard CleanRL MARL for PettingZoo expects the observation to be flattened.
+
+    obs_mode:
+      'full'      — all player states visible (default)
+      'self_only' — opponent dims zeroed out; layout is [global(74)|self(73)|opp1(73)|opp2(73)]
     """
-    def __init__(self, env: AECEnv):
+    # Obs layout constants (3-player)
+    _GLOBAL_DIM     = 74
+    _PER_PLAYER_DIM = 73
+
+    def __init__(self, env: AECEnv, obs_mode: str = 'full'):
         super().__init__(env)
-        
+        assert obs_mode in ('full', 'self_only'), f"Unknown obs_mode: {obs_mode}"
+        self.obs_mode = obs_mode
+
         # Flatten the observation space, except the action_mask
         self._orig_obs_space = env.observation_space(env.possible_agents[0])
-        
+
         # Calculate flattened size
         self._flat_size = self._get_flat_size(self._orig_obs_space["observation"])
-        
+
         # Redefine observation spaces
         self.observation_spaces = {}
         for agent in env.possible_agents:
@@ -59,9 +69,19 @@ class CleanRLAECWrapper(BaseWrapper):
 
     def observe(self, agent: str):
         obs = self.env.observe(agent)
-        
         flat_obs = self._flatten_obs(obs["observation"])
-        
+
+        if self.obs_mode == 'self_only':
+            # Zero out all opponent player dims; keep global + own player dims.
+            # Layout: [global(74) | player_0(73) | player_1(73) | player_2(73)]
+            p_idx = int(agent.split('_')[1])
+            flat_obs = flat_obs.copy()
+            for j in range(3):
+                if j != p_idx:
+                    lo = self._GLOBAL_DIM + j * self._PER_PLAYER_DIM
+                    hi = lo + self._PER_PLAYER_DIM
+                    flat_obs[lo:hi] = 0.0
+
         return {
             "observation": flat_obs,
             "action_mask": obs["action_mask"]
