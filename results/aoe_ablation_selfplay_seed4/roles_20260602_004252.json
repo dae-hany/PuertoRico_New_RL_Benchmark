@@ -1,0 +1,39 @@
+{
+  "tokens": [
+    "ppo",
+    "random",
+    "random"
+  ],
+  "role_distributions": [
+    {
+      "SETTLER": 9555,
+      "MAYOR": 6746,
+      "BUILDER": 8571,
+      "CRAFTSMAN": 6856,
+      "TRADER": 6130,
+      "CAPTAIN": 6514,
+      "PROSPECTOR_1": 0,
+      "PROSPECTOR_2": 0
+    },
+    {
+      "SETTLER": 7041,
+      "MAYOR": 7391,
+      "BUILDER": 7140,
+      "CRAFTSMAN": 7615,
+      "TRADER": 7706,
+      "CAPTAIN": 7479,
+      "PROSPECTOR_1": 0,
+      "PROSPECTOR_2": 0
+    },
+    {
+      "SETTLER": 7277,
+      "MAYOR": 7333,
+      "BUILDER": 7314,
+      "CRAFTSMAN": 7434,
+      "TRADER": 7590,
+      "CAPTAIN": 7424,
+      "PROSPECTOR_1": 0,
+      "PROSPECTOR_2": 0
+    }
+  ]
+}

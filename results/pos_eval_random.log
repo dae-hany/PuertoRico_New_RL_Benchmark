@@ -1,0 +1,34 @@
+Device: cpu
+Agents: ['random', 'random', 'random']
+  100/1000 games | elapsed 11s
+  200/1000 games | elapsed 21s
+  300/1000 games | elapsed 29s
+  400/1000 games | elapsed 37s
+  500/1000 games | elapsed 46s
+  600/1000 games | elapsed 54s
+  700/1000 games | elapsed 63s
+  800/1000 games | elapsed 70s
+  900/1000 games | elapsed 79s
+  1000/1000 games | elapsed 87s
+
+============================================================
+  Evaluation: 1000 games
+============================================================
+
+  Win rates (95% CI, Wilson):
+    player_0 [random] : 0.336 ± 0.029  [0.307, 0.366]
+    player_1 [random] : 0.339 ± 0.029  [0.309, 0.368]
+    player_2 [random] : 0.326 ± 0.029  [0.298, 0.356]
+
+  Mean VP ± std:
+    player_0 [random] : 28.0 ± 9.7
+    player_1 [random] : 28.0 ± 9.9
+    player_2 [random] : 27.9 ± 9.8
+
+  Mean game length : 321.8 ± 76.1 steps
+  Elapsed          : 87.0s
+
+  Sum of win rates : 1.000  ✓
+============================================================
+
+  Results saved → results/pos_eval/random_ctrl/eval_20260528_095549.json

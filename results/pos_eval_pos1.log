@@ -1,0 +1,35 @@
+Device: cpu
+Agents: ['random', 'ppo', 'random']
+Loaded PPO checkpoint: results/ppo_v2/checkpoints/ckpt_04014080.pt  (step=4014080)
+  100/1000 games | elapsed 15s
+  200/1000 games | elapsed 30s
+  300/1000 games | elapsed 45s
+  400/1000 games | elapsed 59s
+  500/1000 games | elapsed 74s
+  600/1000 games | elapsed 88s
+  700/1000 games | elapsed 105s
+  800/1000 games | elapsed 120s
+  900/1000 games | elapsed 134s
+  1000/1000 games | elapsed 149s
+
+============================================================
+  Evaluation: 1000 games
+============================================================
+
+  Win rates (95% CI, Wilson):
+    player_0 [random] : 0.329 ± 0.029  [0.301, 0.359]
+    player_1 [ppo   ] : 0.302 ± 0.028  [0.274, 0.331]
+    player_2 [random] : 0.368 ± 0.030  [0.339, 0.398]
+
+  Mean VP ± std:
+    player_0 [random] : 26.4 ± 10.1
+    player_1 [ppo   ] : 26.0 ± 9.0
+    player_2 [random] : 26.5 ± 9.7
+
+  Mean game length : 305.7 ± 87.1 steps
+  Elapsed          : 148.5s
+
+  Sum of win rates : 1.000  ✓
+============================================================
+
+  Results saved → results/pos_eval/pos1/eval_20260528_095706.json

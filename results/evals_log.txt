@@ -1,0 +1,153 @@
+[2026. 05. 28. (목) 00:15:54 KST] Waiting for PPO training (PID 1784259) to finish...
+[2026. 05. 28. (목) 04:50:12 KST] PPO training done. Starting evaluations.
+[2026. 05. 28. (목) 04:50:12 KST] RQ1: PPO vs Random×2 (1000 games)...
+Device: cpu
+Agents: ['ppo', 'random', 'random']
+Loaded PPO checkpoint: results/ppo_v2/checkpoints/ckpt_final.pt  (step=5013504)
+  100/1000 games | elapsed 16s
+  200/1000 games | elapsed 32s
+  300/1000 games | elapsed 48s
+  400/1000 games | elapsed 63s
+  500/1000 games | elapsed 78s
+  600/1000 games | elapsed 94s
+  700/1000 games | elapsed 109s
+  800/1000 games | elapsed 124s
+  900/1000 games | elapsed 139s
+  1000/1000 games | elapsed 154s
+
+============================================================
+  Evaluation: 1000 games
+============================================================
+
+  Win rates (95% CI, Wilson):
+    player_0 [ppo   ] : 0.322 ± 0.029  [0.294, 0.352]
+    player_1 [random] : 0.332 ± 0.029  [0.304, 0.362]
+    player_2 [random] : 0.346 ± 0.029  [0.317, 0.376]
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 28.6 ± 9.9
+    player_1 [random] : 28.7 ± 10.2
+    player_2 [random] : 28.7 ± 9.9
+
+  Mean game length : 317.8 ± 78.1 steps
+  Elapsed          : 154.4s
+
+  Sum of win rates : 1.000  ✓
+============================================================
+
+  Results saved → results/rq1_learnability/eval_20260528_045248.json
+[2026. 05. 28. (목) 04:52:48 KST] RQ1 done.
+[2026. 05. 28. (목) 04:52:48 KST] RQ3-C1: PPO vs AVA vs Random (1000 games, log_roles)...
+Device: cpu
+Agents: ['ppo', 'ava', 'random']
+Loaded PPO checkpoint: results/ppo_v2/checkpoints/ckpt_final.pt  (step=5013504)
+  100/1000 games | elapsed 18s
+  200/1000 games | elapsed 35s
+  300/1000 games | elapsed 52s
+  400/1000 games | elapsed 69s
+  500/1000 games | elapsed 87s
+  600/1000 games | elapsed 105s
+  700/1000 games | elapsed 122s
+  800/1000 games | elapsed 139s
+  900/1000 games | elapsed 156s
+  1000/1000 games | elapsed 173s
+
+============================================================
+  Evaluation: 1000 games
+============================================================
+
+  Win rates (95% CI, Wilson):
+    player_0 [ppo   ] : 0.059 ± 0.015  [0.046, 0.075]
+    player_1 [ava   ] : 0.888 ± 0.020  [0.867, 0.906]
+    player_2 [random] : 0.053 ± 0.014  [0.041, 0.069]
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 26.0 ± 7.7
+    player_1 [ava   ] : 43.0 ± 12.7
+    player_2 [random] : 25.4 ± 7.7
+
+  Mean game length : 351.4 ± 74.7 steps
+  Elapsed          : 173.3s
+
+  Sum of win rates : 1.000  ✓
+============================================================
+
+  Results saved → results/rq3_c1_greedy/eval_20260528_045543.json
+  Role distributions → results/rq3_c1_greedy/roles_20260528_045543.json
+[2026. 05. 28. (목) 04:55:43 KST] RQ3-C1 (ppo vs ava) done.
+[2026. 05. 28. (목) 04:55:43 KST] RQ3-C1: AVA vs Random×2 (1000 games, sanity check)...
+Device: cpu
+Agents: ['ava', 'random', 'random']
+  100/1000 games | elapsed 11s
+  200/1000 games | elapsed 21s
+  300/1000 games | elapsed 32s
+  400/1000 games | elapsed 42s
+  500/1000 games | elapsed 53s
+  600/1000 games | elapsed 63s
+  700/1000 games | elapsed 73s
+  800/1000 games | elapsed 84s
+  900/1000 games | elapsed 94s
+  1000/1000 games | elapsed 104s
+
+============================================================
+  Evaluation: 1000 games
+============================================================
+
+  Win rates (95% CI, Wilson):
+    player_0 [ava   ] : 0.903 ± 0.018  [0.884, 0.921]
+    player_1 [random] : 0.041 ± 0.012  [0.030, 0.054]
+    player_2 [random] : 0.056 ± 0.014  [0.043, 0.072]
+
+  Mean VP ± std:
+    player_0 [ava   ] : 42.5 ± 12.6
+    player_1 [random] : 24.8 ± 7.6
+    player_2 [random] : 24.5 ± 7.6
+
+  Mean game length : 356.1 ± 74.7 steps
+  Elapsed          : 104.5s
+
+  Sum of win rates : 1.000  ✓
+============================================================
+
+  Results saved → results/rq3_c1_ava_baseline/eval_20260528_045729.json
+  Role distributions → results/rq3_c1_ava_baseline/roles_20260528_045729.json
+[2026. 05. 28. (목) 04:57:29 KST] RQ3-C1 (ava baseline) done.
+[2026. 05. 28. (목) 04:57:29 KST] RQ2: MCTS vs PPO vs Random (200 games, sims=200, depth=100)...
+Device: cpu
+Agents: ['mcts', 'ppo', 'random']
+MCTS agent: sims=200, depth=100
+Loaded PPO checkpoint: results/ppo_v2/checkpoints/ckpt_final.pt  (step=5013504)
+  20/200 games | elapsed 7043s
+  40/200 games | elapsed 14370s
+  60/200 games | elapsed 21636s
+  80/200 games | elapsed 28982s
+  100/200 games | elapsed 35456s
+  120/200 games | elapsed 43087s
+  140/200 games | elapsed 51117s
+  160/200 games | elapsed 59360s
+  180/200 games | elapsed 68130s
+  200/200 games | elapsed 78174s
+
+============================================================
+  Evaluation: 200 games
+============================================================
+
+  Win rates (95% CI, Wilson):
+    player_0 [mcts  ] : 0.995 ± 0.013  [0.972, 0.999]
+    player_1 [ppo   ] : 0.000 ± 0.009  [0.000, 0.019]
+    player_2 [random] : 0.005 ± 0.013  [0.001, 0.028]
+
+  Mean VP ± std:
+    player_0 [mcts  ] : 42.8 ± 9.5
+    player_1 [ppo   ] : 23.8 ± 8.1
+    player_2 [random] : 25.4 ± 8.3
+
+  Mean game length : 310.0 ± 76.2 steps
+  Elapsed          : 78173.7s
+
+  Sum of win rates : 1.000  ✓
+============================================================
+
+  Results saved → results/rq2_difficulty/eval_20260529_024024.json
+[2026. 05. 29. (금) 02:40:24 KST] RQ2 done.
+[2026. 05. 29. (금) 02:40:24 KST] All evaluations complete.

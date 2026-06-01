@@ -1,0 +1,72 @@
+{
+  "n_games": 1000,
+  "tokens": [
+    "ppo",
+    "random",
+    "random"
+  ],
+  "win_rates": [
+    0.3745,
+    0.317,
+    0.3085
+  ],
+  "win_ci_95": [
+    [
+      0.34454556765087635,
+      0.40441881079289416
+    ],
+    [
+      0.2889069882932849,
+      0.3464936565893341
+    ],
+    [
+      0.2801657299627953,
+      0.3373037990943787
+    ]
+  ],
+  "mean_vp": [
+    25.551,
+    24.171,
+    24.28
+  ],
+  "std_vp": [
+    9.623689469221251,
+    9.94644454063863,
+    10.165018445630091
+  ],
+  "mean_ep_len": 235.473,
+  "std_ep_len": 41.58395448968268,
+  "elapsed_s": 154.5,
+  "role_distributions": [
+    {
+      "SETTLER": 8100,
+      "MAYOR": 7343,
+      "BUILDER": 8127,
+      "CRAFTSMAN": 6565,
+      "TRADER": 6443,
+      "CAPTAIN": 6814,
+      "PROSPECTOR_1": 0,
+      "PROSPECTOR_2": 0
+    },
+    {
+      "SETTLER": 7121,
+      "MAYOR": 7245,
+      "BUILDER": 7034,
+      "CRAFTSMAN": 7228,
+      "TRADER": 7443,
+      "CAPTAIN": 7321,
+      "PROSPECTOR_1": 0,
+      "PROSPECTOR_2": 0
+    },
+    {
+      "SETTLER": 7260,
+      "MAYOR": 7205,
+      "BUILDER": 6998,
+      "CRAFTSMAN": 7272,
+      "TRADER": 7401,
+      "CAPTAIN": 7256,
+      "PROSPECTOR_1": 0,
+      "PROSPECTOR_2": 0
+    }
+  ]
+}

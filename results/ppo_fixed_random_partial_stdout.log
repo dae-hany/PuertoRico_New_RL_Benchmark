@@ -1,0 +1,561 @@
+Device: cuda:1
+Training PPO | total_timesteps=5,000,000 | num_envs=8 | n_steps=2048 | gamma=1.0 | lr=0.0003
+step=   16,384 | wr=0.373 | vp=28.2 | pg=-0.0228 v=0.0701 | sps=242
+step=   32,768 | wr=0.347 | vp=27.9 | pg=-0.0372 v=0.0230 | sps=234
+step=   49,152 | wr=0.327 | vp=28.3 | pg=-0.0519 v=0.0176 | sps=229
+step=   65,536 | wr=0.330 | vp=29.1 | pg=-0.0577 v=0.0120 | sps=232
+  [eval] running 200 games…
+  [eval] step=65,536 | win_rate=0.355 | mean_vp=30.0 | ep_len=330 | elapsed=91s
+step=   81,920 | wr=0.336 | vp=30.2 | pg=-0.0597 v=0.0111 | sps=186
+step=   98,304 | wr=0.370 | vp=31.2 | pg=-0.0613 v=0.0110 | sps=193
+step=  114,688 | wr=0.398 | vp=32.1 | pg=-0.0647 v=0.0084 | sps=201
+  [eval] running 200 games…
+  [eval] step=114,688 | win_rate=0.430 | mean_vp=33.2 | ep_len=341 | elapsed=97s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00114688.pt
+step=  131,072 | wr=0.426 | vp=32.7 | pg=-0.0642 v=0.0099 | sps=178
+step=  147,456 | wr=0.448 | vp=32.7 | pg=-0.0639 v=0.0072 | sps=185
+step=  163,840 | wr=0.458 | vp=33.1 | pg=-0.0633 v=0.0064 | sps=191
+  [eval] running 200 games…
+  [eval] step=163,840 | win_rate=0.525 | mean_vp=33.4 | ep_len=349 | elapsed=96s
+step=  180,224 | wr=0.508 | vp=33.3 | pg=-0.0642 v=0.0072 | sps=178
+step=  196,608 | wr=0.496 | vp=32.9 | pg=-0.0659 v=0.0071 | sps=183
+step=  212,992 | wr=0.522 | vp=33.6 | pg=-0.0676 v=0.0059 | sps=188
+  [eval] running 200 games…
+  [eval] step=212,992 | win_rate=0.585 | mean_vp=34.1 | ep_len=348 | elapsed=102s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00212992.pt
+step=  229,376 | wr=0.546 | vp=33.9 | pg=-0.0674 v=0.0056 | sps=177
+step=  245,760 | wr=0.536 | vp=34.2 | pg=-0.0642 v=0.0061 | sps=181
+step=  262,144 | wr=0.582 | vp=34.9 | pg=-0.0653 v=0.0045 | sps=184
+  [eval] running 200 games…
+  [eval] step=262,144 | win_rate=0.585 | mean_vp=33.8 | ep_len=351 | elapsed=109s
+step=  278,528 | wr=0.584 | vp=34.5 | pg=-0.0656 v=0.0050 | sps=173
+step=  294,912 | wr=0.570 | vp=34.1 | pg=-0.0624 v=0.0046 | sps=176
+step=  311,296 | wr=0.558 | vp=33.4 | pg=-0.0631 v=0.0049 | sps=179
+  [eval] running 200 games…
+  [eval] step=311,296 | win_rate=0.560 | mean_vp=34.1 | ep_len=367 | elapsed=121s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00311296.pt
+step=  327,680 | wr=0.506 | vp=32.8 | pg=-0.0640 v=0.0037 | sps=170
+step=  344,064 | wr=0.492 | vp=32.9 | pg=-0.0622 v=0.0040 | sps=172
+step=  360,448 | wr=0.468 | vp=33.2 | pg=-0.0640 v=0.0038 | sps=174
+  [eval] running 200 games…
+  [eval] step=360,448 | win_rate=0.500 | mean_vp=34.3 | ep_len=355 | elapsed=107s
+step=  376,832 | wr=0.484 | vp=34.1 | pg=-0.0625 v=0.0039 | sps=168
+step=  393,216 | wr=0.502 | vp=34.7 | pg=-0.0643 v=0.0040 | sps=170
+step=  409,600 | wr=0.486 | vp=35.0 | pg=-0.0617 v=0.0033 | sps=172
+  [eval] running 200 games…
+  [eval] step=409,600 | win_rate=0.485 | mean_vp=34.9 | ep_len=364 | elapsed=107s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00409600.pt
+step=  425,984 | wr=0.488 | vp=34.3 | pg=-0.0623 v=0.0031 | sps=166
+step=  442,368 | wr=0.478 | vp=33.8 | pg=-0.0577 v=0.0028 | sps=168
+step=  458,752 | wr=0.454 | vp=33.0 | pg=-0.0618 v=0.0028 | sps=170
+  [eval] running 200 games…
+  [eval] step=458,752 | win_rate=0.430 | mean_vp=32.7 | ep_len=367 | elapsed=107s
+step=  475,136 | wr=0.446 | vp=32.7 | pg=-0.0625 v=0.0029 | sps=165
+step=  491,520 | wr=0.436 | vp=32.8 | pg=-0.0615 v=0.0025 | sps=167
+step=  507,904 | wr=0.438 | vp=32.6 | pg=-0.0629 v=0.0028 | sps=169
+  [eval] running 200 games…
+  [eval] step=507,904 | win_rate=0.375 | mean_vp=31.1 | ep_len=371 | elapsed=105s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00507904.pt
+step=  524,288 | wr=0.396 | vp=32.0 | pg=-0.0591 v=0.0022 | sps=165
+step=  540,672 | wr=0.394 | vp=31.5 | pg=-0.0592 v=0.0018 | sps=166
+step=  557,056 | wr=0.372 | vp=30.8 | pg=-0.0551 v=0.0024 | sps=168
+  [eval] running 200 games…
+  [eval] step=557,056 | win_rate=0.435 | mean_vp=31.7 | ep_len=392 | elapsed=115s
+step=  573,440 | wr=0.362 | vp=30.9 | pg=-0.0590 v=0.0020 | sps=164
+step=  589,824 | wr=0.372 | vp=30.6 | pg=-0.0559 v=0.0021 | sps=165
+step=  606,208 | wr=0.372 | vp=30.7 | pg=-0.0594 v=0.0017 | sps=167
+  [eval] running 200 games…
+  [eval] step=606,208 | win_rate=0.450 | mean_vp=29.9 | ep_len=389 | elapsed=107s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00606208.pt
+step=  622,592 | wr=0.376 | vp=30.6 | pg=-0.0553 v=0.0023 | sps=163
+step=  638,976 | wr=0.390 | vp=30.2 | pg=-0.0565 v=0.0021 | sps=165
+step=  655,360 | wr=0.390 | vp=29.6 | pg=-0.0550 v=0.0019 | sps=166
+  [eval] running 200 games…
+  [eval] step=655,360 | win_rate=0.380 | mean_vp=29.0 | ep_len=388 | elapsed=105s
+step=  671,744 | wr=0.404 | vp=29.1 | pg=-0.0577 v=0.0018 | sps=163
+step=  688,128 | wr=0.400 | vp=29.5 | pg=-0.0533 v=0.0016 | sps=165
+step=  704,512 | wr=0.392 | vp=29.0 | pg=-0.0512 v=0.0014 | sps=166
+  [eval] running 200 games…
+  [eval] step=704,512 | win_rate=0.370 | mean_vp=28.0 | ep_len=379 | elapsed=103s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00704512.pt
+step=  720,896 | wr=0.356 | vp=28.2 | pg=-0.0527 v=0.0013 | sps=164
+step=  737,280 | wr=0.340 | vp=27.7 | pg=-0.0544 v=0.0010 | sps=165
+step=  753,664 | wr=0.312 | vp=26.4 | pg=-0.0509 v=0.0015 | sps=166
+  [eval] running 200 games…
+  [eval] step=753,664 | win_rate=0.260 | mean_vp=24.4 | ep_len=376 | elapsed=102s
+step=  770,048 | wr=0.302 | vp=25.3 | pg=-0.0527 v=0.0014 | sps=164
+step=  786,432 | wr=0.276 | vp=24.7 | pg=-0.0532 v=0.0014 | sps=165
+step=  802,816 | wr=0.266 | vp=24.6 | pg=-0.0508 v=0.0013 | sps=167
+  [eval] running 200 games…
+  [eval] step=802,816 | win_rate=0.250 | mean_vp=25.1 | ep_len=373 | elapsed=101s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00802816.pt
+step=  819,200 | wr=0.268 | vp=25.0 | pg=-0.0495 v=0.0014 | sps=164
+step=  835,584 | wr=0.258 | vp=24.9 | pg=-0.0466 v=0.0015 | sps=166
+step=  851,968 | wr=0.268 | vp=25.4 | pg=-0.0502 v=0.0013 | sps=167
+  [eval] running 200 games…
+  [eval] step=851,968 | win_rate=0.310 | mean_vp=25.2 | ep_len=390 | elapsed=104s
+step=  868,352 | wr=0.278 | vp=25.3 | pg=-0.0535 v=0.0017 | sps=164
+step=  884,736 | wr=0.272 | vp=25.1 | pg=-0.0540 v=0.0015 | sps=166
+step=  901,120 | wr=0.298 | vp=25.6 | pg=-0.0552 v=0.0013 | sps=167
+  [eval] running 200 games…
+  [eval] step=901,120 | win_rate=0.285 | mean_vp=27.5 | ep_len=384 | elapsed=105s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_00901120.pt
+step=  917,504 | wr=0.296 | vp=26.0 | pg=-0.0555 v=0.0010 | sps=165
+step=  933,888 | wr=0.300 | vp=26.5 | pg=-0.0519 v=0.0011 | sps=166
+step=  950,272 | wr=0.310 | vp=26.8 | pg=-0.0515 v=0.0010 | sps=167
+  [eval] running 200 games…
+  [eval] step=950,272 | win_rate=0.240 | mean_vp=26.8 | ep_len=372 | elapsed=100s
+step=  966,656 | wr=0.304 | vp=27.1 | pg=-0.0500 v=0.0011 | sps=165
+step=  983,040 | wr=0.284 | vp=27.0 | pg=-0.0503 v=0.0010 | sps=166
+step=  999,424 | wr=0.284 | vp=26.9 | pg=-0.0489 v=0.0013 | sps=167
+step=1,015,808 | wr=0.270 | vp=26.6 | pg=-0.0490 v=0.0014 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,015,808 | win_rate=0.275 | mean_vp=26.9 | ep_len=365 | elapsed=98s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01015808.pt
+step=1,032,192 | wr=0.270 | vp=26.7 | pg=-0.0511 v=0.0011 | sps=166
+step=1,048,576 | wr=0.252 | vp=26.7 | pg=-0.0503 v=0.0012 | sps=167
+step=1,064,960 | wr=0.252 | vp=27.1 | pg=-0.0492 v=0.0011 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,064,960 | win_rate=0.245 | mean_vp=27.3 | ep_len=367 | elapsed=99s
+step=1,081,344 | wr=0.258 | vp=27.4 | pg=-0.0485 v=0.0010 | sps=166
+step=1,097,728 | wr=0.246 | vp=27.3 | pg=-0.0448 v=0.0011 | sps=167
+step=1,114,112 | wr=0.266 | vp=27.7 | pg=-0.0470 v=0.0011 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,114,112 | win_rate=0.250 | mean_vp=27.2 | ep_len=357 | elapsed=102s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01114112.pt
+step=1,130,496 | wr=0.260 | vp=27.5 | pg=-0.0450 v=0.0012 | sps=166
+step=1,146,880 | wr=0.260 | vp=27.3 | pg=-0.0432 v=0.0012 | sps=167
+step=1,163,264 | wr=0.278 | vp=27.5 | pg=-0.0454 v=0.0011 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,163,264 | win_rate=0.330 | mean_vp=28.9 | ep_len=354 | elapsed=96s
+step=1,179,648 | wr=0.292 | vp=28.2 | pg=-0.0428 v=0.0012 | sps=166
+step=1,196,032 | wr=0.314 | vp=28.6 | pg=-0.0436 v=0.0012 | sps=167
+step=1,212,416 | wr=0.332 | vp=29.2 | pg=-0.0411 v=0.0013 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,212,416 | win_rate=0.340 | mean_vp=29.6 | ep_len=348 | elapsed=97s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01212416.pt
+step=1,228,800 | wr=0.324 | vp=28.9 | pg=-0.0440 v=0.0012 | sps=166
+step=1,245,184 | wr=0.328 | vp=28.4 | pg=-0.0425 v=0.0009 | sps=167
+step=1,261,568 | wr=0.354 | vp=28.4 | pg=-0.0385 v=0.0010 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,261,568 | win_rate=0.345 | mean_vp=27.8 | ep_len=344 | elapsed=97s
+step=1,277,952 | wr=0.362 | vp=28.2 | pg=-0.0360 v=0.0014 | sps=167
+step=1,294,336 | wr=0.376 | vp=28.3 | pg=-0.0407 v=0.0009 | sps=167
+step=1,310,720 | wr=0.374 | vp=28.5 | pg=-0.0367 v=0.0009 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,310,720 | win_rate=0.400 | mean_vp=28.9 | ep_len=344 | elapsed=93s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01310720.pt
+step=1,327,104 | wr=0.360 | vp=28.7 | pg=-0.0345 v=0.0014 | sps=167
+step=1,343,488 | wr=0.350 | vp=28.8 | pg=-0.0400 v=0.0010 | sps=168
+step=1,359,872 | wr=0.340 | vp=28.8 | pg=-0.0365 v=0.0012 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,359,872 | win_rate=0.325 | mean_vp=28.9 | ep_len=356 | elapsed=96s
+step=1,376,256 | wr=0.348 | vp=28.7 | pg=-0.0376 v=0.0010 | sps=167
+step=1,392,640 | wr=0.346 | vp=28.5 | pg=-0.0364 v=0.0009 | sps=168
+step=1,409,024 | wr=0.364 | vp=28.9 | pg=-0.0367 v=0.0010 | sps=168
+  [eval] running 200 games…
+  [eval] step=1,409,024 | win_rate=0.425 | mean_vp=30.8 | ep_len=356 | elapsed=96s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01409024.pt
+step=1,425,408 | wr=0.390 | vp=29.6 | pg=-0.0376 v=0.0008 | sps=167
+step=1,441,792 | wr=0.390 | vp=29.7 | pg=-0.0338 v=0.0009 | sps=168
+step=1,458,176 | wr=0.398 | vp=29.8 | pg=-0.0335 v=0.0012 | sps=169
+  [eval] running 200 games…
+  [eval] step=1,458,176 | win_rate=0.365 | mean_vp=28.4 | ep_len=346 | elapsed=94s
+step=1,474,560 | wr=0.402 | vp=29.9 | pg=-0.0354 v=0.0011 | sps=168
+step=1,490,944 | wr=0.380 | vp=29.4 | pg=-0.0357 v=0.0012 | sps=168
+step=1,507,328 | wr=0.378 | vp=29.1 | pg=-0.0371 v=0.0008 | sps=169
+  [eval] running 200 games…
+  [eval] step=1,507,328 | win_rate=0.375 | mean_vp=28.8 | ep_len=348 | elapsed=97s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01507328.pt
+step=1,523,712 | wr=0.344 | vp=28.7 | pg=-0.0327 v=0.0010 | sps=167
+step=1,540,096 | wr=0.320 | vp=27.8 | pg=-0.0319 v=0.0011 | sps=168
+step=1,556,480 | wr=0.320 | vp=27.7 | pg=-0.0334 v=0.0008 | sps=169
+  [eval] running 200 games…
+  [eval] step=1,556,480 | win_rate=0.360 | mean_vp=27.6 | ep_len=339 | elapsed=90s
+step=1,572,864 | wr=0.320 | vp=27.6 | pg=-0.0305 v=0.0011 | sps=168
+step=1,589,248 | wr=0.322 | vp=27.7 | pg=-0.0348 v=0.0010 | sps=168
+step=1,605,632 | wr=0.334 | vp=27.8 | pg=-0.0329 v=0.0011 | sps=169
+  [eval] running 200 games…
+  [eval] step=1,605,632 | win_rate=0.320 | mean_vp=27.6 | ep_len=342 | elapsed=91s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01605632.pt
+step=1,622,016 | wr=0.330 | vp=27.6 | pg=-0.0360 v=0.0009 | sps=168
+step=1,638,400 | wr=0.328 | vp=27.3 | pg=-0.0309 v=0.0012 | sps=168
+step=1,654,784 | wr=0.336 | vp=27.6 | pg=-0.0352 v=0.0009 | sps=169
+  [eval] running 200 games…
+  [eval] step=1,654,784 | win_rate=0.355 | mean_vp=28.5 | ep_len=339 | elapsed=93s
+step=1,671,168 | wr=0.338 | vp=28.3 | pg=-0.0308 v=0.0011 | sps=168
+step=1,687,552 | wr=0.346 | vp=28.7 | pg=-0.0340 v=0.0010 | sps=169
+step=1,703,936 | wr=0.364 | vp=29.1 | pg=-0.0334 v=0.0009 | sps=169
+  [eval] running 200 games…
+  [eval] step=1,703,936 | win_rate=0.320 | mean_vp=28.7 | ep_len=339 | elapsed=91s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01703936.pt
+step=1,720,320 | wr=0.360 | vp=29.0 | pg=-0.0300 v=0.0014 | sps=168
+step=1,736,704 | wr=0.358 | vp=28.8 | pg=-0.0328 v=0.0013 | sps=169
+step=1,753,088 | wr=0.364 | vp=28.9 | pg=-0.0332 v=0.0011 | sps=169
+  [eval] running 200 games…
+  [eval] step=1,753,088 | win_rate=0.315 | mean_vp=28.5 | ep_len=342 | elapsed=92s
+step=1,769,472 | wr=0.356 | vp=28.5 | pg=-0.0307 v=0.0009 | sps=168
+step=1,785,856 | wr=0.356 | vp=28.8 | pg=-0.0303 v=0.0010 | sps=169
+step=1,802,240 | wr=0.354 | vp=28.7 | pg=-0.0280 v=0.0012 | sps=169
+  [eval] running 200 games…
+  [eval] step=1,802,240 | win_rate=0.375 | mean_vp=30.5 | ep_len=337 | elapsed=90s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01802240.pt
+step=1,818,624 | wr=0.354 | vp=28.9 | pg=-0.0288 v=0.0010 | sps=169
+step=1,835,008 | wr=0.348 | vp=29.3 | pg=-0.0284 v=0.0011 | sps=169
+step=1,851,392 | wr=0.356 | vp=29.9 | pg=-0.0309 v=0.0012 | sps=170
+  [eval] running 200 games…
+  [eval] step=1,851,392 | win_rate=0.365 | mean_vp=29.5 | ep_len=338 | elapsed=90s
+step=1,867,776 | wr=0.378 | vp=29.8 | pg=-0.0340 v=0.0008 | sps=169
+step=1,884,160 | wr=0.392 | vp=29.6 | pg=-0.0268 v=0.0010 | sps=169
+step=1,900,544 | wr=0.418 | vp=29.9 | pg=-0.0277 v=0.0011 | sps=170
+  [eval] running 200 games…
+  [eval] step=1,900,544 | win_rate=0.425 | mean_vp=30.1 | ep_len=337 | elapsed=93s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_01900544.pt
+step=1,916,928 | wr=0.408 | vp=29.3 | pg=-0.0272 v=0.0011 | sps=169
+step=1,933,312 | wr=0.396 | vp=29.3 | pg=-0.0288 v=0.0010 | sps=169
+step=1,949,696 | wr=0.380 | vp=29.7 | pg=-0.0278 v=0.0011 | sps=170
+step=1,966,080 | wr=0.390 | vp=29.9 | pg=-0.0277 v=0.0009 | sps=170
+  [eval] running 200 games…
+  [eval] step=1,966,080 | win_rate=0.375 | mean_vp=29.9 | ep_len=338 | elapsed=90s
+step=1,982,464 | wr=0.386 | vp=29.6 | pg=-0.0266 v=0.0012 | sps=169
+step=1,998,848 | wr=0.386 | vp=29.6 | pg=-0.0279 v=0.0011 | sps=170
+step=2,015,232 | wr=0.392 | vp=29.3 | pg=-0.0278 v=0.0010 | sps=170
+  [eval] running 200 games…
+  [eval] step=2,015,232 | win_rate=0.420 | mean_vp=29.8 | ep_len=344 | elapsed=93s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02015232.pt
+step=2,031,616 | wr=0.402 | vp=29.5 | pg=-0.0265 v=0.0012 | sps=169
+step=2,048,000 | wr=0.412 | vp=29.4 | pg=-0.0261 v=0.0012 | sps=170
+step=2,064,384 | wr=0.404 | vp=29.6 | pg=-0.0250 v=0.0013 | sps=170
+  [eval] running 200 games…
+  [eval] step=2,064,384 | win_rate=0.385 | mean_vp=29.4 | ep_len=336 | elapsed=91s
+step=2,080,768 | wr=0.390 | vp=29.5 | pg=-0.0267 v=0.0011 | sps=170
+step=2,097,152 | wr=0.408 | vp=29.6 | pg=-0.0239 v=0.0013 | sps=170
+step=2,113,536 | wr=0.402 | vp=29.8 | pg=-0.0275 v=0.0014 | sps=170
+  [eval] running 200 games…
+  [eval] step=2,113,536 | win_rate=0.355 | mean_vp=29.9 | ep_len=337 | elapsed=91s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02113536.pt
+step=2,129,920 | wr=0.412 | vp=29.6 | pg=-0.0255 v=0.0012 | sps=170
+step=2,146,304 | wr=0.398 | vp=29.5 | pg=-0.0265 v=0.0012 | sps=170
+step=2,162,688 | wr=0.406 | vp=29.4 | pg=-0.0246 v=0.0011 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,162,688 | win_rate=0.400 | mean_vp=29.3 | ep_len=333 | elapsed=89s
+step=2,179,072 | wr=0.400 | vp=29.2 | pg=-0.0240 v=0.0013 | sps=170
+step=2,195,456 | wr=0.394 | vp=29.6 | pg=-0.0244 v=0.0014 | sps=170
+step=2,211,840 | wr=0.412 | vp=29.6 | pg=-0.0245 v=0.0014 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,211,840 | win_rate=0.350 | mean_vp=30.1 | ep_len=325 | elapsed=87s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02211840.pt
+step=2,228,224 | wr=0.392 | vp=29.3 | pg=-0.0277 v=0.0015 | sps=170
+step=2,244,608 | wr=0.398 | vp=29.7 | pg=-0.0275 v=0.0012 | sps=170
+step=2,260,992 | wr=0.424 | vp=29.9 | pg=-0.0272 v=0.0011 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,260,992 | win_rate=0.435 | mean_vp=29.7 | ep_len=327 | elapsed=88s
+step=2,277,376 | wr=0.412 | vp=30.1 | pg=-0.0247 v=0.0015 | sps=170
+step=2,293,760 | wr=0.436 | vp=30.7 | pg=-0.0268 v=0.0011 | sps=170
+step=2,310,144 | wr=0.424 | vp=30.8 | pg=-0.0255 v=0.0013 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,310,144 | win_rate=0.370 | mean_vp=30.4 | ep_len=330 | elapsed=88s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02310144.pt
+step=2,326,528 | wr=0.410 | vp=30.9 | pg=-0.0255 v=0.0012 | sps=170
+step=2,342,912 | wr=0.406 | vp=30.8 | pg=-0.0234 v=0.0015 | sps=170
+step=2,359,296 | wr=0.404 | vp=30.5 | pg=-0.0261 v=0.0012 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,359,296 | win_rate=0.395 | mean_vp=29.8 | ep_len=323 | elapsed=86s
+step=2,375,680 | wr=0.432 | vp=31.2 | pg=-0.0240 v=0.0014 | sps=170
+step=2,392,064 | wr=0.420 | vp=30.7 | pg=-0.0248 v=0.0013 | sps=171
+step=2,408,448 | wr=0.424 | vp=31.2 | pg=-0.0230 v=0.0012 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,408,448 | win_rate=0.445 | mean_vp=31.4 | ep_len=324 | elapsed=86s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02408448.pt
+step=2,424,832 | wr=0.432 | vp=31.5 | pg=-0.0227 v=0.0013 | sps=170
+step=2,441,216 | wr=0.410 | vp=31.2 | pg=-0.0239 v=0.0018 | sps=171
+step=2,457,600 | wr=0.416 | vp=31.0 | pg=-0.0274 v=0.0013 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,457,600 | win_rate=0.370 | mean_vp=29.9 | ep_len=318 | elapsed=85s
+step=2,473,984 | wr=0.416 | vp=30.8 | pg=-0.0271 v=0.0013 | sps=170
+step=2,490,368 | wr=0.408 | vp=30.5 | pg=-0.0269 v=0.0012 | sps=171
+step=2,506,752 | wr=0.424 | vp=30.7 | pg=-0.0244 v=0.0013 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,506,752 | win_rate=0.445 | mean_vp=31.8 | ep_len=330 | elapsed=87s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02506752.pt
+step=2,523,136 | wr=0.444 | vp=31.0 | pg=-0.0221 v=0.0015 | sps=170
+step=2,539,520 | wr=0.428 | vp=30.5 | pg=-0.0234 v=0.0017 | sps=171
+step=2,555,904 | wr=0.456 | vp=30.7 | pg=-0.0244 v=0.0013 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,555,904 | win_rate=0.440 | mean_vp=31.2 | ep_len=328 | elapsed=89s
+step=2,572,288 | wr=0.468 | vp=30.7 | pg=-0.0243 v=0.0012 | sps=171
+step=2,588,672 | wr=0.436 | vp=30.6 | pg=-0.0205 v=0.0014 | sps=171
+step=2,605,056 | wr=0.454 | vp=30.9 | pg=-0.0232 v=0.0012 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,605,056 | win_rate=0.485 | mean_vp=31.3 | ep_len=329 | elapsed=89s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02605056.pt
+step=2,621,440 | wr=0.462 | vp=31.3 | pg=-0.0219 v=0.0017 | sps=171
+step=2,637,824 | wr=0.458 | vp=31.1 | pg=-0.0251 v=0.0013 | sps=171
+step=2,654,208 | wr=0.478 | vp=31.1 | pg=-0.0232 v=0.0014 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,654,208 | win_rate=0.385 | mean_vp=29.3 | ep_len=322 | elapsed=88s
+step=2,670,592 | wr=0.450 | vp=30.9 | pg=-0.0219 v=0.0015 | sps=171
+step=2,686,976 | wr=0.454 | vp=31.0 | pg=-0.0223 v=0.0018 | sps=171
+step=2,703,360 | wr=0.450 | vp=31.1 | pg=-0.0231 v=0.0015 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,703,360 | win_rate=0.500 | mean_vp=30.8 | ep_len=322 | elapsed=86s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02703360.pt
+step=2,719,744 | wr=0.426 | vp=30.7 | pg=-0.0229 v=0.0014 | sps=171
+step=2,736,128 | wr=0.430 | vp=30.4 | pg=-0.0236 v=0.0014 | sps=171
+step=2,752,512 | wr=0.452 | vp=30.7 | pg=-0.0226 v=0.0011 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,752,512 | win_rate=0.405 | mean_vp=29.8 | ep_len=319 | elapsed=85s
+step=2,768,896 | wr=0.466 | vp=31.0 | pg=-0.0214 v=0.0013 | sps=171
+step=2,785,280 | wr=0.466 | vp=31.0 | pg=-0.0213 v=0.0012 | sps=171
+step=2,801,664 | wr=0.444 | vp=30.7 | pg=-0.0207 v=0.0016 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,801,664 | win_rate=0.415 | mean_vp=30.2 | ep_len=315 | elapsed=83s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02801664.pt
+step=2,818,048 | wr=0.448 | vp=31.2 | pg=-0.0210 v=0.0013 | sps=171
+step=2,834,432 | wr=0.456 | vp=31.8 | pg=-0.0205 v=0.0014 | sps=171
+step=2,850,816 | wr=0.440 | vp=31.4 | pg=-0.0215 v=0.0015 | sps=171
+  [eval] running 200 games…
+  [eval] step=2,850,816 | win_rate=0.395 | mean_vp=30.6 | ep_len=319 | elapsed=85s
+step=2,867,200 | wr=0.428 | vp=31.2 | pg=-0.0214 v=0.0015 | sps=171
+step=2,883,584 | wr=0.410 | vp=30.7 | pg=-0.0232 v=0.0015 | sps=171
+step=2,899,968 | wr=0.390 | vp=30.5 | pg=-0.0230 v=0.0018 | sps=171
+step=2,916,352 | wr=0.412 | vp=30.5 | pg=-0.0250 v=0.0017 | sps=172
+  [eval] running 200 games…
+  [eval] step=2,916,352 | win_rate=0.485 | mean_vp=31.5 | ep_len=328 | elapsed=86s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_02916352.pt
+step=2,932,736 | wr=0.412 | vp=30.6 | pg=-0.0233 v=0.0018 | sps=171
+step=2,949,120 | wr=0.468 | vp=30.8 | pg=-0.0235 v=0.0014 | sps=171
+step=2,965,504 | wr=0.456 | vp=30.9 | pg=-0.0215 v=0.0016 | sps=172
+  [eval] running 200 games…
+  [eval] step=2,965,504 | win_rate=0.400 | mean_vp=30.7 | ep_len=333 | elapsed=89s
+step=2,981,888 | wr=0.438 | vp=30.7 | pg=-0.0236 v=0.0013 | sps=171
+step=2,998,272 | wr=0.422 | vp=30.7 | pg=-0.0221 v=0.0016 | sps=171
+step=3,014,656 | wr=0.410 | vp=31.0 | pg=-0.0221 v=0.0014 | sps=172
+  [eval] running 200 games…
+  [eval] step=3,014,656 | win_rate=0.455 | mean_vp=31.9 | ep_len=336 | elapsed=93s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03014656.pt
+step=3,031,040 | wr=0.446 | vp=31.3 | pg=-0.0234 v=0.0014 | sps=171
+step=3,047,424 | wr=0.442 | vp=30.9 | pg=-0.0234 v=0.0016 | sps=171
+step=3,063,808 | wr=0.464 | vp=31.7 | pg=-0.0222 v=0.0014 | sps=171
+  [eval] running 200 games…
+  [eval] step=3,063,808 | win_rate=0.420 | mean_vp=32.3 | ep_len=328 | elapsed=88s
+step=3,080,192 | wr=0.448 | vp=31.7 | pg=-0.0204 v=0.0015 | sps=171
+step=3,096,576 | wr=0.434 | vp=31.6 | pg=-0.0222 v=0.0012 | sps=171
+step=3,112,960 | wr=0.432 | vp=31.8 | pg=-0.0203 v=0.0013 | sps=171
+  [eval] running 200 games…
+  [eval] step=3,112,960 | win_rate=0.395 | mean_vp=31.4 | ep_len=316 | elapsed=89s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03112960.pt
+step=3,129,344 | wr=0.448 | vp=31.8 | pg=-0.0216 v=0.0016 | sps=171
+step=3,145,728 | wr=0.456 | vp=31.8 | pg=-0.0212 v=0.0013 | sps=171
+step=3,162,112 | wr=0.460 | vp=32.0 | pg=-0.0205 v=0.0014 | sps=171
+  [eval] running 200 games…
+  [eval] step=3,162,112 | win_rate=0.445 | mean_vp=31.7 | ep_len=328 | elapsed=91s
+step=3,178,496 | wr=0.424 | vp=31.0 | pg=-0.0217 v=0.0015 | sps=171
+step=3,194,880 | wr=0.426 | vp=31.1 | pg=-0.0227 v=0.0016 | sps=171
+step=3,211,264 | wr=0.398 | vp=31.1 | pg=-0.0256 v=0.0014 | sps=171
+  [eval] running 200 games…
+  [eval] step=3,211,264 | win_rate=0.425 | mean_vp=31.2 | ep_len=327 | elapsed=91s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03211264.pt
+step=3,227,648 | wr=0.428 | vp=31.6 | pg=-0.0222 v=0.0016 | sps=171
+step=3,244,032 | wr=0.426 | vp=31.2 | pg=-0.0218 v=0.0016 | sps=171
+step=3,260,416 | wr=0.412 | vp=30.8 | pg=-0.0220 v=0.0015 | sps=171
+  [eval] running 200 games…
+  [eval] step=3,260,416 | win_rate=0.375 | mean_vp=31.0 | ep_len=323 | elapsed=89s
+step=3,276,800 | wr=0.416 | vp=31.5 | pg=-0.0213 v=0.0018 | sps=170
+step=3,293,184 | wr=0.420 | vp=32.3 | pg=-0.0238 v=0.0011 | sps=171
+step=3,309,568 | wr=0.440 | vp=32.9 | pg=-0.0212 v=0.0016 | sps=171
+  [eval] running 200 games…
+  [eval] step=3,309,568 | win_rate=0.450 | mean_vp=32.4 | ep_len=321 | elapsed=86s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03309568.pt
+step=3,325,952 | wr=0.432 | vp=32.6 | pg=-0.0216 v=0.0017 | sps=170
+step=3,342,336 | wr=0.428 | vp=32.5 | pg=-0.0244 v=0.0013 | sps=171
+step=3,358,720 | wr=0.472 | vp=33.2 | pg=-0.0210 v=0.0014 | sps=171
+  [eval] running 200 games…
+  [eval] step=3,358,720 | win_rate=0.485 | mean_vp=33.2 | ep_len=333 | elapsed=107s
+step=3,375,104 | wr=0.480 | vp=33.3 | pg=-0.0202 v=0.0013 | sps=170
+step=3,391,488 | wr=0.494 | vp=33.4 | pg=-0.0201 v=0.0014 | sps=170
+step=3,407,872 | wr=0.484 | vp=32.8 | pg=-0.0203 v=0.0012 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,407,872 | win_rate=0.485 | mean_vp=32.2 | ep_len=324 | elapsed=103s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03407872.pt
+step=3,424,256 | wr=0.456 | vp=32.4 | pg=-0.0188 v=0.0013 | sps=170
+step=3,440,640 | wr=0.446 | vp=32.1 | pg=-0.0194 v=0.0015 | sps=170
+step=3,457,024 | wr=0.440 | vp=31.9 | pg=-0.0218 v=0.0015 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,457,024 | win_rate=0.430 | mean_vp=32.3 | ep_len=321 | elapsed=100s
+step=3,473,408 | wr=0.448 | vp=31.5 | pg=-0.0197 v=0.0018 | sps=169
+step=3,489,792 | wr=0.476 | vp=32.0 | pg=-0.0220 v=0.0013 | sps=170
+step=3,506,176 | wr=0.472 | vp=32.1 | pg=-0.0194 v=0.0018 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,506,176 | win_rate=0.450 | mean_vp=32.0 | ep_len=329 | elapsed=98s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03506176.pt
+step=3,522,560 | wr=0.466 | vp=32.3 | pg=-0.0208 v=0.0015 | sps=169
+step=3,538,944 | wr=0.478 | vp=32.3 | pg=-0.0206 v=0.0012 | sps=169
+step=3,555,328 | wr=0.452 | vp=31.9 | pg=-0.0198 v=0.0015 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,555,328 | win_rate=0.435 | mean_vp=31.2 | ep_len=326 | elapsed=96s
+step=3,571,712 | wr=0.458 | vp=31.8 | pg=-0.0203 v=0.0015 | sps=169
+step=3,588,096 | wr=0.468 | vp=31.9 | pg=-0.0202 v=0.0013 | sps=169
+step=3,604,480 | wr=0.458 | vp=31.8 | pg=-0.0196 v=0.0018 | sps=169
+  [eval] running 200 games…
+  [eval] step=3,604,480 | win_rate=0.505 | mean_vp=32.8 | ep_len=328 | elapsed=90s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03604480.pt
+step=3,620,864 | wr=0.466 | vp=32.3 | pg=-0.0214 v=0.0013 | sps=169
+step=3,637,248 | wr=0.470 | vp=32.7 | pg=-0.0201 v=0.0016 | sps=169
+step=3,653,632 | wr=0.470 | vp=33.0 | pg=-0.0202 v=0.0015 | sps=169
+  [eval] running 200 games…
+  [eval] step=3,653,632 | win_rate=0.520 | mean_vp=34.1 | ep_len=327 | elapsed=92s
+step=3,670,016 | wr=0.474 | vp=32.8 | pg=-0.0202 v=0.0014 | sps=169
+step=3,686,400 | wr=0.470 | vp=32.7 | pg=-0.0197 v=0.0015 | sps=169
+step=3,702,784 | wr=0.466 | vp=32.3 | pg=-0.0208 v=0.0014 | sps=169
+  [eval] running 200 games…
+  [eval] step=3,702,784 | win_rate=0.500 | mean_vp=31.6 | ep_len=324 | elapsed=88s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03702784.pt
+step=3,719,168 | wr=0.452 | vp=32.0 | pg=-0.0217 v=0.0014 | sps=169
+step=3,735,552 | wr=0.478 | vp=32.3 | pg=-0.0213 v=0.0012 | sps=169
+step=3,751,936 | wr=0.454 | vp=31.7 | pg=-0.0190 v=0.0017 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,751,936 | win_rate=0.505 | mean_vp=33.7 | ep_len=329 | elapsed=92s
+step=3,768,320 | wr=0.438 | vp=31.5 | pg=-0.0202 v=0.0013 | sps=169
+step=3,784,704 | wr=0.444 | vp=32.1 | pg=-0.0198 v=0.0012 | sps=169
+step=3,801,088 | wr=0.450 | vp=32.0 | pg=-0.0192 v=0.0013 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,801,088 | win_rate=0.465 | mean_vp=32.1 | ep_len=318 | elapsed=86s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03801088.pt
+step=3,817,472 | wr=0.460 | vp=32.2 | pg=-0.0204 v=0.0014 | sps=169
+step=3,833,856 | wr=0.446 | vp=32.0 | pg=-0.0202 v=0.0012 | sps=169
+step=3,850,240 | wr=0.428 | vp=31.8 | pg=-0.0193 v=0.0015 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,850,240 | win_rate=0.435 | mean_vp=32.0 | ep_len=330 | elapsed=89s
+step=3,866,624 | wr=0.404 | vp=31.3 | pg=-0.0207 v=0.0015 | sps=169
+step=3,883,008 | wr=0.416 | vp=32.2 | pg=-0.0214 v=0.0014 | sps=169
+step=3,899,392 | wr=0.436 | vp=32.6 | pg=-0.0203 v=0.0016 | sps=170
+step=3,915,776 | wr=0.482 | vp=33.1 | pg=-0.0179 v=0.0014 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,915,776 | win_rate=0.405 | mean_vp=32.1 | ep_len=327 | elapsed=90s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_03915776.pt
+step=3,932,160 | wr=0.508 | vp=32.6 | pg=-0.0188 v=0.0013 | sps=169
+step=3,948,544 | wr=0.472 | vp=32.3 | pg=-0.0202 v=0.0013 | sps=170
+step=3,964,928 | wr=0.478 | vp=32.6 | pg=-0.0197 v=0.0017 | sps=170
+  [eval] running 200 games…
+  [eval] step=3,964,928 | win_rate=0.430 | mean_vp=31.7 | ep_len=326 | elapsed=87s
+step=3,981,312 | wr=0.474 | vp=32.4 | pg=-0.0214 v=0.0013 | sps=170
+step=3,997,696 | wr=0.474 | vp=32.7 | pg=-0.0197 v=0.0014 | sps=170
+step=4,014,080 | wr=0.482 | vp=32.6 | pg=-0.0209 v=0.0016 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,014,080 | win_rate=0.455 | mean_vp=31.1 | ep_len=323 | elapsed=90s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04014080.pt
+step=4,030,464 | wr=0.460 | vp=32.6 | pg=-0.0183 v=0.0015 | sps=170
+step=4,046,848 | wr=0.458 | vp=32.4 | pg=-0.0175 v=0.0014 | sps=170
+step=4,063,232 | wr=0.468 | vp=31.6 | pg=-0.0176 v=0.0013 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,063,232 | win_rate=0.415 | mean_vp=31.5 | ep_len=320 | elapsed=85s
+step=4,079,616 | wr=0.460 | vp=31.4 | pg=-0.0186 v=0.0015 | sps=170
+step=4,096,000 | wr=0.468 | vp=31.4 | pg=-0.0182 v=0.0013 | sps=170
+step=4,112,384 | wr=0.450 | vp=31.4 | pg=-0.0191 v=0.0016 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,112,384 | win_rate=0.425 | mean_vp=30.4 | ep_len=313 | elapsed=85s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04112384.pt
+step=4,128,768 | wr=0.448 | vp=31.7 | pg=-0.0186 v=0.0016 | sps=170
+step=4,145,152 | wr=0.442 | vp=31.3 | pg=-0.0185 v=0.0017 | sps=170
+step=4,161,536 | wr=0.456 | vp=31.5 | pg=-0.0180 v=0.0014 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,161,536 | win_rate=0.450 | mean_vp=31.0 | ep_len=315 | elapsed=82s
+step=4,177,920 | wr=0.482 | vp=31.5 | pg=-0.0184 v=0.0016 | sps=170
+step=4,194,304 | wr=0.480 | vp=31.8 | pg=-0.0197 v=0.0011 | sps=170
+step=4,210,688 | wr=0.454 | vp=31.1 | pg=-0.0191 v=0.0014 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,210,688 | win_rate=0.470 | mean_vp=32.0 | ep_len=322 | elapsed=86s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04210688.pt
+step=4,227,072 | wr=0.442 | vp=31.1 | pg=-0.0200 v=0.0011 | sps=170
+step=4,243,456 | wr=0.418 | vp=31.1 | pg=-0.0174 v=0.0015 | sps=170
+step=4,259,840 | wr=0.430 | vp=31.3 | pg=-0.0179 v=0.0015 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,259,840 | win_rate=0.395 | mean_vp=29.6 | ep_len=326 | elapsed=87s
+step=4,276,224 | wr=0.420 | vp=31.1 | pg=-0.0180 v=0.0013 | sps=170
+step=4,292,608 | wr=0.450 | vp=32.1 | pg=-0.0193 v=0.0015 | sps=170
+step=4,308,992 | wr=0.438 | vp=32.0 | pg=-0.0190 v=0.0015 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,308,992 | win_rate=0.365 | mean_vp=29.8 | ep_len=317 | elapsed=84s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04308992.pt
+step=4,325,376 | wr=0.430 | vp=32.1 | pg=-0.0187 v=0.0015 | sps=170
+step=4,341,760 | wr=0.426 | vp=31.3 | pg=-0.0189 v=0.0014 | sps=170
+step=4,358,144 | wr=0.402 | vp=31.0 | pg=-0.0183 v=0.0015 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,358,144 | win_rate=0.435 | mean_vp=31.1 | ep_len=328 | elapsed=118s
+step=4,374,528 | wr=0.398 | vp=30.3 | pg=-0.0185 v=0.0016 | sps=169
+step=4,390,912 | wr=0.420 | vp=30.8 | pg=-0.0178 v=0.0017 | sps=170
+step=4,407,296 | wr=0.436 | vp=31.0 | pg=-0.0186 v=0.0015 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,407,296 | win_rate=0.425 | mean_vp=30.4 | ep_len=319 | elapsed=98s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04407296.pt
+step=4,423,680 | wr=0.450 | vp=31.4 | pg=-0.0179 v=0.0014 | sps=169
+step=4,440,064 | wr=0.448 | vp=31.7 | pg=-0.0179 v=0.0015 | sps=169
+step=4,456,448 | wr=0.456 | vp=31.8 | pg=-0.0176 v=0.0016 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,456,448 | win_rate=0.375 | mean_vp=30.5 | ep_len=325 | elapsed=86s
+step=4,472,832 | wr=0.472 | vp=31.7 | pg=-0.0186 v=0.0015 | sps=169
+step=4,489,216 | wr=0.434 | vp=31.3 | pg=-0.0183 v=0.0015 | sps=170
+step=4,505,600 | wr=0.418 | vp=31.8 | pg=-0.0200 v=0.0018 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,505,600 | win_rate=0.425 | mean_vp=32.1 | ep_len=330 | elapsed=89s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04505600.pt
+step=4,521,984 | wr=0.386 | vp=31.7 | pg=-0.0206 v=0.0012 | sps=169
+step=4,538,368 | wr=0.400 | vp=31.5 | pg=-0.0168 v=0.0016 | sps=170
+step=4,554,752 | wr=0.428 | vp=31.9 | pg=-0.0177 v=0.0014 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,554,752 | win_rate=0.500 | mean_vp=33.1 | ep_len=328 | elapsed=109s
+step=4,571,136 | wr=0.464 | vp=31.5 | pg=-0.0164 v=0.0016 | sps=169
+step=4,587,520 | wr=0.448 | vp=31.3 | pg=-0.0173 v=0.0014 | sps=169
+step=4,603,904 | wr=0.460 | vp=31.8 | pg=-0.0165 v=0.0013 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,603,904 | win_rate=0.440 | mean_vp=32.3 | ep_len=330 | elapsed=87s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04603904.pt
+step=4,620,288 | wr=0.430 | vp=31.9 | pg=-0.0163 v=0.0018 | sps=169
+step=4,636,672 | wr=0.418 | vp=32.5 | pg=-0.0170 v=0.0015 | sps=169
+step=4,653,056 | wr=0.458 | vp=32.7 | pg=-0.0156 v=0.0016 | sps=169
+  [eval] running 200 games…
+  [eval] step=4,653,056 | win_rate=0.500 | mean_vp=32.6 | ep_len=327 | elapsed=102s
+step=4,669,440 | wr=0.466 | vp=32.7 | pg=-0.0160 v=0.0014 | sps=169
+step=4,685,824 | wr=0.468 | vp=32.7 | pg=-0.0157 v=0.0017 | sps=169
+step=4,702,208 | wr=0.462 | vp=32.4 | pg=-0.0152 v=0.0013 | sps=169
+  [eval] running 200 games…
+  [eval] step=4,702,208 | win_rate=0.420 | mean_vp=33.0 | ep_len=318 | elapsed=84s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04702208.pt
+step=4,718,592 | wr=0.456 | vp=32.5 | pg=-0.0154 v=0.0010 | sps=169
+step=4,734,976 | wr=0.464 | vp=32.7 | pg=-0.0152 v=0.0015 | sps=169
+step=4,751,360 | wr=0.456 | vp=32.0 | pg=-0.0152 v=0.0016 | sps=169
+  [eval] running 200 games…
+  [eval] step=4,751,360 | win_rate=0.500 | mean_vp=33.2 | ep_len=329 | elapsed=88s
+step=4,767,744 | wr=0.462 | vp=32.2 | pg=-0.0138 v=0.0014 | sps=169
+step=4,784,128 | wr=0.472 | vp=32.1 | pg=-0.0151 v=0.0013 | sps=169
+step=4,800,512 | wr=0.456 | vp=32.0 | pg=-0.0137 v=0.0013 | sps=169
+  [eval] running 200 games…
+  [eval] step=4,800,512 | win_rate=0.430 | mean_vp=33.7 | ep_len=327 | elapsed=87s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04800512.pt
+step=4,816,896 | wr=0.460 | vp=32.3 | pg=-0.0139 v=0.0018 | sps=169
+step=4,833,280 | wr=0.438 | vp=31.5 | pg=-0.0129 v=0.0014 | sps=169
+step=4,849,664 | wr=0.440 | vp=31.5 | pg=-0.0132 v=0.0016 | sps=169
+step=4,866,048 | wr=0.438 | vp=32.1 | pg=-0.0123 v=0.0015 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,866,048 | win_rate=0.425 | mean_vp=31.1 | ep_len=324 | elapsed=86s
+step=4,882,432 | wr=0.460 | vp=32.2 | pg=-0.0125 v=0.0011 | sps=169
+step=4,898,816 | wr=0.442 | vp=32.7 | pg=-0.0114 v=0.0016 | sps=169
+step=4,915,200 | wr=0.454 | vp=33.1 | pg=-0.0119 v=0.0013 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,915,200 | win_rate=0.480 | mean_vp=33.3 | ep_len=327 | elapsed=86s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_04915200.pt
+step=4,931,584 | wr=0.438 | vp=32.9 | pg=-0.0108 v=0.0017 | sps=169
+step=4,947,968 | wr=0.458 | vp=33.5 | pg=-0.0114 v=0.0018 | sps=170
+step=4,964,352 | wr=0.460 | vp=33.0 | pg=-0.0101 v=0.0014 | sps=170
+  [eval] running 200 games…
+  [eval] step=4,964,352 | win_rate=0.430 | mean_vp=32.4 | ep_len=325 | elapsed=87s
+step=4,980,736 | wr=0.458 | vp=32.6 | pg=-0.0085 v=0.0014 | sps=169
+step=4,997,120 | wr=0.412 | vp=31.9 | pg=-0.0064 v=0.0013 | sps=170
+step=5,013,504 | wr=0.412 | vp=32.2 | pg=-0.0000 v=0.0016 | sps=170
+  [eval] running 200 games…
+  [eval] step=5,013,504 | win_rate=0.520 | mean_vp=33.2 | ep_len=330 | elapsed=92s
+  [ckpt] saved → results/ppo_fixed_random_partial/checkpoints/ckpt_05013504.pt
+
+Training done. Final checkpoint → results/ppo_fixed_random_partial/checkpoints/ckpt_final.pt
+Total time: 8.23 h
