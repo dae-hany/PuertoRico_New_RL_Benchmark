@@ -59,9 +59,14 @@ def wilson_ci(wins: int, n: int, z: float = 1.96):
 
 # ── environment factory ───────────────────────────────────────────────────────
 
-def make_env(seed=None):
-    env = PuertoRicoEnv(num_players=3, random_seed_mode=(seed is not None),
-                        fixed_seed=seed if seed is not None else 42)
+def make_env(seed=None, env_mode='standard'):
+    if env_mode == 'aoe_ablation':
+        from env.aoe_ablation_env import AOEAblationEnv
+        env = AOEAblationEnv(num_players=3, random_seed_mode=(seed is not None),
+                             fixed_seed=seed if seed is not None else 42)
+    else:
+        env = PuertoRicoEnv(num_players=3, random_seed_mode=(seed is not None),
+                            fixed_seed=seed if seed is not None else 42)
     return CleanRLAECWrapper(env)
 
 
@@ -119,8 +124,8 @@ def build_agents(tokens: list[str], checkpoint: str, device: str,
 # ── single episode ────────────────────────────────────────────────────────────
 
 def run_episode(agents: list, seed: int | None, device: str,
-                log_roles: bool = False) -> dict:
-    env = make_env(seed)
+                log_roles: bool = False, env_mode: str = 'standard') -> dict:
+    env = make_env(seed, env_mode=env_mode)
     env.reset()
     ep_steps = 0
     # role_counts[player_idx][role_idx] tallied when action <= 7 (role selection)
@@ -177,7 +182,8 @@ def run_episode(agents: list, seed: int | None, device: str,
 # ── main evaluation ───────────────────────────────────────────────────────────
 
 def evaluate(agents: list, n_games: int, tokens: list[str],
-             device: str, seed_offset: int, log_roles: bool = False) -> dict:
+             device: str, seed_offset: int, log_roles: bool = False,
+             env_mode: str = 'standard') -> dict:
     wins   = [0] * 3
     vps    = [[] for _ in range(3)]
     ep_lens = []
@@ -186,7 +192,8 @@ def evaluate(agents: list, n_games: int, tokens: list[str],
     t0 = time.time()
     for g in range(n_games):
         seed  = g + seed_offset
-        stats = run_episode(agents, seed, device, log_roles=log_roles)
+        stats = run_episode(agents, seed, device, log_roles=log_roles,
+                            env_mode=env_mode)
         for w in stats["winners"]:
             wins[w] += 1.0 / len(stats["winners"])
         for i, vp in enumerate(stats["total_vp"]):
@@ -285,6 +292,9 @@ def parse_args():
                    help="MCTS max rollout depth (use None for full rollout)")
     p.add_argument("--log_roles",  action="store_true",
                    help="Track and save role selection distributions per player")
+    p.add_argument("--env_mode",   type=str, default="standard",
+                   choices=["standard", "aoe_ablation"],
+                   help="standard: original PR; aoe_ablation: selector-only phases")
     return p.parse_args()
 
 
@@ -302,7 +312,7 @@ def main():
                           mcts_sims=args.mcts_sims, mcts_depth=args.mcts_depth,
                           checkpoint2=args.checkpoint2)
     result = evaluate(agents, args.n_games, args.agents, device, args.seed,
-                      log_roles=args.log_roles)
+                      log_roles=args.log_roles, env_mode=args.env_mode)
     print_results(result)
 
     os.makedirs(args.out_dir, exist_ok=True)

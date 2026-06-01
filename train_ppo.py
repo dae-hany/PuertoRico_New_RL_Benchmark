@@ -50,8 +50,12 @@ N_PLAYERS = 3
 
 # ── environment factory ────────────────────────────────────────────────────────
 
-def make_env(obs_mode: str = 'full'):
-    env = PuertoRicoEnv(num_players=N_PLAYERS, random_seed_mode=True)
+def make_env(obs_mode: str = 'full', env_mode: str = 'standard'):
+    if env_mode == 'aoe_ablation':
+        from env.aoe_ablation_env import AOEAblationEnv
+        env = AOEAblationEnv(num_players=N_PLAYERS, random_seed_mode=True)
+    else:
+        env = PuertoRicoEnv(num_players=N_PLAYERS, random_seed_mode=True)
     return CleanRLAECWrapper(env, obs_mode=obs_mode)
 
 
@@ -244,13 +248,14 @@ def ppo_update(agent, optimizer, obs_buf, act_buf, logp_buf, adv_buf, ret_buf,
 
 # ── in-training evaluation (PPO vs Random × 2) ────────────────────────────────
 
-def run_eval(agent, n_episodes: int, device: str, obs_mode: str = 'full') -> dict:
+def run_eval(agent, n_episodes: int, device: str, obs_mode: str = 'full',
+             env_mode: str = 'standard') -> dict:
     """Run n_episodes of PPO (player_0) vs 2 RandomBots. Returns stats dict."""
     random_agents = [RandomBot(), RandomBot()]
     wins, vps, ep_lens = [], [], []
 
     for _ in range(n_episodes):
-        env = make_env(obs_mode=obs_mode)
+        env = make_env(obs_mode=obs_mode, env_mode=env_mode)
         env.reset()
         ep_step = 0
 
@@ -342,7 +347,7 @@ def train(args):
     )
 
     # Build envs once; reuse across rollouts
-    envs = [make_env(obs_mode=args.obs_mode) for _ in range(args.num_envs)]
+    envs = [make_env(obs_mode=args.obs_mode, env_mode=args.env_mode) for _ in range(args.num_envs)]
 
     global_step      = 0
     update_count     = 0
@@ -433,7 +438,8 @@ def train(args):
             agent.eval()
             print(f"  [eval] running {args.eval_episodes} games…", flush=True)
             t_eval = time.time()
-            stats = run_eval(agent, args.eval_episodes, device, obs_mode=args.obs_mode)
+            stats = run_eval(agent, args.eval_episodes, device, obs_mode=args.obs_mode,
+                             env_mode=args.env_mode)
             elapsed_eval = time.time() - t_eval
             with open(eval_csv, "a", newline="") as f:
                 csv.writer(f).writerow([
@@ -518,6 +524,10 @@ def parse_args():
                    choices=["self_play", "fixed_random"],
                    help="self_play: shared policy for all agents (standard self-play); "
                         "fixed_random: only player_0 trained, opponents are fixed RandomBot")
+    p.add_argument("--env_mode",        type=str, default="standard",
+                   choices=["standard", "aoe_ablation"],
+                   help="standard: original Puerto Rico; "
+                        "aoe_ablation: selector-only phases (AOE ablated)")
     return p.parse_args()
 
 
