@@ -69,9 +69,8 @@ def wilson_ci(wins: int, n: int, z: float = 1.96):
 
 # ── Environment factory ────────────────────────────────────────────────────────
 
-def make_env(seed=None):
-    env = PuertoRicoEnv(num_players=N_PLAYERS, random_seed_mode=(seed is not None),
-                        fixed_seed=seed if seed is not None else 42)
+def make_env():
+    env = PuertoRicoEnv(num_players=N_PLAYERS, random_seed_mode=True)
     return CleanRLAECWrapper(env)
 
 
@@ -82,8 +81,8 @@ def run_episode(agents: list, seed: int, device: str) -> dict:
     Run one complete game.  agents[0] = MCTS, agents[1..] = opponents.
     Returns stats dict: winner, vps, ep_steps, mcts_move_times.
     """
-    env = make_env(seed)
-    env.reset()
+    env = make_env()
+    env.reset(seed=seed)
     ep_steps     = 0
     mcts_times   = []
 

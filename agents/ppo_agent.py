@@ -69,7 +69,8 @@ class PPOAgent(nn.Module):
     def get_value(self, x: torch.Tensor) -> torch.Tensor:
         return self.critic_head(self._shared_features(x))
 
-    def get_action_and_value(self, x: torch.Tensor, action_mask: torch.Tensor, action: torch.Tensor = None):
+    def get_action_and_value(self, x: torch.Tensor, action_mask: torch.Tensor, action: torch.Tensor = None,
+                             deterministic: bool = False):
         features = self._shared_features(x)
         logits = self.actor_head(features)
 
@@ -80,7 +81,7 @@ class PPOAgent(nn.Module):
         probs = Categorical(logits=masked_logits)
 
         if action is None:
-            action = probs.sample()
+            action = masked_logits.argmax(dim=-1) if deterministic else probs.sample()
 
         return action, probs.log_prob(action), probs.entropy(), self.critic_head(features)
 

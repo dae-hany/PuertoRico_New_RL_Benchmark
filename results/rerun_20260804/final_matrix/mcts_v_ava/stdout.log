@@ -1,0 +1,37 @@
+Device: cpu
+Agents: ['mcts', 'ava', 'ava']
+MCTS agent: sims=200, depth=100, leaf=sign, dets=1
+  30/300 games | elapsed 9088s
+  60/300 games | elapsed 19770s
+  90/300 games | elapsed 30402s
+  120/300 games | elapsed 40670s
+  150/300 games | elapsed 50533s
+  180/300 games | elapsed 60328s
+  210/300 games | elapsed 70673s
+  240/300 games | elapsed 80860s
+  270/300 games | elapsed 92627s
+  300/300 games | elapsed 106189s
+
+============================================================
+  Evaluation: 300 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [mcts  ] : 0.900 ± 0.034  [0.861, 0.929]
+    agent_1 [ava   ] : 0.033 ± 0.021  [0.018, 0.060]
+    agent_2 [ava   ] : 0.067 ± 0.029  [0.044, 0.101]
+
+  Seat win rates: seat0=0.350  seat1=0.307  seat2=0.343 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [mcts  ] : 41.3 ± 7.8
+    player_1 [ava   ] : 32.1 ± 9.6
+    player_2 [ava   ] : 31.0 ± 9.9
+
+  Mean game length : 414.8 ± 73.5 steps
+  Elapsed          : 106189.2s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/rerun_20260804/final_matrix/mcts_v_ava/eval_20260808_215059.json

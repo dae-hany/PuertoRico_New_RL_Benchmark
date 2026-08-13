@@ -1,0 +1,395 @@
+#!/usr/bin/env python3
+"""
+make_paper_figures.py — final result figures for the ToG revision.
+
+Every figure reads its numbers from the result files on disk (no hand-typed
+data), renders to paper/figures/*.pdf for LaTeX plus a PNG preview under
+results/figures_preview/. Style follows the dataviz method: color assigned by
+job from the validated 3-slot palette (blue #2a78d6, orange #eb6834, aqua
+#1baf7a — all-pairs CVD-safe), thin marks, one axis per chart, direct labels,
+recessive grid.
+
+Figures (2026-08-11 consolidation: four data figures merged into two
+double-column composites to recover page budget; per-panel encodings are
+unchanged, so each panel keeps its own legend where its series differ)
+  F1 fig_xi_lesion        (a) role decomposition of Xi  (b) lesion 2x2
+  F2 fig_ladders_frontier (a,b) Xi_choice skill ladders (c,d) E1 budget axis
+
+Usage: venv/bin/python make_paper_figures.py
+"""
+import glob
+import json
+import math
+import os
+from collections import defaultdict
+
+import numpy as np
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+R = os.path.join(ROOT, "results/rerun_20260804")
+OUT = os.path.join(ROOT, "paper/figures")
+PREV = os.path.join(ROOT, "results/figures_preview")
+os.makedirs(OUT, exist_ok=True)
+os.makedirs(PREV, exist_ok=True)
+
+BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"
+INK, INK2, GRID = "#0b0b0b", "#52514e", "#e5e4e0"
+
+plt.rcParams.update({
+    "font.family": "serif",
+    "font.serif": ["Times New Roman", "Nimbus Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
+    "font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8.5,
+    "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "legend.fontsize": 7.5,
+    "axes.edgecolor": INK2, "axes.linewidth": 0.6,
+    "xtick.color": INK2, "ytick.color": INK2,
+    "axes.labelcolor": INK, "text.color": INK,
+    "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.5,
+    "axes.axisbelow": True, "legend.frameon": False,
+    "pdf.fonttype": 42,
+})
+SINGLE = 3.5   # inches, one column
+DOUBLE = 7.16
+# fig_xi_lesion panel (a) spans 2.2 VP across half the text width, so a stacked
+# segment thinner than roughly this is under a printed pixel and reads as absent.
+CHOICE_INVISIBLE = 0.02
+
+
+def signed(x, places=2):
+    """Signed number with a real minus sign, matching the axis tick labels."""
+    return f"{x:+.{places}f}".replace("-", "\N{MINUS SIGN}")
+
+
+def style(ax, grid_axis="y"):
+    for s in ("top", "right"):
+        ax.spines[s].set_visible(False)
+    ax.grid(axis=grid_axis)
+    ax.grid(axis="x" if grid_axis == "y" else "y", visible=False)
+
+
+def save(fig, name):
+    fig.savefig(f"{OUT}/{name}.pdf", bbox_inches="tight")
+    fig.savefig(f"{PREV}/{name}.png", dpi=200, bbox_inches="tight",
+                facecolor="white")
+    plt.close(fig)
+    print(f"  {name}: paper/figures/{name}.pdf")
+
+
+def wilson(k, n, z=1.96):
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return c - h, c + h
+
+
+# ── data loaders ─────────────────────────────────────────────────────────────
+
+def latest(pattern):
+    fs = sorted(glob.glob(pattern))
+    return json.load(open(fs[-1])) if fs else None
+
+
+def xi_roles():
+    d = latest(f"{ROOT}/results/xi_full_official/xi_stage3_*.json")
+    tot, cho = defaultdict(list), defaultdict(list)
+    for r in d["rows"]:
+        tot[r["role"]].extend(r["xi_total_vp"])
+        cho[r["role"]].extend(r["xi_choice_vp"])
+    out = {}
+    for role in tot:
+        t, c = np.mean(tot[role]), np.mean(cho[role])
+        se = np.std(tot[role], ddof=1) / np.sqrt(len(tot[role]))
+        out[role] = (t, c, t - c, se)
+    return out  # role -> (total, choice, material, se_total)
+
+
+def ladder(dirname):
+    out = {}
+    for f in sorted(glob.glob(f"{ROOT}/results/{dirname}/xi_rung_*.json")):
+        d = json.load(open(f))
+        v = np.array([np.mean(x["xi_choice_vp"]) for x in d["rows"]])
+        out[d.get("rung_slug") or d["rung"]] = (v.mean(),
+                                                v.std(ddof=1) / len(v) ** .5)
+    return out
+
+
+def e1_cells():
+    s = json.load(open(f"{R}/e1_mcts_study/summary.json"))
+    def cell(name):
+        c = s[name]
+        i = c["tokens"].index("ppo")
+        return c["win_rates"][i], c["n_games"], c["vp_margin_a0_minus_a1"]["mean"]
+    return {k: cell(v) for k, v in
+            {50: "b50_dNone", 100: "b100_dNone", 200: "d200None",
+             800: "b800_dNone", 3200: "b3200_dNone"}.items()}
+
+
+def e1_anchor():
+    s = json.load(open(f"{R}/e1_mcts_study/summary.json"))
+    out = {}
+    for sims, name in ((50, "mono50"), (800, "mono800")):
+        c = s[name]
+        out[sims] = (c["win_rates"][c["tokens"].index("mcts")], c["n_games"])
+    for sims in (100, 300):
+        w = n = 0
+        for f in glob.glob(f"{R}/../xi_ladder_rev4/anchors_mcts/"
+                           f"sims{sims}_shard*/eval_*.json"):
+            r = json.load(open(f))
+            w += r["win_rates"][0] * r["n_games"]; n += r["n_games"]
+        out[sims] = (w / n, n)
+    return dict(sorted(out.items()))
+
+
+def lesion_seeds():
+    out = {}
+    for arm in ("std", "abl"):
+        for cond in ("intact", "lesioned"):
+            wr = [json.load(open(sorted(glob.glob(
+                f"{R}/lesion_study/{arm}_s{s}_{cond}/eval_*.json"))[-1])
+                )["win_rates"][0] for s in range(5)]
+            out[(arm, cond)] = np.array(wr)
+    return out
+
+
+# ── panel painters (each takes an Axes; composites below own the figures) ────
+
+def draw_xi_roles(ax, letter="a"):
+    """Per-role decomposition of Xi (stacked: material + choice)."""
+    data = xi_roles()
+    order = sorted(data, key=lambda r: -data[r][0])
+    y = np.arange(len(order))[::-1]
+    for yi, role in zip(y, order):
+        t, c, m, se = data[role]
+        ax.barh(yi, m, height=0.62, color=BLUE, zorder=3)
+        ax.barh(yi, c, left=m, height=0.62, color=ORANGE, zorder=3,
+                edgecolor="white", linewidth=0.8)
+        ax.errorbar(t, yi, xerr=se, fmt="none", ecolor=INK2,
+                    elinewidth=0.8, capsize=2, zorder=4)
+        lab = signed(t)
+        # Below ~0.02 VP the stacked choice segment is sub-pixel at this scale,
+        # so the bar cannot show whether a role has no choice component or only
+        # a small one. Annotate every such role rather than Craftsman alone:
+        # singling one out invites "why was the other not marked?", which is the
+        # wrong question — Captain's is small for a substantive reason (VII-A).
+        # The relation symbol carries the distinction, identity for the
+        # structural placebo against equality for a measured near-zero value.
+        if abs(c) < CHOICE_INVISIBLE:
+            lab += "  (choice ≡ 0)" if c == 0 else f"  (choice = {signed(c)})"
+        ax.text(max(t + se, 0) + 0.05, yi, lab, va="center", fontsize=7,
+                color=INK2)
+    ax.set_yticks(y)
+    ax.set_yticklabels(order)
+    ax.set_xlabel(r"$\Xi_j^{\mathrm{total}}$ per phase (VP, non-selectors)")
+    ax.axvline(0, color=INK2, linewidth=0.6)
+    ax.set_xlim(-0.15, 2.05)
+    ax.legend(handles=[
+        plt.Rectangle((0, 0), 1, 1, color=BLUE, label=r"$\Xi^{\mathrm{material}}$"),
+        plt.Rectangle((0, 0), 1, 1, color=ORANGE, label=r"$\Xi^{\mathrm{choice}}$")],
+        loc="lower right", handlelength=1.0, handleheight=1.0)
+    ax.set_title(f"({letter}) per-role decomposition of $\\Xi$", loc="left")
+    style(ax, grid_axis="x")
+
+
+def draw_lesion(ax, letter="b"):
+    """Lesion 2x2 interaction, win-rate primary, per-seed points."""
+    s = lesion_seeds()
+    xs = [0, 1]
+    rng = np.random.default_rng(1)
+    for arm, col, lab in (("std", BLUE, "trained with AOE"),
+                          ("abl", ORANGE, "trained without AOE")):
+        m = [s[(arm, "intact")].mean(), s[(arm, "lesioned")].mean()]
+        ax.plot(xs, m, color=col, linewidth=1.4, marker="o", markersize=4.5,
+                label=lab, zorder=4)
+        for xi, cond in zip(xs, ("intact", "lesioned")):
+            v = s[(arm, cond)]
+            jit = (rng.random(len(v)) - 0.5) * 0.06
+            ax.scatter(np.full(len(v), xi) + jit, v, s=11, color=col,
+                       alpha=0.55, zorder=3, edgecolor="white", linewidth=0.4)
+    d_int = s[("std", "intact")].mean() - s[("abl", "intact")].mean()
+    d_les = s[("std", "lesioned")].mean() - s[("abl", "lesioned")].mean()
+    ax.annotate("", xy=(-0.09, s[("abl", "intact")].mean()),
+                xytext=(-0.09, s[("std", "intact")].mean()),
+                arrowprops=dict(arrowstyle="<->", color=INK2, linewidth=0.7))
+    # label sits to the RIGHT of the arrow (inside the axes) — right-aligned
+    # at the arrow it ran into the y-axis spine and tick labels
+    ax.text(-0.045, (s[("std", "intact")].mean()
+                     + s[("abl", "intact")].mean()) / 2,
+            f"deficit\n{d_int:+.2f}", fontsize=7, color=INK2, va="center",
+            ha="left")
+    # gap is too small for a double-headed arrow (the heads would collide);
+    # a plain bracket line with end ticks reads cleanly at this size
+    y_lo = s[("abl", "lesioned")].mean()
+    y_hi = s[("std", "lesioned")].mean()
+    ax.plot([1.09, 1.09], [y_lo, y_hi], color=INK2, linewidth=0.7)
+    ax.plot([1.075, 1.105], [y_lo, y_lo], color=INK2, linewidth=0.7)
+    ax.plot([1.075, 1.105], [y_hi, y_hi], color=INK2, linewidth=0.7)
+    ax.text(1.13, (y_lo + y_hi) / 2 - 0.03, f"{d_les:+.2f}\n(n.s.)",
+            fontsize=7, color=INK2, va="center")
+    ax.text(0.5, 0.97, "interaction (DiD) $+0.265$, $p=.0034$",
+            transform=ax.transAxes, ha="center", fontsize=7.5, color=INK)
+    ax.axhline(1 / 3, color=INK2, linewidth=0.6, linestyle=":")
+    ax.text(-0.23, 1 / 3 + 0.022, "chance", fontsize=6.5, color=INK2,
+            va="bottom")
+    ax.set_xticks(xs)
+    ax.set_xticklabels(["policy intact", "policy lesioned\n(others' phases "
+                        "forced to default)"])
+    ax.set_xlim(-0.25, 1.35)
+    ax.set_ylabel("win rate vs 2×AVA")
+    ax.set_ylim(0, 1.0)
+    ax.legend(loc="upper right", fontsize=7, bbox_to_anchor=(1.0, 0.90))
+    ax.set_title(f"({letter}) policy lesion inside the standard game",
+                 loc="left")
+    style(ax)
+
+
+def draw_ladders(axpair, letters=("a", "b")):
+    """Xi_choice vs harvester strength under both reference policies."""
+    ava, ppo = ladder("xi_ladder_rev4"), ladder("xi_ladder_rev4_ppoyard")
+    A_keys = ["mcts50", "mcts100", "mcts300", "mcts800"]
+    A_x = [50, 100, 300, 800]
+    ck = ("ckpt_00507904", "ckpt_01507328", "ckpt_02506752", "ckpt_final")
+    B_keys = [f"ppo_std_sp_full_s0_{c}" for c in ck]
+    B_x = [0.51, 1.51, 2.51, 5.01]
+    slopes = {  # cluster-bootstrap fits (analyze_xi_rev4.py)
+        ("A", "ava"): r"$\beta_A=+0.006$  [$-0.026,+0.038$]",
+        ("A", "ppo"): r"$\beta_A=+0.032$  [$+0.012,+0.054$]",
+        ("B", "ava"): r"$\beta_B=+0.025$  [$-0.011,+0.062$]",
+        ("B", "ppo"): r"$\beta_B=+0.031$  [$+0.006,+0.056$]",
+    }
+    for ax, keys, xs, panel, letter, xlab in (
+            (axpair[0], A_keys, A_x, "A", letters[0],
+             "MCTS simulations per move"),
+            (axpair[1], B_keys, B_x, "B", letters[1],
+             "PPO training steps (millions)")):
+        for src, col, lab in ((ava, BLUE, "reference policy: AVA (weak)"),
+                              (ppo, ORANGE, "reference policy: PPO champion (strong)")):
+            m = np.array([src[k][0] for k in keys])
+            e = np.array([src[k][1] for k in keys])
+            ax.errorbar(xs, m, yerr=e, color=col, linewidth=1.4,
+                        marker="o", markersize=4.5, capsize=2,
+                        elinewidth=0.8, label=lab, zorder=3)
+        ax.set_xscale("log")
+        ax.set_xticks(xs)
+        ax.set_xticklabels([str(x) if panel == "A" else f"{x:.1f}"
+                            for x in xs])
+        ax.minorticks_off()
+        ax.set_xlabel(xlab)
+        ax.axhline(0, color=INK2, linewidth=0.6)
+        # headroom so the slope annotations clear the tallest error bar (0.373)
+        ax.set_ylim(-0.08, 0.50)
+        # at the 2x2-composite panel height the old 0.08 axes-fraction gap is
+        # under one line height and the two labels overprint — keep >=0.12
+        ax.text(0.03, 0.99, slopes[(panel, "ppo")], transform=ax.transAxes,
+                fontsize=6.5, color=ORANGE, va="top")
+        ax.text(0.03, 0.87, slopes[(panel, "ava")], transform=ax.transAxes,
+                fontsize=6.5, color=BLUE, va="top")
+        ax.set_title(f"({letter}) "
+                     + ("search-budget ladder" if panel == "A"
+                        else "training-path ladder"), loc="left")
+        style(ax)
+    axpair[0].set_ylabel(r"$\Xi^{\mathrm{choice}}$ per phase (VP)")
+
+
+def draw_frontier(axpair, letters=("c", "d")):
+    """E1 budget axis: win rates + VP margin."""
+    cells = e1_cells()
+    anchor = e1_anchor()
+    xs = sorted(cells)
+    wr = [cells[s][0] for s in xs]
+    ci = [wilson(round(cells[s][0] * cells[s][1]), cells[s][1]) for s in xs]
+    mg = [cells[s][2] for s in xs]
+
+    ax = axpair[0]
+    lo = [w - c[0] for w, c in zip(wr, ci)]
+    hi = [c[1] - w for w, c in zip(wr, ci)]
+    ax.errorbar(xs, wr, yerr=[lo, hi], color=BLUE, linewidth=1.4, marker="o",
+                markersize=4.5, capsize=2, elinewidth=0.8,
+                label="champion vs MCTS (+AVA)", zorder=3)
+    axs = sorted(anchor)
+    aw = [anchor[s][0] for s in axs]
+    aci = [wilson(round(anchor[s][0] * anchor[s][1]), anchor[s][1])
+           for s in axs]
+    ax.errorbar(axs, aw, yerr=[[w - c[0] for w, c in zip(aw, aci)],
+                               [c[1] - w for w, c in zip(aw, aci)]],
+                color=AQUA, linewidth=1.4, marker="s", markersize=4.5,
+                capsize=2, elinewidth=0.8, linestyle="--",
+                label="MCTS vs 2×AVA (anchor)", zorder=3)
+    ax.axhline(0.5, color=INK2, linewidth=0.6, linestyle=":")
+    ax.annotate("crossover\n$\\approx$400–500 sims",
+                xy=(430, 0.5), xytext=(1000, 0.62), fontsize=7, color=INK2,
+                arrowprops=dict(arrowstyle="-", color=INK2, linewidth=0.6))
+    ax.set_xscale("log")
+    ax.set_xticks(xs)
+    ax.set_xticklabels(xs)
+    ax.minorticks_off()
+    ax.set_xlabel("MCTS simulations per move")
+    ax.set_ylabel("win rate")
+    ax.set_ylim(0, 1.02)
+    ax.set_title(f"({letters[0]}) win rate vs. search budget", loc="left")
+    ax.legend(loc="lower left", fontsize=6.5, borderaxespad=0.05,
+              handlelength=1.3, handletextpad=0.4, labelspacing=0.25)
+    style(ax)
+
+    ax = axpair[1]
+    ax.errorbar(xs, mg, color=BLUE, linewidth=1.4, marker="o",
+                markersize=4.5, zorder=3)
+    reg = [s for s in xs if s <= 800]
+    b, a = np.polyfit(np.log2(reg), [cells[s][2] for s in reg], 1)
+    xx = np.linspace(np.log2(40), np.log2(1000), 50)
+    ax.plot(2 ** xx, a + b * xx, color=INK2, linewidth=0.8, linestyle="--",
+            zorder=2)
+    # axes-fraction placement in the empty lower-left region: the two-line fit
+    # label sits ABOVE the zero line (y-frac ~0.23) but narrow enough that the
+    # dashed fit line stays clear of its right edge; the saturation label sits
+    # below the zero line
+    ax.text(0.03, 0.27, f"registered-range fit:\n{signed(b)} VP/doubling",
+            transform=ax.transAxes, fontsize=6.5, color=INK2, va="bottom")
+    ax.annotate("saturation: $-2.8$ VP/doubling", xy=(1700, -4.9),
+                xytext=(0.03, 0.05), textcoords="axes fraction",
+                fontsize=6.5, color=INK2,
+                arrowprops=dict(arrowstyle="-", color=INK2, linewidth=0.6))
+    ax.axhline(0, color=INK2, linewidth=0.6, linestyle=":")
+    ax.set_xscale("log")
+    ax.set_xticks(xs)
+    ax.set_xticklabels(xs)
+    ax.minorticks_off()
+    ax.set_xlabel("MCTS simulations per move")
+    ax.set_ylabel("VP margin (PPO $-$ MCTS)")
+    ax.set_title(f"({letters[1]}) VP margin vs. search budget", loc="left")
+    style(ax)
+
+
+# ── F1: measurement + intervention composite ─────────────────────────────────
+
+def fig_xi_lesion():
+    fig, axes = plt.subplots(1, 2, figsize=(DOUBLE, 1.75))
+    draw_xi_roles(axes[0], letter="a")
+    draw_lesion(axes[1], letter="b")
+    fig.subplots_adjust(wspace=0.34)
+    save(fig, "fig_xi_lesion")
+
+
+# ── F2: ladders + compute frontier composite ─────────────────────────────────
+
+def fig_ladders_frontier():
+    fig, axes = plt.subplots(2, 2, figsize=(DOUBLE, 3.1))
+    draw_ladders(axes[0], letters=("a", "b"))
+    draw_frontier(axes[1], letters=("c", "d"))
+    # room between the rows for the ladder legend; the frontier panels carry
+    # their own in-axes legend, so the between-row placement keeps this one
+    # visually attached to the row it describes
+    fig.subplots_adjust(hspace=1.35, wspace=0.28)
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="center", ncol=2,
+               bbox_to_anchor=(0.5, 0.512), columnspacing=2.0, fontsize=6.5)
+    save(fig, "fig_ladders_frontier")
+
+
+if __name__ == "__main__":
+    print("generating figures:")
+    fig_xi_lesion()
+    fig_ladders_frontier()

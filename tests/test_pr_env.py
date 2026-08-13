@@ -156,32 +156,31 @@ class TestRewards(unittest.TestCase):
         env.game.get_scores.return_value = score_tuples
         return env
 
+    # Reward rule (unified across env / evaluate.py / in-training eval for the
+    # ToG-2026-0183 revision): winner-takes-all ±1; every player sharing first
+    # place receives +1, all others −1.
+
     def test_clear_winner(self):
         env = self._make_env_with_scores([(30, 5, 0, 0, 0), (25, 8, 0, 0, 0), (20, 3, 0, 0, 0)])
-        self.assertEqual(env._calculate_all_rewards(), [1.0, 0.0, -1.0])
+        self.assertEqual(env._calculate_all_rewards(), [1.0, -1.0, -1.0])
 
     def test_vp_tie_different_tb(self):
         # Players 0 and 1 tied on VP; player 1 has higher tb → player 1 wins
         env = self._make_env_with_scores([(30, 5, 0, 0, 0), (30, 8, 0, 0, 0), (20, 3, 0, 0, 0)])
-        self.assertEqual(env._calculate_all_rewards(), [0.0, 1.0, -1.0])
+        self.assertEqual(env._calculate_all_rewards(), [-1.0, 1.0, -1.0])
 
     def test_three_way_tie(self):
         env = self._make_env_with_scores([(25, 5, 0, 0, 0), (25, 5, 0, 0, 0), (25, 5, 0, 0, 0)])
-        self.assertTrue(all(r == 0.0 for r in env._calculate_all_rewards()))
+        self.assertTrue(all(r == 1.0 for r in env._calculate_all_rewards()))
 
     def test_two_way_tie_for_first(self):
         env = self._make_env_with_scores([(30, 5, 0, 0, 0), (30, 5, 0, 0, 0), (20, 3, 0, 0, 0)])
-        result = env._calculate_all_rewards()
-        self.assertAlmostEqual(result[0], 0.5)
-        self.assertAlmostEqual(result[1], 0.5)
-        self.assertAlmostEqual(result[2], -1.0)
+        self.assertEqual(env._calculate_all_rewards(), [1.0, 1.0, -1.0])
 
     def test_two_way_tie_for_second(self):
+        # Ties below first place carry no reward distinction: losers all get −1
         env = self._make_env_with_scores([(30, 5, 0, 0, 0), (25, 8, 0, 0, 0), (25, 8, 0, 0, 0)])
-        result = env._calculate_all_rewards()
-        self.assertAlmostEqual(result[0], 1.0)
-        self.assertAlmostEqual(result[1], -0.5)
-        self.assertAlmostEqual(result[2], -0.5)
+        self.assertEqual(env._calculate_all_rewards(), [1.0, -1.0, -1.0])
 
 
 if __name__ == "__main__":

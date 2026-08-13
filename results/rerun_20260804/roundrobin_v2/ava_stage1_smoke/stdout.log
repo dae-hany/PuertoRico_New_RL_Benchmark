@@ -1,0 +1,36 @@
+Device: cpu
+Agents: ['ava', 'random', 'random']
+  30/300 games | elapsed 4s
+  60/300 games | elapsed 8s
+  90/300 games | elapsed 11s
+  120/300 games | elapsed 14s
+  150/300 games | elapsed 17s
+  180/300 games | elapsed 20s
+  210/300 games | elapsed 22s
+  240/300 games | elapsed 25s
+  270/300 games | elapsed 27s
+  300/300 games | elapsed 30s
+
+============================================================
+  Evaluation: 300 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ava   ] : 0.607 ± 0.055  [0.550, 0.660]
+    agent_1 [random] : 0.217 ± 0.046  [0.174, 0.267]
+    agent_2 [random] : 0.183 ± 0.044  [0.144, 0.231]
+
+  Seat win rates: seat0=0.353  seat1=0.347  seat2=0.307 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ava   ] : 36.1 ± 7.4
+    player_1 [random] : 30.6 ± 6.2
+    player_2 [random] : 30.1 ± 6.0
+
+  Mean game length : 309.2 ± 54.7 steps
+  Elapsed          : 29.7s
+
+  Sum of win rates : 1.007  ✓  (tie games: 2)
+============================================================
+
+  Results saved → results/rerun_20260804/roundrobin_v2/ava_stage1_smoke/eval_20260806_123949.json

@@ -50,50 +50,154 @@ N_PLAYERS = 3
 
 # ── environment factory ────────────────────────────────────────────────────────
 
-def make_env(obs_mode: str = 'full', env_mode: str = 'standard'):
+def make_env(obs_mode: str = 'full', env_mode: str = 'standard',
+             auto_seed_base: int | None = None, curriculum_stage: int = 0):
+    from configs.curriculum import get_stage_config
+    game_config = get_stage_config(curriculum_stage)
     if env_mode == 'aoe_ablation':
         from env.aoe_ablation_env import AOEAblationEnv
-        env = AOEAblationEnv(num_players=N_PLAYERS, random_seed_mode=True)
+        env = AOEAblationEnv(num_players=N_PLAYERS, random_seed_mode=True,
+                             auto_seed_base=auto_seed_base,
+                             game_config=game_config)
     else:
-        env = PuertoRicoEnv(num_players=N_PLAYERS, random_seed_mode=True)
+        env = PuertoRicoEnv(num_players=N_PLAYERS, random_seed_mode=True,
+                            auto_seed_base=auto_seed_base,
+                            game_config=game_config)
     return CleanRLAECWrapper(env, obs_mode=obs_mode)
 
 
 # ── single-env rollout collection ─────────────────────────────────────────────
 
-def collect_rollout_one_env(env, agent, num_steps: int, device: str,
-                             training_mode: str = 'self_play'):
+class LeaguePool:
     """
-    Collect num_steps AEC steps from one environment using the shared policy.
+    PSRO-lite opponent population with PFSP sampling (E5, addendum A5).
 
-    training_mode='self_play'   — all agents use shared policy (standard)
-    training_mode='fixed_random'— only player_0 trained; opponents use RandomBot
-                                  (exactly num_steps player_0 transitions stored)
+    Two opponents are drawn per episode with weights ∝ (1 − p_win)² + ε, where
+    p_win is the learner's smoothed win rate against that pool member — the
+    learner spends most of its experience on opponents it does not yet beat.
+    Uniform sampling is recovered by --pfsp_off.
     """
-    obs_buf  = np.zeros((num_steps, OBS_DIM), dtype=np.float32)
-    act_buf  = np.zeros(num_steps,            dtype=np.int64)
-    logp_buf = np.zeros(num_steps,            dtype=np.float32)
-    val_buf  = np.zeros(num_steps,            dtype=np.float32)
-    rew_buf  = np.zeros(num_steps,            dtype=np.float32)
-    done_buf = np.zeros(num_steps,            dtype=np.float32)
-    mask_buf = np.zeros((num_steps, ACT_DIM), dtype=np.float32)
+
+    def __init__(self, specs: list[str], device: str, seed: int = 0,
+                 pfsp: bool = True, mode: str = "var"):
+        self.specs = specs
+        self.pfsp = pfsp
+        self.mode = mode
+        self.agents = [self._build(s, device) for s in specs]
+        self.wins = np.zeros(len(specs))
+        self.games = np.zeros(len(specs))
+        self.rng = np.random.default_rng(seed)
+
+    @staticmethod
+    def _build(spec: str, device: str):
+        if spec == "random":
+            return RandomBot()
+        if spec == "ava":
+            from agents.action_value_agent import ActionValueAgent
+            a = ActionValueAgent(seed=0)
+            a.eval()
+            return a
+        if spec.startswith("ppo:"):
+            a = PPOAgent(obs_dim=OBS_DIM, action_dim=ACT_DIM).to(device)
+            a.load_state_dict(torch.load(spec[4:], map_location=device)["model_state"])
+            a.eval()
+            for p in a.parameters():
+                p.requires_grad_(False)
+            return a
+        raise ValueError(f"Unknown pool spec '{spec}' (random | ava | ppo:<path>)")
+
+    def weights(self) -> np.ndarray:
+        """
+        mode='hard' — AlphaStar f_hard = (1-p)^2: prioritises opponents we
+            lose to. PATHOLOGICAL here: the champion is unbeatable from
+            scratch in 1-vs-2, so p≈0 pins ~87% of episodes on a matchup that
+            returns a constant -1 and therefore carries no gradient (measured
+            on league gen1: strong vs AVA, 0.000 vs the champion pair).
+        mode='var'  — AlphaStar f_var = p(1-p): peaks on EVENLY matched
+            opponents, so experience goes where the outcome is still in doubt.
+            Default for this project (A7 deviation, 2026-08-08).
+        """
+        if not self.pfsp:
+            return np.ones(len(self.specs)) / len(self.specs)
+        p = (self.wins + 1.0) / (self.games + 3.0)   # smoothed win rate
+        w = ((1.0 - p) ** 2 if self.mode == "hard" else p * (1.0 - p)) + 0.05
+        return w / w.sum()
+
+    def sample(self):
+        idx = self.rng.choice(len(self.specs), size=2, p=self.weights())
+        return [self.agents[i] for i in idx], idx
+
+    def record(self, idx, won: float) -> None:
+        for i in idx:
+            self.games[i] += 1
+            self.wins[i] += won
+
+    def summary(self) -> str:
+        return " ".join(f"{s.split('/')[-1]}:{self.wins[i]:.0f}/{self.games[i]:.0f}"
+                        for i, s in enumerate(self.specs))
+
+
+def collect_rollout_one_env(env, agent, num_steps: int, device: str,
+                             training_mode: str = 'self_play',
+                             opponent_agents=None, league: "LeaguePool|None" = None):
+    """
+    Collect num_steps stored transitions from one environment using the shared
+    policy, kept in per-player trajectory buffers.
+
+    Per-player buffers are what make GAE valid here: each player's advantages
+    bootstrap from that player's own next decision point (not the next actor's),
+    each player's episode tail carries its own terminal reward and done flag,
+    and no value estimate leaks across players or episodes.
+
+    The env only exposes a player's terminal reward on the dead step that
+    follows game end (the game-ending actor is the sole player whose reward
+    arrives on a real step), so the dead-step branch patches the terminal
+    reward and done flag onto that player's last stored transition.
+
+    training_mode='self_play'   — all seats use the shared policy; num_steps
+                                  transitions stored across all seats
+    training_mode='fixed_random'— only player_0 trained/stored; opponents use
+                                  RandomBot (exactly num_steps player_0 steps)
+    """
+    trained = list(env.possible_agents) if training_mode == 'self_play' else ["player_0"]
+    traj = {p: {"obs": [], "act": [], "logp": [], "val": [],
+                "rew": [], "done": [], "mask": []} for p in trained}
 
     ep_wins   = []
     ep_vps    = []
     ep_lens   = []
     ep_step_count = 0
 
-    random_bots = [RandomBot(), RandomBot()] if training_mode == 'fixed_random' else None
+    league_idx = None
+    if league is not None:                          # league: resampled per episode
+        fixed_opponents, league_idx = league.sample()
+        fixed_opponents = list(fixed_opponents)
+    elif opponent_agents is not None:
+        fixed_opponents = opponent_agents           # fixed_ckpt: frozen PPO x2
+    elif training_mode == 'fixed_random':
+        fixed_opponents = [RandomBot(), RandomBot()]
+    else:
+        fixed_opponents = None
 
     env.reset()
-    step = 0
+    stored = 0
 
-    while step < num_steps:
+    while stored < num_steps:
         agent_name = env.agent_selection
         term  = env.terminations.get(agent_name, False)
         trunc = env.truncations.get(agent_name, False)
 
         if term or trunc:
+            # Game over. PettingZoo's _was_dead_step clears the rewards dict,
+            # so only the FIRST dead step still sees every player's terminal
+            # reward — patch all trained players' last transitions in one
+            # pass here. Later dead steps of the same episode find done=1 and
+            # skip; the game-ending actor's own transition already carries its
+            # reward from the real step (replacing it is idempotent).
+            for p, t in traj.items():
+                if t["done"] and t["done"][-1] == 0.0:
+                    t["rew"][-1]  = float(env.unwrapped.rewards.get(p, 0.0))
+                    t["done"][-1] = 1.0
             if agent_name == "player_0":
                 base   = env.unwrapped
                 scores = base.game.get_scores()
@@ -105,9 +209,14 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str,
                 ep_vps.append(scores[0][0])
                 ep_lens.append(ep_step_count)
                 ep_step_count = 0
+                if league is not None and league_idx is not None:
+                    league.record(league_idx, ep_wins[-1])
             env.step(None)
             if not env.agents:
                 env.reset()
+                if league is not None:              # fresh opponents each episode
+                    sampled, league_idx = league.sample()
+                    fixed_opponents[:] = list(sampled)
             continue
 
         obs  = env.observe(agent_name)
@@ -117,16 +226,22 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str,
         obs_t  = torch.FloatTensor(flat).unsqueeze(0).to(device)
         mask_t = torch.FloatTensor(mask).unsqueeze(0).to(device)
 
-        if training_mode == 'fixed_random':
+        if training_mode in ('fixed_random', 'fixed_ckpt', 'league'):
             p_idx = int(agent_name.split('_')[1])
             if p_idx != 0:
+                opp = fixed_opponents[p_idx - 1]
+                if hasattr(opp, "set_env"):     # AVA needs the live engine
+                    opp.set_env(env.unwrapped)
                 with torch.no_grad():
-                    action_t, _, _, _ = random_bots[p_idx - 1].get_action_and_value(obs_t, mask_t)
+                    if isinstance(opp, PPOAgent):
+                        # frozen checkpoint opponents act greedily (their
+                        # evaluated identity — see PREREG addendum A5)
+                        action_t, _, _, _ = opp.get_action_and_value(
+                            obs_t, mask_t, deterministic=True)
+                    else:
+                        action_t, _, _, _ = opp.get_action_and_value(obs_t, mask_t)
                 env.step(int(action_t.item()))
                 ep_step_count += 1
-                if not env.agents:
-                    env.reset()
-                    ep_step_count = 0
                 continue
 
         with torch.no_grad():
@@ -140,58 +255,55 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str,
         done = float(env.terminations.get(agent_name, False) or
                      env.truncations.get(agent_name, False))
 
-        obs_buf[step]  = flat
-        act_buf[step]  = a
-        logp_buf[step] = float(logp.item())
-        val_buf[step]  = float(value.item())
-        rew_buf[step]  = rew
-        done_buf[step] = done
-        mask_buf[step] = mask
-        step += 1
+        t = traj[agent_name]
+        t["obs"].append(flat)
+        t["act"].append(a)
+        t["logp"].append(float(logp.item()))
+        t["val"].append(float(value.item()))
+        t["rew"].append(rew)
+        t["done"].append(done)
+        t["mask"].append(mask)
+        stored += 1
 
-        if done and not env.agents:
-            env.reset()
-            ep_step_count = 0
+    # Truncation bootstrap per player: value of the current state from that
+    # player's own (egocentric) view. Only needed when the player's trailing
+    # transitions belong to an episode still in progress; GAE zeroes the
+    # bootstrap term whenever the tail is terminal.
+    bootstrap_vals = {p: 0.0 for p in trained}
+    for p in trained:
+        t = traj[p]
+        if not t["done"] or t["done"][-1] == 1.0:
+            continue
+        if (p in env.agents and
+                not env.terminations.get(p, False) and
+                not env.truncations.get(p, False)):
+            obs_p = env.observe(p)
+            obs_t = torch.FloatTensor(obs_p["observation"]).unsqueeze(0).to(device)
+            with torch.no_grad():
+                bootstrap_vals[p] = float(agent.get_value(obs_t).item())
 
-    # Bootstrap value at end of rollout
-    bootstrap_val = 0.0
-    if env.agents:
-        if training_mode == 'fixed_random':
-            # Always bootstrap from player_0's perspective (rollout may end on an opponent's turn)
-            if ("player_0" in env.agents and
-                    not env.terminations.get("player_0", False) and
-                    not env.truncations.get("player_0", False)):
-                obs = env.observe("player_0")
-                obs_t  = torch.FloatTensor(obs["observation"]).unsqueeze(0).to(device)
-                mask_t = torch.FloatTensor(obs["action_mask"]).unsqueeze(0).to(device)
-                with torch.no_grad():
-                    bootstrap_val = float(agent.get_value(obs_t).item())
-        else:
-            cur = env.agent_selection
-            if not env.terminations.get(cur, False) and not env.truncations.get(cur, False):
-                obs  = env.observe(cur)
-                obs_t  = torch.FloatTensor(obs["observation"]).unsqueeze(0).to(device)
-                mask_t = torch.FloatTensor(obs["action_mask"]).unsqueeze(0).to(device)
-                with torch.no_grad():
-                    bootstrap_val = float(agent.get_value(obs_t).item())
-
-    return (obs_buf, act_buf, logp_buf, val_buf, rew_buf, done_buf, mask_buf,
-            bootstrap_val, ep_wins, ep_vps, ep_lens)
+    return traj, bootstrap_vals, ep_wins, ep_vps, ep_lens
 
 
 # ── GAE ───────────────────────────────────────────────────────────────────────
 
 def compute_gae(rew_buf, val_buf, done_buf, bootstrap_val, gamma, gae_lambda):
+    """
+    GAE over a single player's trajectory. done_buf[t] marks that step t's own
+    action ended the episode, so step t bootstraps from nothing and the
+    accumulator resets — the following index belongs to the next episode.
+    """
     n        = len(rew_buf)
     adv_buf  = np.zeros(n, dtype=np.float32)
     last_gae = 0.0
+    next_val = bootstrap_val
 
     for t in reversed(range(n)):
-        next_val  = bootstrap_val if t == n - 1 else val_buf[t + 1]
-        next_done = 0.0          if t == n - 1 else done_buf[t + 1]
-        delta      = rew_buf[t] + gamma * next_val * (1 - next_done) - val_buf[t]
-        last_gae   = delta + gamma * gae_lambda * (1 - next_done) * last_gae
+        nonterminal = 1.0 - done_buf[t]
+        delta      = rew_buf[t] + gamma * next_val * nonterminal - val_buf[t]
+        last_gae   = delta + gamma * gae_lambda * nonterminal * last_gae
         adv_buf[t] = last_gae
+        next_val   = val_buf[t]
 
     ret_buf = adv_buf + val_buf
     return adv_buf, ret_buf
@@ -249,13 +361,19 @@ def ppo_update(agent, optimizer, obs_buf, act_buf, logp_buf, adv_buf, ret_buf,
 # ── in-training evaluation (PPO vs Random × 2) ────────────────────────────────
 
 def run_eval(agent, n_episodes: int, device: str, obs_mode: str = 'full',
-             env_mode: str = 'standard') -> dict:
-    """Run n_episodes of PPO (player_0) vs 2 RandomBots. Returns stats dict."""
+             env_mode: str = 'standard', greedy: bool = True,
+             curriculum_stage: int = 0) -> dict:
+    """Run n_episodes of PPO (player_0) vs 2 RandomBots. Returns stats dict.
+
+    greedy=True evaluates the deterministic (argmax) policy, matching the
+    offline evaluation protocol.
+    """
     random_agents = [RandomBot(), RandomBot()]
     wins, vps, ep_lens = [], [], []
 
     for _ in range(n_episodes):
-        env = make_env(obs_mode=obs_mode, env_mode=env_mode)
+        env = make_env(obs_mode=obs_mode, env_mode=env_mode,
+                       curriculum_stage=curriculum_stage)
         env.reset()
         ep_step = 0
 
@@ -276,7 +394,8 @@ def run_eval(agent, n_episodes: int, device: str, obs_mode: str = 'full',
             p_idx = env.unwrapped.agent_name_mapping[agent_name]
             if p_idx == 0:
                 with torch.no_grad():
-                    action_t, _, _, _ = agent.get_action_and_value(obs_t, mask_t)
+                    action_t, _, _, _ = agent.get_action_and_value(
+                        obs_t, mask_t, deterministic=greedy)
                 action = int(action_t.item())
             else:
                 action_t, _, _, _ = random_agents[p_idx - 1].get_action_and_value(obs_t, mask_t)
@@ -338,7 +457,36 @@ def train(args):
 
     # Agent + optimizer
     agent     = PPOAgent(obs_dim=OBS_DIM, action_dim=ACT_DIM).to(device)
+    if args.init_from:
+        ckpt = torch.load(args.init_from, map_location=device)
+        agent.load_state_dict(ckpt["model_state"])
+        print(f"Warm-started from {args.init_from}")
     optimizer = optim.Adam(agent.parameters(), lr=args.lr, eps=1e-5)
+
+    # league: PSRO-lite population sampled per episode (E5)
+    league_pool = None
+    if args.training_mode == 'league':
+        if not args.opponent_pool:
+            raise ValueError("--opponent_pool is required for training_mode=league")
+        league_pool = LeaguePool([s.strip() for s in args.opponent_pool.split(',')],
+                                 device, seed=args.seed, pfsp=not args.pfsp_off,
+                                 mode=args.pfsp_mode)
+        print(f"League pool ({'uniform' if args.pfsp_off else 'PFSP-' + args.pfsp_mode}): "
+              f"{league_pool.specs}")
+
+    # fixed_ckpt: frozen PPO opponents in seats 1-2 (E5 best-response runs)
+    opponent_agents = None
+    if args.training_mode == 'fixed_ckpt':
+        if not args.opponent_ckpt:
+            raise ValueError("--opponent_ckpt is required for training_mode=fixed_ckpt")
+        opp = PPOAgent(obs_dim=OBS_DIM, action_dim=ACT_DIM).to(device)
+        opp_ckpt = torch.load(args.opponent_ckpt, map_location=device)
+        opp.load_state_dict(opp_ckpt["model_state"])
+        opp.eval()
+        for prm in opp.parameters():
+            prm.requires_grad_(False)
+        opponent_agents = [opp, opp]
+        print(f"Frozen opponents (x2, greedy) from {args.opponent_ckpt}")
 
     # LR: linear decay to 0 over total_timesteps
     total_updates = args.total_timesteps // (args.n_steps * args.num_envs)
@@ -346,8 +494,13 @@ def train(args):
         optimizer, lambda u: max(0.0, 1.0 - u / max(1, total_updates))
     )
 
-    # Build envs once; reuse across rollouts
-    envs = [make_env(obs_mode=args.obs_mode, env_mode=args.env_mode) for _ in range(args.num_envs)]
+    # Build envs once; reuse across rollouts. Each env draws its episode seeds
+    # from a disjoint range derived from --seed, so runs are reproducible while
+    # every episode still gets a fresh deal and governor draw.
+    envs = [make_env(obs_mode=args.obs_mode, env_mode=args.env_mode,
+                     auto_seed_base=args.seed * 1_000_000 + i * 100_000,
+                     curriculum_stage=args.curriculum_stage)
+            for i in range(args.num_envs)]
 
     global_step      = 0
     update_count     = 0
@@ -366,35 +519,38 @@ def train(args):
     while global_step < args.total_timesteps:
         agent.eval()
 
-        # Collect n_steps from each env, pool all experiences
-        all_obs, all_act, all_logp, all_val = [], [], [], []
-        all_rew, all_done, all_mask         = [], [], []
-        all_boot                             = []
+        # Collect n_steps from each env; GAE runs per (env, player) trajectory
+        # so advantages never mix players or leak across episode boundaries.
+        all_obs, all_act, all_logp, all_mask = [], [], [], []
+        adv_parts, ret_parts                 = [], []
 
         for env in envs:
-            (o, a, lp, v, r, d, m, bv,
-             ew, evp, el) = collect_rollout_one_env(env, agent, args.n_steps, device,
-                                                     training_mode=args.training_mode)
-            all_obs.append(o);  all_act.append(a);   all_logp.append(lp)
-            all_val.append(v);  all_rew.append(r);   all_done.append(d)
-            all_mask.append(m); all_boot.append(bv)
+            traj, boots, ew, evp, el = collect_rollout_one_env(
+                env, agent, args.n_steps, device, training_mode=args.training_mode,
+                opponent_agents=opponent_agents, league=league_pool)
             recent_wins.extend(ew)
             recent_vps.extend(evp)
             recent_lens.extend(el)
 
+            for p, t in traj.items():
+                if not t["obs"]:
+                    continue
+                adv, ret = compute_gae(
+                    np.asarray(t["rew"],  dtype=np.float32),
+                    np.asarray(t["val"],  dtype=np.float32),
+                    np.asarray(t["done"], dtype=np.float32),
+                    boots[p], args.gamma, args.gae_lambda,
+                )
+                all_obs.append(np.asarray(t["obs"],  dtype=np.float32))
+                all_act.append(np.asarray(t["act"],  dtype=np.int64))
+                all_logp.append(np.asarray(t["logp"], dtype=np.float32))
+                all_mask.append(np.asarray(t["mask"], dtype=np.float32))
+                adv_parts.append(adv)
+                ret_parts.append(ret)
+
         steps_this_update = args.n_steps * args.num_envs
         global_step      += steps_this_update
         update_count     += 1
-
-        # Compute GAE per env, then concatenate
-        adv_parts, ret_parts = [], []
-        for i in range(args.num_envs):
-            adv, ret = compute_gae(
-                all_rew[i], all_val[i], all_done[i], all_boot[i],
-                args.gamma, args.gae_lambda,
-            )
-            adv_parts.append(adv)
-            ret_parts.append(ret)
 
         obs_buf  = np.concatenate(all_obs)
         act_buf  = np.concatenate(all_act)
@@ -439,7 +595,8 @@ def train(args):
             print(f"  [eval] running {args.eval_episodes} games…", flush=True)
             t_eval = time.time()
             stats = run_eval(agent, args.eval_episodes, device, obs_mode=args.obs_mode,
-                             env_mode=args.env_mode)
+                             env_mode=args.env_mode,
+                             curriculum_stage=args.curriculum_stage)
             elapsed_eval = time.time() - t_eval
             with open(eval_csv, "a", newline="") as f:
                 csv.writer(f).writerow([
@@ -510,8 +667,9 @@ def parse_args():
     p.add_argument("--seed",            type=int,   default=42)
     p.add_argument("--eval_interval",   type=int,   default=50_000,
                    help="Run evaluation every N timesteps")
-    p.add_argument("--eval_episodes",   type=int,   default=200,
-                   help="Number of evaluation games (PPO vs 2 Random)")
+    p.add_argument("--eval_episodes",   type=int,   default=500,
+                   help="Number of evaluation games (PPO vs 2 Random); 500 keeps "
+                        "the eval SE (~0.022) well below the contrasts of interest")
     p.add_argument("--ckpt_interval",   type=int,   default=500_000)
     p.add_argument("--out_dir",         type=str,   default="results/ppo_v2")
     p.add_argument("--device",          type=str,   default="auto")
@@ -521,13 +679,35 @@ def parse_args():
                    help="Observation mode: full (all players visible) or "
                         "self_only (opponent dims zeroed, for RQ3-C2 ablation)")
     p.add_argument("--training_mode",   type=str, default="self_play",
-                   choices=["self_play", "fixed_random"],
+                   choices=["self_play", "fixed_random", "fixed_ckpt", "league"],
                    help="self_play: shared policy for all agents (standard self-play); "
                         "fixed_random: only player_0 trained, opponents are fixed RandomBot")
     p.add_argument("--env_mode",        type=str, default="standard",
                    choices=["standard", "aoe_ablation"],
                    help="standard: original Puerto Rico; "
                         "aoe_ablation: selector-only phases (AOE ablated)")
+    p.add_argument("--curriculum_stage", type=int, default=0,
+                   choices=[0, 1, 2, 3],
+                   help="WS2 curriculum ladder: 0/3 = full game, "
+                        "1 = production-only + 3 goods, 2 = + violet buildings "
+                        "(configs/curriculum.py); crossed with --env_mode for "
+                        "the Curriculum x AOE factorial")
+    p.add_argument("--opponent_pool",   type=str, default="",
+                   help="league mode: comma list of pool specs "
+                        "(random | ava | ppo:<ckpt path>)")
+    p.add_argument("--pfsp_mode",       type=str, default="var",
+                   choices=["var", "hard"],
+                   help="league weighting: var = p(1-p) (evenly matched, "
+                        "default) | hard = (1-p)^2 (loses-to, wastes budget "
+                        "on unwinnable opponents here)")
+    p.add_argument("--pfsp_off",        action="store_true",
+                   help="league mode: uniform opponent sampling instead of PFSP")
+    p.add_argument("--opponent_ckpt",   type=str, default="",
+                   help="PPO checkpoint for the two frozen greedy opponents "
+                        "(required with --training_mode fixed_ckpt; E5 BR runs)")
+    p.add_argument("--init_from",       type=str, default="",
+                   help="checkpoint to warm-start the agent from "
+                        "(e.g., a bc_train.py checkpoint for BC+PPO)")
     return p.parse_args()
 
 

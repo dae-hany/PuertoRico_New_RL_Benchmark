@@ -17,21 +17,55 @@ class CleanRLAECWrapper(BaseWrapper):
     obs_mode:
       'full'      — all player states visible (default)
       'self_only' — opponent dims zeroed out; layout is [global(74)|self(73)|opp1(73)|opp2(73)]
-    """
-    # Obs layout constants (3-player)
-    _GLOBAL_DIM     = 74
-    _PER_PLAYER_DIM = 73
 
-    def __init__(self, env: AECEnv, obs_mode: str = 'full'):
+    egocentric (default True):
+      Rotates the per-player blocks so the observing player's own block comes
+      first, followed by the other players in turn order
+      ([global | self | self+1 | self+2] for 3P), and re-expresses the
+      player-index scalars in the global block (current_player, governor_idx)
+      relative to the observer. Without this, every seat receives an identical
+      vector and self-identity is only recoverable from the absolute
+      current_player scalar. For player_0 the transform is the identity, so
+      fixed-seat player_0 policies see the same layout either way.
+      Set egocentric=False only to evaluate checkpoints trained on the legacy
+      absolute layout.
+    """
+
+    def __init__(self, env: AECEnv, obs_mode='full', egocentric: bool = True):
         super().__init__(env)
-        assert obs_mode in ('full', 'self_only'), f"Unknown obs_mode: {obs_mode}"
-        self.obs_mode = obs_mode
+        # obs_mode is a property of the OBSERVER, so it may be given per seat as
+        # a list/tuple (seat order) to evaluate policies trained under different
+        # observation modes in the same game. A single string applies to all.
+        if isinstance(obs_mode, (list, tuple)):
+            assert len(obs_mode) == len(env.possible_agents), \
+                f"per-seat obs_mode needs {len(env.possible_agents)} entries"
+            self._obs_mode_by_seat = list(obs_mode)
+        else:
+            self._obs_mode_by_seat = None
+        for m in (obs_mode if isinstance(obs_mode, (list, tuple)) else [obs_mode]):
+            assert m in ('full', 'self_only'), f"Unknown obs_mode: {m}"
+        self.obs_mode = obs_mode if not isinstance(obs_mode, (list, tuple)) else obs_mode[0]
+        self.egocentric = egocentric
+        self.n_players = len(env.possible_agents)
 
         # Flatten the observation space, except the action_mask
         self._orig_obs_space = env.observation_space(env.possible_agents[0])
 
         # Calculate flattened size
         self._flat_size = self._get_flat_size(self._orig_obs_space["observation"])
+
+        # Flat-layout geometry, derived from the same sorted-key order used by
+        # _flatten_obs: [global | player_0 | player_1 | ...]
+        gs_space = self._orig_obs_space["observation"]["global_state"]
+        self._global_offsets = {}
+        offset = 0
+        for key in sorted(gs_space.spaces.keys()):
+            size = int(self._get_flat_size(gs_space.spaces[key]))
+            self._global_offsets[key] = offset
+            offset += size
+        self._global_dim = offset
+        self._player_dim = int(self._get_flat_size(
+            self._orig_obs_space["observation"]["players"][env.possible_agents[0]]))
 
         # Redefine observation spaces
         self.observation_spaces = {}
@@ -67,19 +101,40 @@ class CleanRLAECWrapper(BaseWrapper):
                 
         return np.concatenate(flat_arrays).astype(np.float32)
 
+    def _to_egocentric(self, flat_obs: np.ndarray, self_idx: int) -> np.ndarray:
+        """Rotate player blocks self-first and relativize player-index scalars."""
+        if self_idx == 0:
+            return flat_obs
+        out = flat_obs.copy()
+        g, d, n = self._global_dim, self._player_dim, self.n_players
+        for rel in range(n):
+            src = (self_idx + rel) % n
+            out[g + rel * d: g + (rel + 1) * d] = flat_obs[g + src * d: g + (src + 1) * d]
+        for key in ("current_player", "governor_idx"):
+            off = self._global_offsets[key]
+            out[off] = float((int(flat_obs[off]) - self_idx) % n)
+        return out
+
     def observe(self, agent: str):
         obs = self.env.observe(agent)
         flat_obs = self._flatten_obs(obs["observation"])
+        p_idx = int(agent.split('_')[1])
+        g, d, n = self._global_dim, self._player_dim, self.n_players
 
-        if self.obs_mode == 'self_only':
+        if self.egocentric:
+            flat_obs = self._to_egocentric(flat_obs, p_idx)
+
+        mode = (self._obs_mode_by_seat[p_idx] if self._obs_mode_by_seat
+                else self.obs_mode)
+        if mode == 'self_only':
             # Zero out all opponent player dims; keep global + own player dims.
-            # Layout: [global(74) | player_0(73) | player_1(73) | player_2(73)]
-            p_idx = int(agent.split('_')[1])
             flat_obs = flat_obs.copy()
-            for j in range(3):
-                if j != p_idx:
-                    lo = self._GLOBAL_DIM + j * self._PER_PLAYER_DIM
-                    hi = lo + self._PER_PLAYER_DIM
+            for j in range(n):
+                # Egocentric layout puts self at block 0; legacy layout keeps
+                # absolute seat order.
+                if j != (0 if self.egocentric else p_idx):
+                    lo = g + j * d
+                    hi = lo + d
                     flat_obs[lo:hi] = 0.0
 
         return {
@@ -96,7 +151,9 @@ class PBRSWrapper(BaseWrapper):
     Adds dense rewards to the base environment's sparse rewards based on
     the change in game potential Φ(s') - Φ(s).
     """
-    def __init__(self, env: AECEnv, w_ship: float = 1.0, w_bldg: float = 1.0, w_doub: float = 1.0, gamma: float = 0.99):
+    def __init__(self, env: AECEnv, w_ship: float = 1.0, w_bldg: float = 1.0, w_doub: float = 1.0, gamma: float = 1.0):
+        # gamma must match the training discount (paper: 1.0) or the shaping
+        # is not policy-invariant.
         super().__init__(env)
         self.w_ship = w_ship
         self.w_bldg = w_bldg
@@ -121,13 +178,18 @@ class PBRSWrapper(BaseWrapper):
         player_idx = self.env.unwrapped.agent_name_mapping[agent]
         
         self.env.step(action)
-        
-        # Add PBRS to the acting player
-        new_potential = self._compute_potential(player_idx)
+
+        # Add PBRS to the acting player. Φ(terminal) ≡ 0 is required for
+        # policy invariance (Ng et al. 1999) — otherwise the potential's
+        # final value leaks into the return.
+        if self.env.terminations.get(agent, False) or self.env.truncations.get(agent, False):
+            new_potential = 0.0
+        else:
+            new_potential = self._compute_potential(player_idx)
         old_potential = self._prev_potentials[f"player_{player_idx}"]
-        
+
         shaping_reward = (self.gamma * new_potential) - old_potential
-        
+
         self.env.rewards[agent] += shaping_reward
         
         # Update potentials for all players

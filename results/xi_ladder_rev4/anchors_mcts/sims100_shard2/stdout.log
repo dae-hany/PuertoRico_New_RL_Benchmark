@@ -1,0 +1,39 @@
+Device: cpu
+Agents: ['mcts', 'ava', 'ava']
+MCTS agent: sims=100, depth=inf, leaf=sign, dets=1
+  2/24 games | elapsed 802s
+  4/24 games | elapsed 1630s
+  6/24 games | elapsed 2327s
+  8/24 games | elapsed 3079s
+  10/24 games | elapsed 3624s
+  12/24 games | elapsed 4329s
+  14/24 games | elapsed 4977s
+  16/24 games | elapsed 5596s
+  18/24 games | elapsed 6429s
+  20/24 games | elapsed 7261s
+  22/24 games | elapsed 8533s
+  24/24 games | elapsed 9349s
+
+============================================================
+  Evaluation: 24 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [mcts  ] : 0.750 ± 0.165  [0.551, 0.880]
+    agent_1 [ava   ] : 0.083 ± 0.118  [0.023, 0.258]
+    agent_2 [ava   ] : 0.167 ± 0.146  [0.067, 0.359]
+
+  Seat win rates: seat0=0.333  seat1=0.417  seat2=0.250 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [mcts  ] : 41.5 ± 7.4
+    player_1 [ava   ] : 33.5 ± 10.4
+    player_2 [ava   ] : 35.7 ± 9.9
+
+  Mean game length : 418.5 ± 74.3 steps
+  Elapsed          : 9349.2s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/xi_ladder_rev4/anchors_mcts/sims100_shard2/eval_20260808_032831.json

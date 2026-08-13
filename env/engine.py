@@ -13,10 +13,26 @@ from env.components import CargoShip
 from env.player import Player
 
 class PuertoRicoGame:
-    def __init__(self, num_players: int, doubloon_per_round: int = 1):
+    def __init__(self, num_players: int, doubloon_per_round: int = 1,
+                 rng: Optional[random.Random] = None,
+                 game_config: Optional[dict] = None):
         if num_players not in [2, 3, 4, 5]:
             raise ValueError("Puerto Rico only supports 2, 3, 4, or 5 players.")
-        
+
+        # All engine randomness (governor draw, deck shuffles) goes through
+        # this per-game instance — never the global `random` module — so games
+        # are reproducible from a seed and agents' RNG use cannot interfere.
+        self.rng = rng if rng is not None else random.Random()
+
+        # Curriculum supply-override (configs/curriculum.py): restricts which
+        # goods/buildings exist this game; observation and action spaces stay
+        # fixed, the legality mask does the restriction. None/{} = full game.
+        self.game_config = game_config or {}
+        allowed_goods = self.game_config.get("allowed_goods")
+        if allowed_goods is not None:
+            assert Good.CORN in allowed_goods and Good.INDIGO in allowed_goods, \
+                "game_config must keep CORN and INDIGO (initial player plantations)"
+
         self.num_players = num_players
         self.players: List[Player] = [Player(i) for i in range(num_players)]
         
@@ -33,6 +49,10 @@ class PuertoRicoGame:
             Good.SUGAR: 11 if num_players > 2 else 9,
             Good.INDIGO: 11 if num_players > 2 else 9
         }
+        if allowed_goods is not None:
+            for g in Good:
+                if g not in allowed_goods:
+                    self.goods_supply[g] = 0
         
         # Cargo ships setup
         self.cargo_ships: List[CargoShip] = [
@@ -48,9 +68,12 @@ class PuertoRicoGame:
         self.face_up_plantations: List[TileType] = []
         
         # Building supplies
+        allowed_buildings = self.game_config.get("allowed_buildings")
         self.building_supply: Dict[BuildingType, int] = {}
         for b_type, data in BUILDING_DATA.items():
             if b_type in (BuildingType.OCCUPIED_SPACE, BuildingType.EMPTY):
+                self.building_supply[b_type] = 0
+            elif allowed_buildings is not None and b_type not in allowed_buildings:
                 self.building_supply[b_type] = 0
             elif num_players == 2:
                 is_production = data[5] is not None
@@ -66,7 +89,7 @@ class PuertoRicoGame:
         self.roles_in_play: List[Role] = [] # Roles currently picked by players this round
         
         # State Machine Tracking
-        self.governor_idx = random.randint(0, num_players - 1)
+        self.governor_idx = self.rng.randint(0, num_players - 1)
         self.current_player_idx = self.governor_idx
         self.current_phase: Optional[Phase] = None
         self.active_role: Optional[Role] = None
@@ -94,12 +117,17 @@ class PuertoRicoGame:
         self._setup_players()
 
     def _init_plantation_stack(self) -> List[TileType]:
+        allowed_goods = self.game_config.get("allowed_goods")
         stack = []
         for t_type, count in PLANTATION_COUNTS.items():
+            # TileType 0-4 mirror Good 0-4, so plantations of excluded goods
+            # simply never enter the deck.
+            if allowed_goods is not None and Good(t_type.value) not in allowed_goods:
+                continue
             if self.num_players == 2:
                 count -= 3
             stack.extend([t_type] * count)
-        random.shuffle(stack)
+        self.rng.shuffle(stack)
         return stack
 
     def _init_roles(self) -> List[Role]:
@@ -144,7 +172,7 @@ class PuertoRicoGame:
         
         for _ in range(needed):
             if not self.plantation_stack and self.plantation_discard:
-                random.shuffle(self.plantation_discard)
+                self.rng.shuffle(self.plantation_discard)
                 self.plantation_stack = self.plantation_discard
                 self.plantation_discard = []
                 
@@ -628,7 +656,11 @@ class PuertoRicoGame:
             else:
                 raise ValueError("Invalid plantation choice.")
                 
-        # Hospice check ONLY applies to the officially drafted tile
+        # Hospice check ONLY applies to the officially drafted tile.
+        # Official rule (Deluxe rulebook, Hospice — rule/RULE_CLARIFICATIONS.md):
+        # "If there are no more colonists in the colonist supply, the player
+        # may take one from the colonist ship. If there are also none there,
+        # the player takes none."
         if tile_placed and p.is_building_occupied(BuildingType.HOSPICE):
             if self.colonists_supply > 0:
                 p.island_board[-1].is_occupied = True
@@ -673,13 +705,24 @@ class PuertoRicoGame:
             p.build_building(building_choice)
             self.building_supply[building_choice] -= 1
             
-            # University Check
+            # University — official rule (Deluxe rulebook, University note —
+            # rule/RULE_CLARIFICATIONS.md): "If there are no more colonists in
+            # the colonist supply, they may take one from the colonist ship.
+            # If there are also none there, they take none."
             if p.is_building_occupied(BuildingType.UNIVERSITY):
+                # Target the building just built, NOT city_board[-1]: a large
+                # building appends (building, OCCUPIED_SPACE), so the last
+                # entry is the dummy space and the colonist would land there,
+                # leaving the large building unoccupied (bonus VP lost until
+                # the next Mayor redistribution). Rulebook: "place it on the
+                # newly acquired tile" (rule/…extracted.txt:970-973).
+                new_slot = next(b for b in reversed(p.city_board)
+                                if b.building_type == building_choice)
                 if self.colonists_supply > 0:
-                    p.city_board[-1].colonists += 1
+                    new_slot.colonists += 1
                     self.colonists_supply -= 1
                 elif self.colonists_ship > 0:
-                    p.city_board[-1].colonists += 1
+                    new_slot.colonists += 1
                     self.colonists_ship -= 1
                     
         self._advance_phase_turn()
@@ -721,8 +764,11 @@ class PuertoRicoGame:
                     raise ValueError("Another ship is already loading this kind of good.")
                     
             loaded_amount = min(amount, ship.capacity - ship.current_load)
-            
-            # --- Rule Verification: Must choose a ship that holds the most goods ---
+
+            # Official rule (Deluxe rulebook, Captain — rule/RULE_CLARIFICATIONS.md):
+            # "If players have a kind of good that can be loaded on several
+            # empty ships, they must choose the ship where they can load the
+            # most". Free choice applies to the KIND of good, not the ship.
             max_loadable = 0
             for i, test_ship in enumerate(self.cargo_ships):
                 if not test_ship.is_full:
@@ -733,14 +779,14 @@ class PuertoRicoGame:
                             allowed = True
                     elif test_ship.good_type == good_type:
                         allowed = True
-                    
+
                     if allowed:
                         potential = min(amount, test_ship.capacity - test_ship.current_load)
                         max_loadable = max(max_loadable, potential)
-                        
+
             if loaded_amount < max_loadable:
                 raise ValueError(f"Rule Violation: Must load on a ship that maximizes the stored amount. (Can load {max_loadable}, tried to load {loaded_amount})")
-            
+
             ship.current_load += loaded_amount
             ship.good_type = good_type
             
@@ -758,8 +804,13 @@ class PuertoRicoGame:
         if p.is_building_occupied(BuildingType.HARBOR):
             points_earned += 1
             
-        self.vp_chips -= points_earned # May go negative, which indicates triggered game end
-        p.add_vp(points_earned) # Players earn VP even if VP chips are exhausted
+        # Official rule (Deluxe rulebook — rule/RULE_CLARIFICATIONS.md):
+        # "When the VP chips are exhausted, players earning VP thereafter
+        # should track them with pencil and paper." Chip depletion is only
+        # the game-end trigger (check_game_end: vp_chips <= 0); players keep
+        # earning full VP, so the supply may go negative here.
+        self.vp_chips -= points_earned
+        p.add_vp(points_earned)
         
         p.remove_good(good_type, loaded_amount)
         if is_wharf:

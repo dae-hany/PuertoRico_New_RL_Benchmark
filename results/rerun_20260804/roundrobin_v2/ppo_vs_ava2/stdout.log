@@ -1,0 +1,37 @@
+Device: cpu
+Agents: ['ppo', 'ava', 'ava']
+Loaded PPO checkpoint: results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt  (step=5013504)
+  99/996 games | elapsed 17s
+  198/996 games | elapsed 37s
+  297/996 games | elapsed 54s
+  396/996 games | elapsed 73s
+  495/996 games | elapsed 91s
+  594/996 games | elapsed 109s
+  693/996 games | elapsed 127s
+  792/996 games | elapsed 147s
+  891/996 games | elapsed 165s
+  990/996 games | elapsed 181s
+
+============================================================
+  Evaluation: 996 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ppo   ] : 0.902 ± 0.019  [0.882, 0.919]
+    agent_1 [ava   ] : 0.049 ± 0.014  [0.037, 0.064]
+    agent_2 [ava   ] : 0.049 ± 0.014  [0.037, 0.064]
+
+  Seat win rates: seat0=0.333  seat1=0.359  seat2=0.307 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 51.8 ± 8.5
+    player_1 [ava   ] : 33.6 ± 9.7
+    player_2 [ava   ] : 33.6 ± 9.7
+
+  Mean game length : 345.8 ± 62.5 steps
+  Elapsed          : 182.0s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/rerun_20260804/roundrobin_v2/ppo_vs_ava2/eval_20260806_123949.json

@@ -1,0 +1,37 @@
+Device: cpu
+Agents: ['bc', 'random', 'random']
+Loaded BC checkpoint: results/bc/bc_ava.pt  (step=0)
+  99/996 games | elapsed 25s
+  198/996 games | elapsed 50s
+  297/996 games | elapsed 75s
+  396/996 games | elapsed 99s
+  495/996 games | elapsed 122s
+  594/996 games | elapsed 146s
+  693/996 games | elapsed 171s
+  792/996 games | elapsed 194s
+  891/996 games | elapsed 219s
+  990/996 games | elapsed 243s
+
+============================================================
+  Evaluation: 996 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [bc    ] : 0.742 ± 0.027  [0.714, 0.768]
+    agent_1 [random] : 0.126 ± 0.021  [0.106, 0.148]
+    agent_2 [random] : 0.137 ± 0.021  [0.117, 0.159]
+
+  Seat win rates: seat0=0.336  seat1=0.344  seat2=0.323 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [bc    ] : 33.9 ± 11.6
+    player_1 [random] : 22.9 ± 7.0
+    player_2 [random] : 23.1 ± 7.5
+
+  Mean game length : 363.2 ± 67.3 steps
+  Elapsed          : 244.4s
+
+  Sum of win rates : 1.004  ✓  (tie games: 4)
+============================================================
+
+  Results saved → results/rerun_20260804/final_matrix/bc_v_random/eval_20260808_214921.json

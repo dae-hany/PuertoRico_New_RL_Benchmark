@@ -1,0 +1,33 @@
+Device: cpu
+Agents: ['mcts', 'ava', 'ava']
+MCTS agent: sims=800, depth=inf, leaf=sign, dets=1
+  1/6 games | elapsed 2695s
+  2/6 games | elapsed 6264s
+  3/6 games | elapsed 9282s
+  4/6 games | elapsed 13401s
+  5/6 games | elapsed 17739s
+  6/6 games | elapsed 20659s
+
+============================================================
+  Evaluation: 6 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [mcts  ] : 1.000 ± 0.195  [0.610, 1.000]
+    agent_1 [ava   ] : 0.000 ± 0.195  [0.000, 0.390]
+    agent_2 [ava   ] : 0.000 ± 0.195  [0.000, 0.390]
+
+  Seat win rates: seat0=0.333  seat1=0.333  seat2=0.333 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [mcts  ] : 41.8 ± 7.0
+    player_1 [ava   ] : 25.3 ± 6.2
+    player_2 [ava   ] : 29.2 ± 8.2
+
+  Mean game length : 484.7 ± 48.0 steps
+  Elapsed          : 20659.4s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/rerun_20260804/e1_mcts_study/mono800/shard_21/eval_20260807_012938.json

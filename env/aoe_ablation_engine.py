@@ -1,11 +1,15 @@
 """
-AOE-Ablation Puerto Rico Game Engine.
+Within-Phase AOE-Ablation Puerto Rico Game Engine.
 
-In the AOE-Ablation variant, only the player who selected a role performs
-that role's phase action.  Non-selectors receive NO action opportunity at all.
-Mathematically this forces δ_j = 0 for every non-selector j, collapsing
-the AOE-induced shift Ξ_i to zero and reducing the game to a collection
-of single-agent MDPs.
+In this variant, only the player who selected a role performs that role's
+phase action; non-selectors receive NO action opportunity during the phase.
+This forces the non-selectors' granted-action gain to zero, collapsing the
+within-phase AOE term Ξ_i to zero — and nothing more.  The game remains a
+coupled multi-player game: role exclusion within the round, shared resource
+scarcity (buildings, plantations, goods, colonists, ships), and the common
+game-ending conditions all still tie the players' fates together (cf. main
+paper §IV).  It is a counterfactual control environment for the within-phase
+opportunity-sharing channel, not a decomposition into single-agent MDPs.
 
 Key differences from the standard engine (PuertoRicoGame):
   • _advance_phase_turn(): ends the phase immediately after the selector acts
@@ -30,8 +34,10 @@ from env.engine import PuertoRicoGame
 class AOEAblationGame(PuertoRicoGame):
     """Puerto Rico engine with AOE completely ablated (selector-only phases)."""
 
-    def __init__(self, num_players: int, doubloon_per_round: int = 1):
-        super().__init__(num_players, doubloon_per_round)
+    def __init__(self, num_players: int, doubloon_per_round: int = 1, rng=None,
+                 game_config=None):
+        super().__init__(num_players, doubloon_per_round, rng=rng,
+                         game_config=game_config)
         # Override: colonist ship starts at 1 (only 1 player will draw)
         self.colonists_ship = 1
 

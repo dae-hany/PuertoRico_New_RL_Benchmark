@@ -1,8 +1,13 @@
 """
 analyze_seeds.py — RQ3-C3: Multi-seed variance analysis for PPO self-play training.
 
-Loads eval_log.csv from 5 seeds (ppo_v2 = seed 0, ppo_seed1..4),
-computes mean ± std win_rate per training step, and prints a summary table.
+LEGACY (pre-revision): the hardcoded run dirs (ppo_v2 = seed 0, ppo_seed1..4)
+predate results/rerun_20260804/ and the corrected trainer. Kept only to
+reproduce the original-submission analysis; point SEED_DIRS at
+results/rerun_20260804/std_sp_full_s* for corrected-run curves.
+
+Loads eval_log.csv from 5 seeds, computes mean ± std win_rate per training
+step, and prints a summary table.
 
 Usage:
   python analyze_seeds.py [--out results/rq3_c3_analysis.csv]

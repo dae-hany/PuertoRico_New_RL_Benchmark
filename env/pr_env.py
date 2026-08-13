@@ -1,3 +1,5 @@
+import random
+
 from pettingzoo import AECEnv
 from pettingzoo.utils.agent_selector import agent_selector
 from gymnasium import spaces
@@ -10,11 +12,15 @@ from configs.constants import Phase, Role, Good, TileType, BuildingType, BUILDIN
 class PuertoRicoEnv(AECEnv):
     metadata = {'render.modes': ['human'], 'name': 'puerto_rico_v0'}
 
-    def __init__(self, num_players: int = 3, random_seed_mode: bool = True, fixed_seed: int = 42):
+    def __init__(self, num_players: int = 3, random_seed_mode: bool = True, fixed_seed: int = 42,
+                 auto_seed_base: int | None = None, game_config: dict | None = None):
         super(PuertoRicoEnv, self).__init__()
         self.num_players = num_players
         self.random_seed_mode = random_seed_mode
         self.fixed_seed = fixed_seed
+        self.auto_seed_base = auto_seed_base
+        self.game_config = game_config
+        self._episode_index = 0
         self.game = None
 
         self.possible_agents = [f"player_{i}" for i in range(self.num_players)]
@@ -113,13 +119,33 @@ class PuertoRicoEnv(AECEnv):
         }
         return spaces.Dict(obs_space)
 
+    def _episode_rng(self, seed) -> random.Random:
+        """
+        Per-episode RNG handed to the game engine. The global `random` /
+        `np.random` states are never touched, so env seeding cannot couple
+        with agents' RNG use (MCTS simulations, exploration noise, ...).
+
+        Priority:
+          reset(seed=S)           → Random(S)                  (reproducible game)
+          auto_seed_base set      → Random(base+episode_index) (reproducible run)
+          random_seed_mode=True   → Random()                   (fresh entropy/episode)
+          random_seed_mode=False  → Random(fixed_seed)         (identical episodes)
+        """
+        if seed is not None:
+            return random.Random(seed)
+        if self.auto_seed_base is not None:
+            return random.Random(self.auto_seed_base + self._episode_index)
+        if self.random_seed_mode:
+            return random.Random()
+        return random.Random(self.fixed_seed)
+
+    def _make_game(self, rng: random.Random):
+        return PuertoRicoGame(self.num_players, rng=rng,
+                              game_config=self.game_config)
+
     def reset(self, seed=None, options=None):
-        # Seed control
-        final_seed = seed if self.random_seed_mode else self.fixed_seed
-        if final_seed is not None:
-            import random
-            random.seed(final_seed)
-            np.random.seed(final_seed)
+        rng = self._episode_rng(seed)
+        self._episode_index += 1
 
         self.agents = self.possible_agents[:]
         self.rewards = {agent: 0.0 for agent in self.agents}
@@ -134,7 +160,7 @@ class PuertoRicoEnv(AECEnv):
             "player_stats": {}
         }
 
-        self.game = PuertoRicoGame(self.num_players)
+        self.game = self._make_game(rng)
         self.game.start_game()
         self._game_step_count = 0
 
@@ -180,6 +206,16 @@ class PuertoRicoEnv(AECEnv):
         valid_actions = np.where(mask == 1)[0]
 
         if len(valid_actions) == 0:
+            # The Mayor phase is the only phase with no pass action, so it is
+            # the only one whose mask can legitimately empty: the player still
+            # holds colonists but every island tile and city slot is filled.
+            # Advance the turn instead of returning — otherwise the phase
+            # deadlocks with an all-zero mask, and the agent is forced to pick
+            # a nominal action (argmax over an all -inf mask = action 0) that
+            # the engine then rejects.
+            if phase == Phase.MAYOR:
+                self.game._advance_phase_turn()
+                return True
             return False
 
         if len(valid_actions) == 1:
@@ -378,14 +414,16 @@ class PuertoRicoEnv(AECEnv):
                 self.game.action_craftsman(player_idx, privilege_good=g_type)
 
         except ValueError as e:
-            # Invalid action penalty (reduced to -10 to avoid value function distortion)
-            self.rewards[agent] = -10.0
-            for a in self.agents:
-                self.terminations[a] = True
-                self.infos[a]["error"] = str(e)
-            self._accumulate_rewards()
-            self.agent_selection = f"player_{self.game.current_player_idx}"
-            return
+            # A mask-approved action the engine rejects is a benchmark
+            # invariant violation, not a game event — fail loudly instead of
+            # silently terminating with a penalty (probe 2026-08-04: zero
+            # occurrences in 800 random games, both env modes).
+            raise AssertionError(
+                f"valid_action_mask() allowed action {action} but the engine "
+                f"rejected it in phase "
+                f"{self.game.current_phase.name if self.game.current_phase else 'INIT'} "
+                f"for {agent}: {e}"
+            ) from e
 
         self._game_step_count += 1
         done = self.game.check_game_end()
@@ -687,6 +725,10 @@ class PuertoRicoEnv(AECEnv):
                                 allowed_ships_for_good[g].append((ship_idx, potential_load))
                                 max_loadable_for_good[g] = max(max_loadable_for_good[g], potential_load)
 
+            # Official rule (rule/RULE_CLARIFICATIONS.md): the player chooses
+            # the KIND freely, but among legal ships must take the one where
+            # the most barrels can be loaded — so only max-load ships are
+            # selectable per kind.
             for g, ships in allowed_ships_for_good.items():
                 max_load = max_loadable_for_good[g]
                 for ship_idx, potential_load in ships:

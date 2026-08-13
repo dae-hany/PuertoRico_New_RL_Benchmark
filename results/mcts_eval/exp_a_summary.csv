@@ -1,3 +1,0 @@
-n_games,num_simulations,max_rollout_depth,mcts_win_rate,mcts_win_lo,mcts_win_hi,mcts_mean_vp,mcts_std_vp,mean_ep_len,mean_mcts_time_s
-50,50,50,0.97,0.8654,0.989,36.78,10.17,311.2,0.504
-200,200,100,1.0,0.9812,1.0,43.06,10.1,328.9,3.048

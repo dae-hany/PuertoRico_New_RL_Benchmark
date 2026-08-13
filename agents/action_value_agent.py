@@ -127,11 +127,16 @@ class ActionValueAgent(nn.Module):
         BuildingType.UNIVERSITY: 'builder',
     }
     
-    def __init__(self, action_dim: int = 200, use_role_doubloon_value: bool = True):
+    def __init__(self, action_dim: int = 200, use_role_doubloon_value: bool = True,
+                 epsilon: float = 0.10, seed: int | None = None):
         super().__init__()
         self.action_dim = action_dim
         self._env = None  # Will be set externally
         self._use_role_doubloon_value = use_role_doubloon_value
+        # ε-exploration applies ONLY in training mode (nn.Module semantics:
+        # call .eval() before evaluation). Private RNG — never global np.random.
+        self.epsilon = epsilon
+        self._rng = np.random.default_rng(seed)
         
     def set_env(self, env):
         """Set the environment reference for state access."""
@@ -191,9 +196,9 @@ class ActionValueAgent(nn.Module):
             
         action_values = np.array(action_values)
         
-        # 10% Epsilon-Greedy Stochasticity ONLY during training
-        if getattr(self, 'training', False) and np.random.rand() < 0.10:
-            best_action = np.random.choice(valid_actions)
+        # ε-greedy stochasticity ONLY during training (self.training False after .eval())
+        if self.training and self.epsilon > 0 and self._rng.random() < self.epsilon:
+            best_action = int(self._rng.choice(valid_actions))
         else:
             best_action = valid_actions[np.argmax(action_values)]
         
@@ -946,9 +951,4 @@ class ActionValueAgentSimple(ActionValueAgent):
     def _estimate_action_value(self, game, player_idx: int, action_idx: int,
                                 base_heuristic: float) -> float:
         """Simply return base heuristic with small random tie-breaking."""
-        return base_heuristic + np.random.uniform(0, 0.001)
-
-
-# Backward compatibility aliases (deprecated - will be removed in future versions)
-DaehanHeuristicAgent = ActionValueAgent
-DaehanHeuristicAgentSimple = ActionValueAgentSimple
+        return base_heuristic + self._rng.uniform(0, 0.001)

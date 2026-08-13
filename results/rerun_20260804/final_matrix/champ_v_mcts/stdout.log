@@ -1,0 +1,39 @@
+Device: cpu
+Agents: ['ppo', 'mcts', 'mcts']
+Loaded PPO checkpoint: results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt  (step=5013504)
+MCTS agent: sims=200, depth=100, leaf=sign, dets=1
+MCTS agent: sims=200, depth=100, leaf=sign, dets=1
+  30/300 games | elapsed 16101s
+  60/300 games | elapsed 30192s
+  90/300 games | elapsed 46875s
+  120/300 games | elapsed 62703s
+  150/300 games | elapsed 79267s
+  180/300 games | elapsed 99606s
+  210/300 games | elapsed 115739s
+  240/300 games | elapsed 130670s
+  270/300 games | elapsed 147156s
+  300/300 games | elapsed 162887s
+
+============================================================
+  Evaluation: 300 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ppo   ] : 0.600 ± 0.055  [0.544, 0.654]
+    agent_1 [mcts  ] : 0.220 ± 0.047  [0.177, 0.270]
+    agent_2 [mcts  ] : 0.187 ± 0.044  [0.147, 0.235]
+
+  Seat win rates: seat0=0.303  seat1=0.353  seat2=0.350 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 48.9 ± 9.6
+    player_1 [mcts  ] : 35.5 ± 9.9
+    player_2 [mcts  ] : 34.9 ± 9.6
+
+  Mean game length : 277.5 ± 57.9 steps
+  Elapsed          : 162887.4s
+
+  Sum of win rates : 1.007  ✓  (tie games: 2)
+============================================================
+
+  Results saved → results/rerun_20260804/final_matrix/champ_v_mcts/eval_20260808_215034.json

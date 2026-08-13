@@ -1,0 +1,33 @@
+Device: cpu
+Agents: ['mcts', 'ava', 'ava']
+MCTS agent: sims=200, depth=100, leaf=sign, dets=1
+  1/6 games | elapsed 247s
+  2/6 games | elapsed 431s
+  3/6 games | elapsed 602s
+  4/6 games | elapsed 815s
+  5/6 games | elapsed 992s
+  6/6 games | elapsed 1173s
+
+============================================================
+  Evaluation: 6 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [mcts  ] : 0.667 ± 0.302  [0.300, 0.903]
+    agent_1 [ava   ] : 0.167 ± 0.267  [0.030, 0.564]
+    agent_2 [ava   ] : 0.167 ± 0.267  [0.030, 0.564]
+
+  Seat win rates: seat0=0.500  seat1=0.333  seat2=0.167 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [mcts  ] : 48.2 ± 9.9
+    player_1 [ava   ] : 32.0 ± 11.4
+    player_2 [ava   ] : 42.8 ± 13.0
+
+  Mean game length : 275.2 ± 56.9 steps
+  Elapsed          : 1173.2s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/rerun_20260804/ablation_anchors/mcts_v_ava2/shard_49/eval_20260810_084045.json

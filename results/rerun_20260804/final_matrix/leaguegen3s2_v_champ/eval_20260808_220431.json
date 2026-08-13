@@ -1,0 +1,86 @@
+{
+  "n_games": 996,
+  "tokens": [
+    "ppo",
+    "ppo2",
+    "ppo2"
+  ],
+  "rotate_seats": true,
+  "paired_decks": true,
+  "lesion_agents": [],
+  "win_rates": [
+    0.01606425702811245,
+    0.49899598393574296,
+    0.49899598393574296
+  ],
+  "win_ci_95": [
+    [
+      0.009911897309219537,
+      0.025935380899648752
+    ],
+    [
+      0.468007128024613,
+      0.5299925551251979
+    ],
+    [
+      0.468007128024613,
+      0.5299925551251979
+    ]
+  ],
+  "tie_games": 14,
+  "mean_vp": [
+    26.096385542168676,
+    43.678714859437754,
+    43.678714859437754
+  ],
+  "std_vp": [
+    6.662755905251494,
+    6.832122683064602,
+    6.832122683064602
+  ],
+  "mean_ep_len": 250.3413654618474,
+  "std_ep_len": 54.98459017186948,
+  "elapsed_s": 276.1,
+  "seat_win_rates": [
+    0.3413654618473896,
+    0.3333333333333333,
+    0.3393574297188755
+  ],
+  "eval_greedy": true,
+  "egocentric_obs": true,
+  "obs_mode": "full",
+  "curriculum_stage": 0,
+  "provenance": {
+    "commit": "2ac9824",
+    "argv": [
+      "--agents",
+      "ppo",
+      "ppo2",
+      "ppo2",
+      "--n_games",
+      "996",
+      "--rotate_seats",
+      "--paired_decks",
+      "--eval_greedy",
+      "--game_log",
+      "--device",
+      "cpu",
+      "--seed",
+      "0",
+      "--checkpoint",
+      "results/rerun_20260804/league/gen3_s2/checkpoints/ckpt_final.pt",
+      "--checkpoint2",
+      "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt",
+      "--out_dir",
+      "results/rerun_20260804/final_matrix/leaguegen3s2_v_champ"
+    ],
+    "curriculum_stage": 0,
+    "checkpoint": "results/rerun_20260804/league/gen3_s2/checkpoints/ckpt_final.pt",
+    "checkpoint2": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt",
+    "checkpoint_bc": "results/bc/bc_ava.pt",
+    "mcts_sims": 200,
+    "mcts_depth": 100,
+    "mcts_dets": 1,
+    "mcts_leaf": "sign"
+  }
+}

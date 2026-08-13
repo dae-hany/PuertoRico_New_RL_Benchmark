@@ -1,0 +1,19 @@
+# Core (environment, agents, training, evaluation)
+torch>=2.10
+pettingzoo==1.25.0
+gymnasium>=1.2,<2
+numpy>=2.4
+scipy>=1.17
+tqdm>=4.67
+
+# Analysis and paper tables/figures
+matplotlib>=3.10
+pandas>=3.0
+seaborn>=0.13
+trueskill>=0.4.5
+
+# Tests
+pytest>=9.0
+
+# Optional: browser play (run_web_game.py)
+flask>=3.1

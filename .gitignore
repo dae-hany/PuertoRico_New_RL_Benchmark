@@ -1,30 +1,10 @@
-### --- Python / RL Project Standard --- ###
 venv/
-bin/
-lib/
-share/
-
-# 파이썬 캐시 및 컴파일 파일
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
 .pytest_cache/
 .ipynb_checkpoints/
-
-# 머신러닝/강화학습 결과물 및 모델
-models/
-runs/
-checkpoints/
-*.pth
-*.h5
-*.ckpt
-*.onnx
-
-### --- Editor & System --- ###
 .vscode/
 .idea/
 .DS_Store
 *.swp
-
-paper/

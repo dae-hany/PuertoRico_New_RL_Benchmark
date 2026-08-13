@@ -1,0 +1,40 @@
+Device: cpu
+Agents: ['ppo', 'mcts', 'ava']
+Loaded PPO checkpoint: results/rerun_20260804/std_sp_full_s3/checkpoints/ckpt_final.pt  (step=5013504)
+MCTS agent: sims=200, depth=100, leaf=sign, dets=1
+  2/24 games | elapsed 704s
+  4/24 games | elapsed 1583s
+  6/24 games | elapsed 2602s
+  8/24 games | elapsed 3688s
+  10/24 games | elapsed 4552s
+  12/24 games | elapsed 5346s
+  14/24 games | elapsed 6487s
+  16/24 games | elapsed 7468s
+  18/24 games | elapsed 8365s
+  20/24 games | elapsed 9457s
+  22/24 games | elapsed 10538s
+  24/24 games | elapsed 11540s
+
+============================================================
+  Evaluation: 24 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ppo   ] : 0.792 ± 0.156  [0.595, 0.908]
+    agent_1 [mcts  ] : 0.167 ± 0.146  [0.067, 0.359]
+    agent_2 [ava   ] : 0.042 ± 0.098  [0.007, 0.202]
+
+  Seat win rates: seat0=0.417  seat1=0.333  seat2=0.250 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 47.5 ± 7.6
+    player_1 [mcts  ] : 34.2 ± 8.5
+    player_2 [ava   ] : 30.5 ± 7.5
+
+  Mean game length : 331.9 ± 62.0 steps
+  Elapsed          : 11539.9s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/rerun_20260804/e1_mcts_study/band_s3/shard_0/eval_20260806_174543.json

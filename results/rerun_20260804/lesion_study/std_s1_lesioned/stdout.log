@@ -1,0 +1,37 @@
+Device: cpu
+Agents: ['ppo', 'ava', 'ava']
+Loaded PPO checkpoint: results/rerun_20260804/std_sp_full_s1/checkpoints/ckpt_final.pt  (step=5013504)
+  99/996 games | elapsed 26s
+  198/996 games | elapsed 52s
+  297/996 games | elapsed 76s
+  396/996 games | elapsed 101s
+  495/996 games | elapsed 126s
+  594/996 games | elapsed 151s
+  693/996 games | elapsed 176s
+  792/996 games | elapsed 200s
+  891/996 games | elapsed 225s
+  990/996 games | elapsed 250s
+
+============================================================
+  Evaluation: 996 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ppo   ] : 0.261 ± 0.027  [0.235, 0.289]
+    agent_1 [ava   ] : 0.369 ± 0.030  [0.340, 0.400]
+    agent_2 [ava   ] : 0.369 ± 0.030  [0.340, 0.400]
+
+  Seat win rates: seat0=0.275  seat1=0.382  seat2=0.343 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 37.6 ± 9.2
+    player_1 [ava   ] : 38.7 ± 9.6
+    player_2 [ava   ] : 38.7 ± 9.6
+
+  Mean game length : 330.5 ± 52.9 steps
+  Elapsed          : 251.8s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/rerun_20260804/lesion_study/std_s1_lesioned/eval_20260807_114649.json

@@ -1,0 +1,39 @@
+Device: cpu
+Agents: ['ppo', 'ppo2', 'ppo2']
+Loaded PPO checkpoint: results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt  (step=5013504)
+Loaded PPO2 checkpoint: results/rerun_20260804/br_ft_s0/checkpoints/ckpt_final.pt  (step=5013504)
+Loaded PPO2 checkpoint: results/rerun_20260804/br_ft_s0/checkpoints/ckpt_final.pt  (step=5013504)
+  99/996 games | elapsed 32s
+  198/996 games | elapsed 66s
+  297/996 games | elapsed 100s
+  396/996 games | elapsed 133s
+  495/996 games | elapsed 166s
+  594/996 games | elapsed 201s
+  693/996 games | elapsed 234s
+  792/996 games | elapsed 268s
+  891/996 games | elapsed 304s
+  990/996 games | elapsed 338s
+
+============================================================
+  Evaluation: 996 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ppo   ] : 0.151 ± 0.022  [0.130, 0.174]
+    agent_1 [ppo2  ] : 0.430 ± 0.031  [0.399, 0.461]
+    agent_2 [ppo2  ] : 0.430 ± 0.031  [0.399, 0.461]
+
+  Seat win rates: seat0=0.301  seat1=0.369  seat2=0.339 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 34.6 ± 6.1
+    player_1 [ppo2  ] : 39.0 ± 6.0
+    player_2 [ppo2  ] : 39.0 ± 6.0
+
+  Mean game length : 207.7 ± 42.1 steps
+  Elapsed          : 339.5s
+
+  Sum of win rates : 1.010  ✓  (tie games: 10)
+============================================================
+
+  Results saved → results/rerun_20260804/final_matrix/champ_v_br/eval_20260808_214252.json

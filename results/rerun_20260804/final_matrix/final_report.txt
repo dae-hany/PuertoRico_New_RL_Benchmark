@@ -1,0 +1,100 @@
+=== 최종 교차대전 매트릭스 (36행, Protocol v2) ===
+  abl_v_ava                  n= 996 |            abl 0.556  vs ava            0.444  | VP  44.0 /  35.7
+  ava_v_random               n= 996 |            ava 0.924  vs random         0.076  | VP  44.6 /  24.2
+  bc_v_ava                   n= 996 |             bc 0.339  vs ava            0.661  | VP  36.1 /  36.0
+  bc_v_random                n= 996 |             bc 0.742  vs random         0.258  | VP  33.9 /  23.0
+  bcppo_v_ava                n= 996 |          bcppo 0.924  vs ava            0.076  | VP  46.4 /  29.7
+  br_v_ava                   n= 996 |             br 0.976  vs ava            0.024  | VP  55.1 /  33.3
+  br_v_champ                 n= 996 |             br 0.649  vs champ          0.351  | VP  41.8 /  35.9
+  br_v_mcts                  n= 300 |             br 0.730  vs mcts           0.270  | VP  51.6 /  33.1
+  champ_v_abl                n= 996 |          champ 0.890  vs abl            0.110  | VP  45.9 /  31.9
+  champ_v_ava                n= 996 |          champ 0.902  vs ava            0.098  | VP  51.8 /  33.6
+  champ_v_bc                 n= 996 |          champ 0.970  vs bc             0.030  | VP  51.1 /  29.6
+  champ_v_bcppo              n= 996 |          champ 0.446  vs bcppo          0.554  | VP  40.5 /  37.9
+  champ_v_br                 n= 996 |          champ 0.151  vs br             0.849  | VP  34.6 /  39.0
+  champ_v_mcts               n= 300 |          champ 0.600  vs mcts           0.400  | VP  48.9 /  35.2
+  champ_v_random             n= 996 |          champ 1.000  vs random         0.000  | VP  62.2 /  24.8
+  champ_v_transfer           n= 996 |          champ 0.369  vs transfer       0.631  | VP  39.8 /  38.0
+  leaguegen1s0_v_ava         n= 996 |   leaguegen1s0 0.932  vs ava            0.068  | VP  46.4 /  27.9
+  leaguegen1s0_v_champ       n= 996 |   leaguegen1s0 0.000  vs champ          1.000  | VP  20.7 /  48.6
+  leaguegen1s1_v_ava         n= 996 |   leaguegen1s1 0.960  vs ava            0.040  | VP  44.0 /  26.4
+  leaguegen1s1_v_champ       n= 996 |   leaguegen1s1 0.000  vs champ          1.000  | VP  20.5 /  48.9
+  leaguegen1s2_v_ava         n= 996 |   leaguegen1s2 0.974  vs ava            0.026  | VP  49.7 /  27.0
+  leaguegen1s2_v_champ       n= 996 |   leaguegen1s2 0.000  vs champ          1.000  | VP  20.3 /  49.0
+  leaguegen2s0_v_ava         n= 996 |   leaguegen2s0 0.986  vs ava            0.014  | VP  51.2 /  28.4
+  leaguegen2s0_v_champ       n= 996 |   leaguegen2s0 0.002  vs champ          0.998  | VP  24.7 /  44.9
+  leaguegen2s1_v_ava         n= 996 |   leaguegen2s1 0.974  vs ava            0.026  | VP  51.0 /  28.3
+  leaguegen2s1_v_champ       n= 996 |   leaguegen2s1 0.002  vs champ          0.998  | VP  23.1 /  45.3
+  leaguegen2s2_v_ava         n= 996 |   leaguegen2s2 0.984  vs ava            0.016  | VP  51.2 /  28.6
+  leaguegen2s2_v_champ       n= 996 |   leaguegen2s2 0.002  vs champ          0.998  | VP  26.1 /  45.6
+  leaguegen3s0_v_ava         n= 996 |   leaguegen3s0 0.970  vs ava            0.030  | VP  52.2 /  30.0
+  leaguegen3s0_v_champ       n= 996 |   leaguegen3s0 0.040  vs champ          0.960  | VP  29.7 /  41.4
+  leaguegen3s1_v_ava         n= 996 |   leaguegen3s1 0.978  vs ava            0.022  | VP  50.3 /  29.9
+  leaguegen3s1_v_champ       n= 996 |   leaguegen3s1 0.024  vs champ          0.976  | VP  29.1 /  43.4
+  leaguegen3s2_v_ava         n= 996 |   leaguegen3s2 0.946  vs ava            0.054  | VP  52.0 /  30.6
+  leaguegen3s2_v_champ       n= 996 |   leaguegen3s2 0.016  vs champ          0.984  | VP  26.1 /  43.7
+  mcts_v_ava                 n= 300 |           mcts 0.900  vs ava            0.100  | VP  41.3 /  31.5
+  transfer_v_ava             n= 996 |       transfer 0.930  vs ava            0.070  | VP  48.2 /  30.9
+
+=== 쌍별 승률 (행 = A의 몫) ===
+               abl vs ava              0.556  (n=996)
+               ava vs random           0.924  (n=996)
+                bc vs ava              0.339  (n=996)
+                bc vs random           0.742  (n=996)
+             bcppo vs ava              0.924  (n=996)
+                br vs ava              0.976  (n=996)
+                br vs champ            0.649  (n=996)
+                br vs mcts             0.730  (n=300)
+             champ vs abl              0.890  (n=996)
+             champ vs ava              0.902  (n=996)
+             champ vs bc               0.970  (n=996)
+             champ vs bcppo            0.446  (n=996)
+             champ vs br               0.151  (n=996)
+             champ vs mcts             0.600  (n=300)
+             champ vs random           1.000  (n=996)
+             champ vs transfer         0.369  (n=996)
+      leaguegen1s0 vs ava              0.932  (n=996)
+      leaguegen1s0 vs champ            0.000  (n=996)
+      leaguegen1s1 vs ava              0.960  (n=996)
+      leaguegen1s1 vs champ            0.000  (n=996)
+      leaguegen1s2 vs ava              0.974  (n=996)
+      leaguegen1s2 vs champ            0.000  (n=996)
+      leaguegen2s0 vs ava              0.986  (n=996)
+      leaguegen2s0 vs champ            0.002  (n=996)
+      leaguegen2s1 vs ava              0.974  (n=996)
+      leaguegen2s1 vs champ            0.002  (n=996)
+      leaguegen2s2 vs ava              0.984  (n=996)
+      leaguegen2s2 vs champ            0.002  (n=996)
+      leaguegen3s0 vs ava              0.970  (n=996)
+      leaguegen3s0 vs champ            0.040  (n=996)
+      leaguegen3s1 vs ava              0.978  (n=996)
+      leaguegen3s1 vs champ            0.024  (n=996)
+      leaguegen3s2 vs ava              0.946  (n=996)
+      leaguegen3s2 vs champ            0.016  (n=996)
+              mcts vs ava              0.900  (n=300)
+          transfer vs ava              0.930  (n=996)
+
+=== Plackett-Luce 강도 (전 게임 3인 순위 기반, 평균 1.0) ===
+  ⚠ 이 집합은 단일 강도 축을 위반한다 — 리그 에이전트는 공통 상대(AVA)
+    기준으로 챔피언보다 강하면서 챔피언과의 직접 대전에서는 전멸한다.
+    PL 값은 참고용이며, 논문 보고는 페이오프 매트릭스를 기준으로 한다.
+                br   8.075   log +2.09
+             champ   3.294   log +1.19
+          transfer   1.955   log +0.67
+             bcppo   1.533   log +0.43
+              mcts   0.875   log -0.13
+      leaguegen3s0   0.462   log -0.77
+      leaguegen3s1   0.407   log -0.90
+      leaguegen3s2   0.242   log -1.42
+      leaguegen2s0   0.222   log -1.51
+      leaguegen2s2   0.216   log -1.53
+      leaguegen2s1   0.206   log -1.58
+      leaguegen1s2   0.162   log -1.82
+      leaguegen1s1   0.159   log -1.84
+      leaguegen1s0   0.133   log -2.02
+               abl   0.041   log -3.19
+               ava   0.009   log -4.71
+                bc   0.008   log -4.87
+            random   0.001   log -6.96
+
+saved → ./results/rerun_20260804/final_matrix/ratings.json

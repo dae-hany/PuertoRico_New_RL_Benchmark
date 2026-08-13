@@ -1,0 +1,36 @@
+Device: cpu
+Agents: ['ava', 'random', 'random']
+  99/996 games | elapsed 10s
+  198/996 games | elapsed 20s
+  297/996 games | elapsed 30s
+  396/996 games | elapsed 40s
+  495/996 games | elapsed 51s
+  594/996 games | elapsed 61s
+  693/996 games | elapsed 70s
+  792/996 games | elapsed 81s
+  891/996 games | elapsed 90s
+  990/996 games | elapsed 100s
+
+============================================================
+  Evaluation: 996 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ava   ] : 0.924 ± 0.017  [0.906, 0.939]
+    agent_1 [random] : 0.038 ± 0.012  [0.028, 0.052]
+    agent_2 [random] : 0.039 ± 0.012  [0.029, 0.053]
+
+  Seat win rates: seat0=0.324  seat1=0.339  seat2=0.337 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ava   ] : 44.6 ± 13.4
+    player_1 [random] : 24.1 ± 7.5
+    player_2 [random] : 24.2 ± 7.2
+
+  Mean game length : 351.5 ± 69.6 steps
+  Elapsed          : 101.0s
+
+  Sum of win rates : 1.001  ✓  (tie games: 1)
+============================================================
+
+  Results saved → results/rerun_20260804/final_matrix/ava_v_random/eval_20260808_214906.json
