@@ -77,7 +77,10 @@ def test_gae_no_leak_across_episodes():
 def test_selfplay_terminal_rewards_reach_all_players():
     torch.manual_seed(0)
     np.random.seed(0)
-    env = CleanRLAECWrapper(PuertoRicoEnv(num_players=3, random_seed_mode=True))
+    # auto_seed_base fixes the decks (random_seed_mode alone draws fresh
+    # entropy per episode, which made this test pass or fail by chance)
+    env = CleanRLAECWrapper(PuertoRicoEnv(num_players=3, random_seed_mode=True,
+                                          auto_seed_base=0))
     stub = RandomPolicyStub()
 
     traj, boots, ep_wins, _, _ = collect_rollout_one_env(
@@ -112,6 +115,37 @@ def test_selfplay_terminal_rewards_reach_all_players():
             terms.append(float(rew[e]))
         assert sum(terms) in (-1.0, 1.0, 3.0)
         assert terms.count(1.0) >= 1
+
+
+def test_selfplay_rollout_ending_on_game_end_keeps_terminal_rewards():
+    # A rollout that stops right after the game-ending action never reaches
+    # the dead steps, so the terminal rewards must be patched and the game
+    # logged after the loop.
+    def rollout(num_steps):
+        torch.manual_seed(0)
+        np.random.seed(0)
+        env = CleanRLAECWrapper(PuertoRicoEnv(num_players=3, random_seed_mode=True,
+                                              auto_seed_base=0))
+        out = collect_rollout_one_env(env, RandomPolicyStub(), num_steps=num_steps,
+                                      device="cpu", training_mode="self_play")
+        return env, out
+
+    # stored transitions up to and including the action that ends game 1
+    _, (traj, _, _, _, _) = rollout(1400)
+    first_game = sum(_episode_slices(np.asarray(t["done"]))[0][1] + 1
+                     for t in traj.values())
+
+    env, (traj, boots, ep_wins, _, _) = rollout(first_game)
+    assert all(env.terminations.values())      # stopped on the game-ending step
+    assert len(ep_wins) == 1                   # the game is logged once
+    terms = []
+    for p, t in traj.items():
+        assert t["done"][-1] == 1.0
+        assert t["rew"][-1] in (1.0, -1.0)
+        assert boots[p] == 0.0
+        terms.append(t["rew"][-1])
+    assert sum(terms) in (-1.0, 1.0, 3.0)
+    assert terms.count(1.0) >= 1
 
 
 def test_fixed_random_every_episode_carries_terminal():

@@ -1,0 +1,42 @@
+[
+ {
+  "label": "arch_standard_s0",
+  "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_standard_s1",
+  "checkpoint": "results/rerun_20260804/std_sp_full_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_standard_s2",
+  "checkpoint": "results/rerun_20260804/std_sp_full_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_standard_s3",
+  "checkpoint": "results/rerun_20260804/std_sp_full_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_standard_s4",
+  "checkpoint": "results/rerun_20260804/std_sp_full_s4/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_selector_only_s0",
+  "checkpoint": "results/rerun_20260804/abl_sp_full_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_selector_only_s1",
+  "checkpoint": "results/rerun_20260804/abl_sp_full_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_selector_only_s2",
+  "checkpoint": "results/rerun_20260804/abl_sp_full_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_selector_only_s3",
+  "checkpoint": "results/rerun_20260804/abl_sp_full_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "arch_selector_only_s4",
+  "checkpoint": "results/rerun_20260804/abl_sp_full_s4/checkpoints/ckpt_final.pt"
+ }
+]

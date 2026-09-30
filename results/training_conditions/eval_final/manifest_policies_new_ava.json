@@ -1,0 +1,156 @@
+{
+  "args": {
+    "policies": "paper/revision2/claude/experiments/policies_new.json",
+    "out": "paper/revision2/claude/experiments/results/eval_final",
+    "decks": "20261000:20261128",
+    "profile": "ava",
+    "settings": "intact:d1,nonselector:d1,own_phase:d1,random_phase:d1,nonselector:d0,random_phase:d0",
+    "workers": 40
+  },
+  "head": "8e42e09d72214f262ca5dbb812485d61f44682d3",
+  "protocol_sha256": "21893ff1451a130bef4f6b544157c48530244e6ce30008ac5a9a9ae8dd78c357",
+  "source_sha256": {
+    "env/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "env/aoe_ablation_engine.py": "5e57787a426ee7c5c4f5880317de0f9942314a2e9f86cdfbfd9befdde65e7b2f",
+    "env/aoe_ablation_env.py": "8f607ac881c62f7ce693d92ae1077af0cafa2beedf204333bd20009abaccbe29",
+    "env/components.py": "34cbb629c10967e93b7dcda5a233607e87573f3fefdd91a4138876f9639c74b1",
+    "env/engine.py": "f1d01805edb07dabf7bffc809afb69e92b7bf29f357ebfa8254775e6ef21f159",
+    "env/player.py": "82af2cb36fca4eeb2b6f55cd661302c51edc170f064992f44174b05f88ed3b6d",
+    "env/pr_env.py": "8a266422e3f4365c1e9cb2d8f2d1c3c4a323a217075d916ca6f12f597ab7877b",
+    "env/wrappers.py": "0cccdceb3251044be95d8335e886df73a52d924b24f8992611953939b54529d7",
+    "agents/__init__.py": "0477102b1e0d8980791da4312448dad4dc05fe25f95543a4b947dc45caf7bcc0",
+    "agents/action_value_agent.py": "13fe0a828dc0c1180f0039f96cbae3ba6fd67cc9fed46e9e956930ad5ab170fb",
+    "agents/baselines.py": "0b031133d4f6c1078cfa6bc8454ece7c3e85c8de593aac4e7dea0c84069bea28",
+    "agents/dqn_agent.py": "844de8ba61cf9db2258ff2c76f5514566748179d1c1a69c812483fcf4cd679b8",
+    "agents/factory_rule_based_agent.py": "20153820819f7659eae06b54209456eea29747ecbbf0fa7e2154f98f166c4a52",
+    "agents/heuristic_bots.py": "d6b83cab8e00820d1c7c84dca633d826cc196b34f027954d495896d8a58a4537",
+    "agents/mcts_agent.py": "d0a0f67c2771eca278a5a1f7a987ffacb8bb6c1c722d5a4ae593505f1c94b8e5",
+    "agents/ppo_agent.py": "096703d978bc148f64f40b0eb08cf86dfe631270b10ff4a0b710f9085b211a22",
+    "agents/shipping_rush_agent.py": "d0a39a61ce911114d6aeff6568560bc3b7d3a92bf2fe9f9cdaac7026d01b81b6",
+    "agents/trade_building_agent.py": "7d379a37032793c672a249cdb41d98296733e0dfa8dd53ce5b5fca635b344f71",
+    "configs/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "configs/constants.py": "65faaad68735a74a9adebb5d10ce4cd74537b83c16aa6678444a1efad0e5b880",
+    "configs/curriculum.py": "9b814668791b7911ed6a733a71840c741957f6ca5b930ee96c06b8e9471b9932",
+    "train_ppo.py": "9224ee2f5e706972ce833d770456962c2da822f529f4b159277e3090fa6b5b33",
+    "evaluate.py": "6d761005f1d4ca991466589fdedafd3b65fcaea1f70ac7294a7f745ff295d83b",
+    "paper/revision2/claude/experiments/analyze_archived_curves.py": "aa1961c66d73cf75c002227d87529475ef79802bbdb907f419717d243902fd1a",
+    "paper/revision2/claude/experiments/analyze_contrasts.py": "281d9279864fd1004151d27f86033bd0f3dc1b5383123d74d03b704d7ebbfa80",
+    "paper/revision2/claude/experiments/analyze_roles.py": "4dcda3e7cbedc49374ccaeec4981164f1ddcde5b318dee98788e5fa31ea6ec8e",
+    "paper/revision2/claude/experiments/analyze_training.py": "1340fca0b2c4fd98742173ec5a2545634d26c8a19e2bc0fb54669da91984b844",
+    "paper/revision2/claude/experiments/common.py": "0facbebc30a782dcef9ac568ed6a9e6bcbf055352a991cecce328540ba356376",
+    "paper/revision2/claude/experiments/eval_conditions.py": "4f1b3569234bd33f4a526d3e6a68386aa6d5459fc5be72e49ab34cd8463e4ded",
+    "paper/revision2/claude/experiments/phase_bank.py": "b34b3c93e6594bd5cc68676d09237650d1841b07c04c73078a1f80febdb99f30",
+    "paper/revision2/claude/experiments/phase_contrasts.py": "0829f1a7bd85b3d89cd6852f89074c0f49a6c7c2ede9d432910509c2374184e4",
+    "paper/revision2/claude/experiments/phase_lib.py": "7767bc1ef029a8f6ba8dd5ef14c269080b83c75407aa79b2e29581e77d5b3151",
+    "paper/revision2/claude/experiments/role_values.py": "5d3cdef579e8e6e3078d5b532ce8e460cec0d7157b0a696bc9a230fef6914ba7",
+    "paper/revision2/claude/experiments/stats.py": "325500cacda5eeb19fb5f6a5d232e3303e0f528481256ea964afd1128940b342",
+    "paper/revision2/claude/experiments/train_conditions.py": "f7d1a80caa67b4eb600d1a7da0a9cf32ba1b7cd60629440c94190ec5198ea15c"
+  },
+  "decks": [
+    20261000,
+    20261128
+  ],
+  "policies": [
+    {
+      "label": "new_standard_s0",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/standard_s0/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_standard_s1",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/standard_s1/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_standard_s2",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/standard_s2/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_standard_s3",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/standard_s3/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_standard_s4",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/standard_s4/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_selector_only_s0",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/selector_only_s0/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_selector_only_s1",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/selector_only_s1/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_selector_only_s2",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/selector_only_s2/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_selector_only_s3",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/selector_only_s3/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_selector_only_s4",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/selector_only_s4/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_nonselector_default_s0",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/nonselector_default_s0/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_nonselector_default_s1",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/nonselector_default_s1/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_nonselector_default_s2",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/nonselector_default_s2/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_nonselector_default_s3",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/nonselector_default_s3/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_nonselector_default_s4",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/nonselector_default_s4/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_ownphase_default_s0",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/ownphase_default_s0/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_ownphase_default_s1",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/ownphase_default_s1/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_ownphase_default_s2",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/ownphase_default_s2/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_ownphase_default_s3",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/ownphase_default_s3/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_ownphase_default_s4",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/ownphase_default_s4/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_random_phase_s0",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/random_phase_s0/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_random_phase_s1",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/random_phase_s1/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_random_phase_s2",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/random_phase_s2/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_random_phase_s3",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/random_phase_s3/checkpoints/ckpt_final.pt"
+    },
+    {
+      "label": "new_random_phase_s4",
+      "checkpoint": "paper/revision2/claude/experiments/results/train/random_phase_s4/checkpoints/ckpt_final.pt"
+    }
+  ],
+  "torch": "2.10.0+cu126"
+}

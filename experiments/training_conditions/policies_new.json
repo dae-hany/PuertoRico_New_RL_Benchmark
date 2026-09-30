@@ -1,0 +1,102 @@
+[
+ {
+  "label": "new_standard_s0",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_standard_s1",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_standard_s2",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_standard_s3",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_standard_s4",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_selector_only_s0",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_selector_only_s1",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_selector_only_s2",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_selector_only_s3",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_selector_only_s4",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_random_phase_s0",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_random_phase_s1",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_random_phase_s2",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_random_phase_s3",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "new_random_phase_s4",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_final.pt"
+ }
+]

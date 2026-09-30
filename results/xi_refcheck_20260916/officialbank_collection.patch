@@ -1,0 +1,12 @@
+193c193
+< def _proxy_action(env, agent, device="cpu") -> int:
+---
+> def _proxy_action(env, agent, device="cpu", ppo_sample: bool = False) -> int:
+202c202
+<         if isinstance(agent, PPOAgent):
+---
+>         if isinstance(agent, PPOAgent) and not ppo_sample:
+302c302
+<             action = _proxy_action(env, agents[p_idx])
+---
+>             action = _proxy_action(env, agents[p_idx], ppo_sample=True)  # REFCHECK: pre-1acdb50 collection

@@ -23,13 +23,13 @@ class ActionValueAgent(nn.Module):
     """
     
     # ═══════════════════════════════════════════════════════════════════════════
-    # 핵심 환산 상수
+    # Core conversion constants
     # ═══════════════════════════════════════════════════════════════════════════
     
-    # 더블론 → VP 환산 비율 (4더블론 = 1VP, 푸에르토리코 통계 기준)
+    # Doubloon -> VP conversion (4 Doubloons = 1 VP, a common Puerto Rico estimate)
     _DOUBLOON_TO_VP = 0.25
     
-    # 상품 판매 가격 (더블론)
+    # Selling price of each kind of Goods (Doubloons)
     _GOOD_TRADE_PRICES = {
         Good.COFFEE: 4,
         Good.TOBACCO: 3,
@@ -38,31 +38,31 @@ class ActionValueAgent(nn.Module):
         Good.INDIGO: 1
     }
     
-    # 상품 단위 가치 (VP 환산)
-    # 선적 시 1VP, 판매 시 price × _DOUBLOON_TO_VP
-    # ** 수정: 비싼 상품이 초반에 더 높은 가치를 갖도록 판매 가치 반영 **
+    # Value of one unit of Goods (in VP)
+    # 1 VP when shipped, price x _DOUBLOON_TO_VP when sold
+    # ** Change: include the sale value, so that expensive Goods are worth more early **
     # V_goods = Σ qty(g) × unit_value(g) × P_ship × weak_decay
-    # 여기서 unit_value = max(1.0, trade_value)로 판매 옵션의 가치도 반영
+    # unit_value = max(1.0, trade_value) also reflects the value of the option to sell
     _GOOD_UNIT_VALUES = {
-        Good.COFFEE: 1.0,   # max(1.0, 4*0.25) = 1.0 (선적=판매 동등)
+        Good.COFFEE: 1.0,   # max(1.0, 4*0.25) = 1.0 (shipping = selling)
         Good.TOBACCO: 1.0,  # max(1.0, 3*0.25) = 1.0
         Good.SUGAR: 1.0,    # max(1.0, 2*0.25) = 1.0
         Good.INDIGO: 1.0,   # max(1.0, 1*0.25) = 1.0
         Good.CORN: 1.0,     # max(1.0, 0*0.25) = 1.0
     }
     
-    # 상품 추가 가치 (판매 옵션의 유연성)
-    # 비싼 상품은 판매 시 더블론 획득 → 건물 구매 가능 → 추가 가치
-    # 이 값은 게임 초반에 의미 있고, 후반에는 선적 VP가 더 중요
+    # Extra value of Goods (flexibility of the option to sell)
+    # Selling expensive Goods earns Doubloons -> Buildings can be bought -> extra value
+    # This matters early in the game; later, the VP from shipping matter more
     _GOOD_TRADE_BONUS = {
-        Good.COFFEE: 0.5,   # 4더블론 판매 가능 → 유연성 높음
-        Good.TOBACCO: 0.4,  # 3더블론
-        Good.SUGAR: 0.2,    # 2더블론
-        Good.INDIGO: 0.1,   # 1더블론
-        Good.CORN: 0.0,     # 판매 불가
+        Good.COFFEE: 0.5,   # sells for 4 Doubloons -> high flexibility
+        Good.TOBACCO: 0.4,  # 3 Doubloons
+        Good.SUGAR: 0.2,    # 2 Doubloons
+        Good.INDIGO: 0.1,   # 1 Doubloon
+        Good.CORN: 0.0,     # sells for nothing
     }
     
-    # 농장 타입 → 상품 타입 매핑
+    # Plantation type -> kind of Goods
     _PLANTATION_TO_GOOD = {
         TileType.COFFEE_PLANTATION: Good.COFFEE,
         TileType.TOBACCO_PLANTATION: Good.TOBACCO,
@@ -71,7 +71,7 @@ class ActionValueAgent(nn.Module):
         TileType.INDIGO_PLANTATION: Good.INDIGO,
     }
     
-    # 생산 건물 → 상품 타입 매핑
+    # Production Building -> kind of Goods
     _PRODUCTION_BUILDING_TO_GOOD = {
         BuildingType.SMALL_INDIGO_PLANT: Good.INDIGO,
         BuildingType.INDIGO_PLANT: Good.INDIGO,
@@ -81,37 +81,37 @@ class ActionValueAgent(nn.Module):
         BuildingType.COFFEE_ROASTER: Good.COFFEE,
     }
     
-    # 상업 건물의 1회 사용 VP 기대값 (수정됨)
+    # Expected VP of one use of each commercial Building (revised)
     _COMMERCIAL_ABILITY_VALUES = {
         BuildingType.SMALL_MARKET: 0.25,   # 1 doubloon = 0.25 VP
         BuildingType.LARGE_MARKET: 0.50,   # 2 doubloons = 0.5 VP
-        BuildingType.OFFICE: 0.20,         # 중복 판매 가치
-        BuildingType.HARBOR: 1.0,          # 평균 선적량 기준 추가 VP
-        BuildingType.WHARF: 1.5,           # 자유 선적 유연성
-        BuildingType.SMALL_WAREHOUSE: 0.3, # 상품 보존 가치
-        BuildingType.LARGE_WAREHOUSE: 0.5, # 상품 보존 가치
-        BuildingType.FACTORY: 0.5,         # 동적 계산 (기본값)
-        BuildingType.HACIENDA: 0.15,       # 무료 농장
-        BuildingType.CONSTRUCTION_HUT: 0.15, # 채석장 접근
-        BuildingType.HOSPICE: 0.20,        # 무료 colonist
-        BuildingType.UNIVERSITY: 0.20,     # 건물에 colonist
+        BuildingType.OFFICE: 0.20,         # value of selling a duplicate kind
+        BuildingType.HARBOR: 1.0,          # extra VP at an average number of shipments
+        BuildingType.WHARF: 1.5,           # flexibility of shipping on its own ship
+        BuildingType.SMALL_WAREHOUSE: 0.3, # value of keeping Goods
+        BuildingType.LARGE_WAREHOUSE: 0.5, # value of keeping Goods
+        BuildingType.FACTORY: 0.5,         # computed dynamically (default)
+        BuildingType.HACIENDA: 0.15,       # free Plantation
+        BuildingType.CONSTRUCTION_HUT: 0.15, # access to Quarries
+        BuildingType.HOSPICE: 0.20,        # free Colonist
+        BuildingType.UNIVERSITY: 0.20,     # Colonist for a new Building
     }
     
     # ═══════════════════════════════════════════════════════════════════════════
-    # 게임 파라미터 (3인 기준)
+    # Game parameters (three players)
     # ═══════════════════════════════════════════════════════════════════════════
     
-    # 총 역할 선택 횟수: 17라운드 × 3명 = 51회
-    # 균등 분포 가정: 각 역할 51/6 ≈ 8.5회
+    # Total role selections: 17 rounds x 3 players = 51
+    # Uniform assumption: each role 51/6 = about 8.5 times
     _TOTAL_ROLE_SELECTIONS = 51.0
     _NUM_ROLES = 6.0
     _EXPECTED_ROLE_USES_BASE = _TOTAL_ROLE_SELECTIONS / _NUM_ROLES  # ≈ 8.5
     
-    # 상품 선적 성공 확률 (보수적 추정)
-    # 리스크: 배 공간 부족, 경쟁, 강제 폐기
+    # Probability that a shipment succeeds (conservative estimate)
+    # Risks: no space on the ships, competition, forced discard
     _SHIPPING_SUCCESS_PROB = 0.7
     
-    # 건물 → 관련 역할 매핑
+    # Building -> related role
     _BUILDING_TO_ROLE = {
         BuildingType.HARBOR: 'captain',
         BuildingType.WHARF: 'captain',
@@ -349,7 +349,7 @@ class ActionValueAgent(nn.Module):
             bonus = self._DOUBLOON_TO_VP * decay
         
         # Add role money bonus (if any on the role card)
-        # use_role_doubloon_value=False 시 이 로직을 비활성화 (ablation용)
+        # use_role_doubloon_value=False disables this logic (for ablation)
         if self._use_role_doubloon_value:
             role_doubloons = game.role_doubloons.get(role, 0)
             bonus += role_doubloons * self._DOUBLOON_TO_VP * decay
@@ -404,7 +404,7 @@ class ActionValueAgent(nn.Module):
         
         # Commercial building bonus
         if building_type in self._COMMERCIAL_ABILITY_VALUES:
-            # ** 수정: Factory는 동적 가치 계산 사용 **
+            # ** Change: the Factory uses a dynamic value **
             if building_type == BuildingType.FACTORY:
                 ability_value = self._factory_bonus_value(game, player_idx)
             else:
@@ -485,21 +485,21 @@ class ActionValueAgent(nn.Module):
         
         H(s) = V_realized + V_potential
         
-        V_realized: 확정된 VP (decay 미적용)
-        V_potential: 잠재적 VP (decay 적용)
+        V_realized: VP already secured (no decay)
+        V_potential: potential VP (with decay)
         """
         p = game.players[player_idx]
         progress = self._game_progress(game)
         decay = max(0.0, 1.0 - progress)
         
         # ═══════════════════════════════════════════════════════════════════════
-        # 1. V_realized (확정 가치) - 게임 종료 시 확실히 얻는 VP
+        # 1. V_realized (secured value): VP certainly obtained at the end of the game
         # ═══════════════════════════════════════════════════════════════════════
         
-        # 1.1 VP 칩
+        # 1.1 VP Chips
         chip_vp = p.vp_chips
         
-        # 1.2 건물 기본 VP 및 분류
+        # 1.2 base VP of Buildings and their classification
         building_vp = 0.0
         num_violet = 0
         num_large_prod = 0
@@ -511,7 +511,7 @@ class ActionValueAgent(nn.Module):
             b_type = b.building_type
             building_vp += BUILDING_DATA[b_type][1]
             
-            # 건물 분류 (Guildhall, City Hall 보너스용)
+            # classification of Buildings (for the Guildhall and City Hall bonuses)
             if b_type.value in (0, 1):  # SMALL_INDIGO_PLANT, SMALL_SUGAR_MILL
                 num_small_prod += 1
             elif b_type.value in (2, 3, 4, 5):  # INDIGO_PLANT ~ COFFEE_ROASTER
@@ -519,14 +519,14 @@ class ActionValueAgent(nn.Module):
             elif b_type.value >= 6:  # Violet buildings
                 num_violet += 1
         
-        # 1.3 활성화된 대형 건물 동적 보너스
+        # 1.3 dynamic bonus of occupied Large Violet Buildings
         dynamic_large_vp = 0.0
         for b in p.city_board:
             b_type = b.building_type
             if b_type in (BuildingType.EMPTY, BuildingType.OCCUPIED_SPACE):
                 continue
             
-            # 대형 건물이 활성화된 경우에만 (colonists > 0)
+            # only when the Large Violet Building is occupied (colonists > 0)
             if b.colonists > 0 and BUILDING_DATA[b_type][4]:  # is_large
                 if b_type == BuildingType.CITY_HALL:
                     dynamic_large_vp += num_violet
@@ -544,30 +544,30 @@ class ActionValueAgent(nn.Module):
         v_realized = chip_vp + building_vp + dynamic_large_vp
         
         # ═══════════════════════════════════════════════════════════════════════
-        # 2. V_potential (잠재 가치) - 미래 행동으로 VP로 전환 가능한 자원
+        # 2. V_potential (potential value): resources that later actions can turn into VP
         # ═══════════════════════════════════════════════════════════════════════
         
-        # 2.1 V_goods: 보유 상품의 VP 전환 기대값
-        # *** 수정: 선적 성공 확률 반영 ***
-        # 상품은 선적해야 VP가 됨. 리스크: 배 공간, 경쟁, 강제 폐기
+        # 2.1 V_goods: expected VP of the Goods held
+        # *** Change: include the probability that a shipment succeeds ***
+        # Goods become VP only when shipped. Risks: ship space, competition, forced discard
         v_goods = 0.0
         for good in Good:
             qty = p.goods[good]
             if qty > 0:
                 unit_value = self._GOOD_UNIT_VALUES[good]
-                # 선적 성공 확률 적용
+                # apply the probability that a shipment succeeds
                 ship_value = qty * unit_value * self._SHIPPING_SUCCESS_PROB
-                # ** 수정: 비싼 상품의 판매 옵션 가치 추가 (게임 초반에 의미) **
+                # ** Change: add the value of the option to sell expensive Goods (matters early) **
                 trade_bonus = qty * self._GOOD_TRADE_BONUS[good] * decay
                 v_goods += ship_value + trade_bonus
-        # 상품은 가까운 미래에 사용되므로 약한 decay만 적용
+        # Goods are used soon, so only a weak decay applies
         v_goods *= (0.5 + 0.5 * decay)
         
-        # 2.2 V_doubloons: 더블론의 VP 전환 기대값
+        # 2.2 V_doubloons: expected VP of the Doubloons
         v_doubloons = p.doubloons * self._DOUBLOON_TO_VP * decay
         
-        # 2.3 V_production: 현재 활성화된 생산 능력의 미래 VP 기대값
-        # ** V_infrastructure와 중복 방지: 현재 capacity만 계산 **
+        # 2.3 V_production: expected future VP of the current production capacity
+        # ** Avoid double counting with V_infrastructure: current capacity only **
         v_production = 0.0
         expected_craftsman = self._expected_role_uses(decay)
         
@@ -575,17 +575,17 @@ class ActionValueAgent(nn.Module):
             capacity = self._production_capacity(game, player_idx, good)
             if capacity > 0:
                 unit_value = self._GOOD_UNIT_VALUES[good]
-                # 생산 → 상품 → 선적 체인의 성공 확률 반영
+                # include the success probability of the production -> Goods -> shipping chain
                 v_production += capacity * unit_value * expected_craftsman * self._SHIPPING_SUCCESS_PROB
         
-        # 2.4 V_commercial: 활성화된 상업 건물의 미래 VP 기대값
+        # 2.4 V_commercial: expected future VP of the occupied commercial Buildings
         v_commercial = 0.0
-        expected_uses = self._expected_role_uses(decay)  # 균등 분포 가정
+        expected_uses = self._expected_role_uses(decay)  # uniform assumption
         
         for cb in p.city_board:
             b_type = cb.building_type
             if b_type in self._COMMERCIAL_ABILITY_VALUES and cb.colonists > 0:
-                # Factory는 동적 계산
+                # the Factory is computed dynamically
                 if b_type == BuildingType.FACTORY:
                     ability_vp = self._factory_bonus_value(game, player_idx)
                 else:
@@ -593,7 +593,7 @@ class ActionValueAgent(nn.Module):
                 
                 v_commercial += ability_vp * expected_uses
         
-        # 2.5 V_infrastructure: 인프라 잠재 가치 (중복 제거)
+        # 2.5 V_infrastructure: potential value of the infrastructure (no double counting)
         v_infrastructure = self._compute_infrastructure_value(game, player_idx, decay)
         
         # ═══════════════════════════════════════════════════════════════════════
@@ -606,40 +606,40 @@ class ActionValueAgent(nn.Module):
     
     def _compute_infrastructure_value(self, game, player_idx: int, decay: float) -> float:
         """
-        빈 슬롯/비활성 건물의 활성화 시 얻을 수 있는 VP 기대값.
-        ** V_production과 중복되지 않도록 "추가적 생산력"만 계산 **
+        Expected VP from filling empty spaces and occupying unoccupied Buildings.
+        ** Only the additional production is counted, to avoid overlap with V_production **
         """
         p = game.players[player_idx]
         v_infra = 0.0
         
-        # colonist 배치 불확실성 반영
+        # include the uncertainty of Colonist placement
         COLONIST_DISCOUNT = 0.5
         
         expected_craftsman = self._expected_role_uses(decay)
         
         # ─────────────────────────────────────────────────────────────────────
-        # (a) 빈 농장의 잠재 생산 가치
-        # matching 건물 슬롯이 있어야 활성화 시 생산력 증가
+        # (a) potential production of unoccupied Plantations
+        # occupying them raises production only if a matching Building space exists
         # ─────────────────────────────────────────────────────────────────────
         
-        # 각 상품별 현재 상태 계산
+        # current state for each kind of Goods
         for good in Good:
-            # 현재 occupied plantation 수
+            # current number of occupied Plantations
             occupied_plantations = self._count_occupied_plantations(p, good)
-            # 현재 building 슬롯 수 (Corn은 건물 불필요)
+            # current number of Building spaces (Corn needs no Building)
             if good == Good.CORN:
-                building_slots = float('inf')  # Corn은 제한 없음
+                building_slots = float('inf')  # no limit for Corn
             else:
                 building_slots = self._count_building_slots(p, good)
             
-            # 현재 capacity (이미 V_production에 반영됨)
+            # current capacity (already in V_production)
             current_capacity = min(occupied_plantations, building_slots)
             
-            # 빈 농장 수
+            # number of unoccupied Plantations
             unoccupied_plantations = self._count_unoccupied_plantations(p, good)
             
             if unoccupied_plantations > 0:
-                # 빈 농장 활성화 시 추가될 수 있는 생산력
+                # production that occupying them could add
                 # = min(unoccupied, building_slots - current_capacity)
                 if good == Good.CORN:
                     additional_capacity = unoccupied_plantations
@@ -649,11 +649,11 @@ class ActionValueAgent(nn.Module):
                 
                 if additional_capacity > 0:
                     unit_value = self._GOOD_UNIT_VALUES[good]
-                    # 생산 → 선적 체인 성공 확률 반영
+                    # include the success probability of the production -> shipping chain
                     v_infra += additional_capacity * unit_value * expected_craftsman * self._SHIPPING_SUCCESS_PROB * COLONIST_DISCOUNT
         
         # ─────────────────────────────────────────────────────────────────────
-        # (b) 빈 건물 슬롯의 잠재 가치
+        # (b) potential value of empty Building spaces
         # ─────────────────────────────────────────────────────────────────────
         
         for cb in p.city_board:
@@ -667,17 +667,17 @@ class ActionValueAgent(nn.Module):
             if empty_slots <= 0:
                 continue
             
-            # (b-1) 생산 건물: matching plantation이 충분할 때만 가치 있음
+            # (b-1) Production Buildings: valuable only with enough matching Plantations
             if b_type in self._PRODUCTION_BUILDING_TO_GOOD:
                 good = self._PRODUCTION_BUILDING_TO_GOOD[b_type]
                 
-                # 현재 occupied plantation 수
+                # current number of occupied Plantations
                 occupied_plantations = self._count_occupied_plantations(p, good)
-                # 현재 building의 colonist 수 (이 건물 + 같은 상품 다른 건물)
+                # current Colonists in Buildings (this one and others of the same kind)
                 current_building_colonists = self._count_building_slots(p, good)
                 
-                # 빈 슬롯 채워도 plantation 부족하면 생산력 안 늘어남
-                # 유효한 빈 슬롯 = min(empty_slots, occupied_plantations - current_building_colonists)
+                # filling empty spaces adds no production without enough Plantations
+                # useful empty spaces = min(empty_slots, occupied_plantations - current_building_colonists)
                 unmatched_plantation_headroom = max(0, occupied_plantations - current_building_colonists)
                 effective_empty = min(empty_slots, unmatched_plantation_headroom)
                 
@@ -685,16 +685,16 @@ class ActionValueAgent(nn.Module):
                     unit_value = self._GOOD_UNIT_VALUES[good]
                     v_infra += effective_empty * unit_value * expected_craftsman * self._SHIPPING_SUCCESS_PROB * COLONIST_DISCOUNT
             
-            # (b-2) 상업 건물: 첫 colonist만 건물 활성화
+            # (b-2) commercial Buildings: only the first Colonist activates the Building
             elif b_type in self._COMMERCIAL_ABILITY_VALUES:
-                if cb.colonists == 0:  # 아직 비활성화
+                if cb.colonists == 0:  # not yet occupied
                     ability_vp = self._COMMERCIAL_ABILITY_VALUES[b_type]
                     expected_uses = self._expected_role_uses(decay)
                     v_infra += ability_vp * expected_uses * COLONIST_DISCOUNT
             
-            # (b-3) 대형 건물: 활성화 시 예상 보너스 VP
+            # (b-3) Large Violet Buildings: expected bonus VP when occupied
             elif BUILDING_DATA[b_type][4]:  # is_large
-                if cb.colonists == 0:  # 아직 비활성화
+                if cb.colonists == 0:  # not yet occupied
                     estimated_bonus = self._estimate_large_building_bonus(game, player_idx, b_type)
                     v_infra += estimated_bonus * COLONIST_DISCOUNT
         
@@ -702,17 +702,17 @@ class ActionValueAgent(nn.Module):
     
     def _expected_role_uses(self, decay: float) -> float:
         """
-        남은 게임 기간 동안 특정 역할의 기대 선택 횟수.
-        균등 분포 가정: 모든 역할이 동일한 확률로 선택됨.
+        Expected number of selections of a role in the rest of the game.
+        Uniform assumption: every role is selected with the same probability.
         
-        총 역할 선택: 51회 (17라운드 × 3명)
-        역할 수: 6개
-        기대값: 51/6 ≈ 8.5회 × decay
+        Total role selections: 51 (17 rounds x 3 players)
+        Number of roles: 6
+        Expected value: 51/6 = about 8.5 times x decay
         """
         return self._EXPECTED_ROLE_USES_BASE * decay
     
     def _count_total_colonists(self, p) -> int:
-        """플레이어의 총 colonist 수."""
+        """Total number of Colonists of the player."""
         return (
             p.unplaced_colonists +
             sum(1 for tb in p.island_board if tb.is_occupied) +
@@ -721,7 +721,7 @@ class ActionValueAgent(nn.Module):
         )
     
     def _residence_bonus(self, island_tiles: int) -> int:
-        """Residence 건물의 보너스 VP 계산."""
+        """Bonus VP of the Residence."""
         if island_tiles <= 9:
             return 4
         elif island_tiles == 10:
@@ -732,7 +732,7 @@ class ActionValueAgent(nn.Module):
             return 7
     
     def _count_occupied_plantations(self, p, good: Good) -> int:
-        """특정 상품의 occupied plantation 수."""
+        """Number of occupied Plantations of one kind."""
         for tile_type, g in self._PLANTATION_TO_GOOD.items():
             if g == good:
                 return sum(1 for tb in p.island_board 
@@ -740,7 +740,7 @@ class ActionValueAgent(nn.Module):
         return 0
     
     def _count_unoccupied_plantations(self, p, good: Good) -> int:
-        """특정 상품의 unoccupied plantation 수."""
+        """Number of unoccupied Plantations of one kind."""
         for tile_type, g in self._PLANTATION_TO_GOOD.items():
             if g == good:
                 return sum(1 for tb in p.island_board 
@@ -748,7 +748,7 @@ class ActionValueAgent(nn.Module):
         return 0
     
     def _count_building_slots(self, p, good: Good) -> int:
-        """특정 상품 생산 건물의 총 occupied slot 수."""
+        """Number of occupied spaces on the Production Buildings of one kind."""
         slots = 0
         for cb in p.city_board:
             if cb.building_type in self._PRODUCTION_BUILDING_TO_GOOD:
@@ -757,37 +757,37 @@ class ActionValueAgent(nn.Module):
         return slots
     
     def _estimate_large_building_bonus(self, game, player_idx: int, b_type: BuildingType) -> float:
-        """비활성 대형 건물의 예상 보너스 VP."""
+        """Expected bonus VP of an unoccupied Large Violet Building."""
         p = game.players[player_idx]
         
         if b_type == BuildingType.CITY_HALL:
-            # 현재 보라색 건물 수 기반 예상
+            # estimate from the current number of Violet Buildings
             num_violet = sum(1 for b in p.city_board 
                            if b.building_type not in (BuildingType.EMPTY, BuildingType.OCCUPIED_SPACE)
                            and b.building_type.value >= 6)
-            return float(num_violet) + 2.0  # 약간의 성장 기대
+            return float(num_violet) + 2.0  # allow for some growth
         
         elif b_type == BuildingType.CUSTOMS_HOUSE:
-            # 현재 VP 칩 기반 예상
+            # estimate from the current VP Chips
             return (p.vp_chips // 4) + 2.0
         
         elif b_type == BuildingType.FORTRESS:
-            # 현재 colonist 수 기반 예상
+            # estimate from the current number of Colonists
             total = self._count_total_colonists(p)
             return (total // 3) + 1.0
         
         elif b_type == BuildingType.RESIDENCE:
-            # 현재 섬 타일 수 기반 예상
+            # estimate from the current number of Island tiles
             island_tiles = sum(1 for tb in p.island_board if tb.tile_type != TileType.EMPTY)
             return float(self._residence_bonus(island_tiles))
         
         elif b_type == BuildingType.GUILDHALL:
-            # 현재 생산 건물 수 기반 예상
+            # estimate from the current number of Production Buildings
             num_small = sum(1 for b in p.city_board if b.building_type.value in (0, 1))
             num_large = sum(1 for b in p.city_board if b.building_type.value in (2, 3, 4, 5))
             return float(num_large * 2 + num_small * 1) + 2.0
         
-        return 5.0  # 기본 예상치
+        return 5.0  # default estimate
     
     # ═══════════════════════════════════════════════════════════════════════════
     # Helper Methods
@@ -864,7 +864,7 @@ class ActionValueAgent(nn.Module):
                 return 0.0
         
         # Count competitors ahead in turn order
-        # ** 수정: production_capacity가 아닌 실제 보유 상품 확인 **
+        # ** Change: check the Goods actually held, not production_capacity **
         ahead_competitors = 0
         governor_idx = game.governor_idx
         num_players = len(game.players)
@@ -877,7 +877,7 @@ class ActionValueAgent(nn.Module):
             other_order = (i - governor_idx) % num_players
             
             if other_order < my_order:
-                # 상대방이 실제로 해당 상품을 보유하고 있는지 확인
+                # check whether the opponent actually holds this kind of Goods
                 other_player = game.players[i]
                 if other_player.goods[good] > 0:
                     ahead_competitors += 1

@@ -1,0 +1,203 @@
+{
+ "endpoint": "H2 (A2): deficit x stage, monotone contrast (-1,0,+1)",
+ "deficits_vp_margin": {
+  "stage1": 12.357,
+  "stage2": 15.146,
+  "stage3": 8.517
+ },
+ "contrast_L_stage3_minus_stage1": -3.84,
+ "se": 2.415,
+ "t": -1.59,
+ "df": 24,
+ "p_two_sided": 0.1249,
+ "p_one_sided_increase": 0.9375,
+ "verdict": "rejected (no increase)",
+ "cells": {
+  "stage1_std": {
+   "n_runs": 5,
+   "games_logged": [
+    996,
+    996,
+    996,
+    996,
+    996
+   ],
+   "distinct_games": [
+    498,
+    498,
+    498,
+    498,
+    498
+   ],
+   "margin_run_means": [
+    26.656,
+    26.399,
+    26.962,
+    29.17,
+    25.276
+   ],
+   "winrate_distinct": [
+    0.9859,
+    0.9779,
+    0.988,
+    0.9799,
+    0.996
+   ]
+  },
+  "stage1_abl": {
+   "n_runs": 5,
+   "games_logged": [
+    996,
+    996,
+    996,
+    996,
+    996
+   ],
+   "distinct_games": [
+    498,
+    498,
+    498,
+    498,
+    498
+   ],
+   "margin_run_means": [
+    11.364,
+    13.966,
+    11.88,
+    13.897,
+    21.57
+   ],
+   "winrate_distinct": [
+    0.6245,
+    0.7269,
+    0.6647,
+    0.6687,
+    0.7691
+   ]
+  },
+  "stage2_std": {
+   "n_runs": 5,
+   "games_logged": [
+    996,
+    996,
+    996,
+    996,
+    996
+   ],
+   "distinct_games": [
+    498,
+    498,
+    498,
+    498,
+    498
+   ],
+   "margin_run_means": [
+    21.813,
+    26.98,
+    25.866,
+    24.079,
+    29.061
+   ],
+   "winrate_distinct": [
+    0.9277,
+    0.9739,
+    0.9458,
+    0.9438,
+    0.9598
+   ]
+  },
+  "stage2_abl": {
+   "n_runs": 5,
+   "games_logged": [
+    996,
+    996,
+    996,
+    996,
+    996
+   ],
+   "distinct_games": [
+    498,
+    498,
+    498,
+    498,
+    498
+   ],
+   "margin_run_means": [
+    8.011,
+    10.176,
+    13.546,
+    12.055,
+    8.282
+   ],
+   "winrate_distinct": [
+    0.3815,
+    0.4819,
+    0.6104,
+    0.5181,
+    0.4478
+   ]
+  },
+  "stage3_std": {
+   "n_runs": 5,
+   "games_logged": [
+    996,
+    996,
+    996,
+    996,
+    996
+   ],
+   "distinct_games": [
+    498,
+    498,
+    498,
+    498,
+    498
+   ],
+   "margin_run_means": [
+    18.232,
+    17.117,
+    20.929,
+    16.08,
+    16.11
+   ],
+   "winrate_distinct": [
+    0.9016,
+    0.9237,
+    0.9357,
+    0.8956,
+    0.9116
+   ]
+  },
+  "stage3_abl": {
+   "n_runs": 5,
+   "games_logged": [
+    996,
+    996,
+    996,
+    996,
+    996
+   ],
+   "distinct_games": [
+    498,
+    498,
+    498,
+    498,
+    498
+   ],
+   "margin_run_means": [
+    8.294,
+    11.077,
+    8.206,
+    5.65,
+    12.659
+   ],
+   "winrate_distinct": [
+    0.5582,
+    0.6004,
+    0.5683,
+    0.4679,
+    0.6908
+   ]
+  }
+ }
+}

@@ -1,0 +1,37 @@
+Device: cpu
+Agents: ['ppo', 'ppo', 'ppo']
+Loaded PPO checkpoint: results/rerun_20260804/abl_sp_full_s0/checkpoints/ckpt_final.pt  (step=5013504)
+  60/600 games | elapsed 23s
+  120/600 games | elapsed 48s
+  180/600 games | elapsed 100s
+  240/600 games | elapsed 147s
+  300/600 games | elapsed 276s
+  360/600 games | elapsed 352s
+  420/600 games | elapsed 431s
+  480/600 games | elapsed 475s
+  540/600 games | elapsed 517s
+  600/600 games | elapsed 617s
+
+============================================================
+  Evaluation: 600 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ppo   ] : 0.333 ± 0.038  [0.297, 0.372]
+    agent_1 [ppo   ] : 0.333 ± 0.038  [0.297, 0.372]
+    agent_2 [ppo   ] : 0.333 ± 0.038  [0.297, 0.372]
+
+  Seat win rates: seat0=0.320  seat1=0.350  seat2=0.330 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 43.2 ± 7.3
+    player_1 [ppo   ] : 43.2 ± 7.3
+    player_2 [ppo   ] : 43.2 ± 7.3
+
+  Mean game length : 187.6 ± 29.7 steps
+  Elapsed          : 617.0s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → paper/rev2_from_rev1/measurements/ablation_effect/ppo3_abl_s0/eval_20260930_020619.json

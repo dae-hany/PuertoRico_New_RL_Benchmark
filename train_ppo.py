@@ -179,6 +179,22 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str,
     else:
         fixed_opponents = None
 
+    def log_episode():
+        # player_0's outcome of the game that just ended
+        nonlocal ep_step_count
+        base   = env.unwrapped
+        scores = base.game.get_scores()
+        best_vp = max(s[0] for s in scores)
+        best_tb = max(s[1] for s in scores if s[0] == best_vp)
+        winners = [i for i, s in enumerate(scores)
+                   if s[0] == best_vp and s[1] == best_tb]
+        ep_wins.append(1.0 if 0 in winners else 0.0)
+        ep_vps.append(scores[0][0])
+        ep_lens.append(ep_step_count)
+        ep_step_count = 0
+        if league is not None and league_idx is not None:
+            league.record(league_idx, ep_wins[-1])
+
     env.reset()
     stored = 0
 
@@ -199,18 +215,7 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str,
                     t["rew"][-1]  = float(env.unwrapped.rewards.get(p, 0.0))
                     t["done"][-1] = 1.0
             if agent_name == "player_0":
-                base   = env.unwrapped
-                scores = base.game.get_scores()
-                best_vp = max(s[0] for s in scores)
-                best_tb = max(s[1] for s in scores if s[0] == best_vp)
-                winners = [i for i, s in enumerate(scores)
-                           if s[0] == best_vp and s[1] == best_tb]
-                ep_wins.append(1.0 if 0 in winners else 0.0)
-                ep_vps.append(scores[0][0])
-                ep_lens.append(ep_step_count)
-                ep_step_count = 0
-                if league is not None and league_idx is not None:
-                    league.record(league_idx, ep_wins[-1])
+                log_episode()
             env.step(None)
             if not env.agents:
                 env.reset()
@@ -264,6 +269,16 @@ def collect_rollout_one_env(env, agent, num_steps: int, device: str,
         t["done"].append(done)
         t["mask"].append(mask)
         stored += 1
+
+    # The loop can stop right after the action that ends the game. The dead
+    # steps of that game then never run, so patch the other players' terminal
+    # rewards and log the game here (fix of 2026-09-30, see CHANGES.md).
+    if any(env.terminations.values()) or any(env.truncations.values()):
+        for p, t in traj.items():
+            if t["done"] and t["done"][-1] == 0.0:
+                t["rew"][-1]  = float(env.unwrapped.rewards.get(p, 0.0))
+                t["done"][-1] = 1.0
+        log_episode()
 
     # Truncation bootstrap per player: value of the current state from that
     # player's own (egocentric) view. Only needed when the player's trailing

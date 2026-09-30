@@ -1,0 +1,138 @@
+{
+ "per_seed": {
+  "standard:intact_d1": [
+   0.893,
+   0.906,
+   0.924,
+   0.893,
+   0.888
+  ],
+  "standard:nonselector_d0": [
+   0.375,
+   0.263,
+   0.328,
+   0.385,
+   0.318
+  ],
+  "standard:nonselector_d1": [
+   0.385,
+   0.268,
+   0.328,
+   0.385,
+   0.32
+  ],
+  "standard:own_phase_d1": [
+   0.339,
+   0.268,
+   0.396,
+   0.312,
+   0.401
+  ],
+  "standard:random_phase_d0": [
+   0.195,
+   0.116,
+   0.16,
+   0.125,
+   0.171
+  ],
+  "standard:random_phase_d1": [
+   0.194,
+   0.113,
+   0.163,
+   0.124,
+   0.172
+  ],
+  "selector_only:intact_d1": [
+   0.581,
+   0.568,
+   0.633,
+   0.43,
+   0.688
+  ],
+  "selector_only:nonselector_d0": [
+   0.289,
+   0.359,
+   0.177,
+   0.094,
+   0.406
+  ],
+  "selector_only:nonselector_d1": [
+   0.289,
+   0.357,
+   0.188,
+   0.094,
+   0.406
+  ],
+  "selector_only:own_phase_d1": [
+   0.18,
+   0.169,
+   0.201,
+   0.193,
+   0.318
+  ],
+  "selector_only:random_phase_d0": [
+   0.083,
+   0.085,
+   0.095,
+   0.052,
+   0.145
+  ],
+  "selector_only:random_phase_d1": [
+   0.086,
+   0.083,
+   0.096,
+   0.052,
+   0.146
+  ]
+ },
+ "mean": {
+  "standard:intact_d1": 0.901,
+  "standard:nonselector_d0": 0.334,
+  "standard:nonselector_d1": 0.338,
+  "standard:own_phase_d1": 0.343,
+  "standard:random_phase_d0": 0.153,
+  "standard:random_phase_d1": 0.153,
+  "selector_only:intact_d1": 0.58,
+  "selector_only:nonselector_d0": 0.265,
+  "selector_only:nonselector_d1": 0.267,
+  "selector_only:own_phase_d1": 0.212,
+  "selector_only:random_phase_d0": 0.092,
+  "selector_only:random_phase_d1": 0.093
+ },
+ "deficit": {
+  "intact_d1": 0.321,
+  "nonselector_d0": 0.069,
+  "nonselector_d1": 0.071,
+  "own_phase_d1": 0.131,
+  "random_phase_d0": 0.061,
+  "random_phase_d1": 0.06
+ },
+ "interaction": {
+  "nonselector_d0": {
+   "estimate": 0.253,
+   "welch_t": 5.27,
+   "welch_p": 0.0013639095350305782
+  },
+  "nonselector_d1": {
+   "estimate": 0.251,
+   "welch_t": 5.42,
+   "welch_p": 0.0010369866359130307
+  },
+  "own_phase_d1": {
+   "estimate": 0.19,
+   "welch_t": 4.47,
+   "welch_p": 0.0025421438871517264
+  },
+  "random_phase_d0": {
+   "estimate": 0.26,
+   "welch_t": 7.55,
+   "welch_p": 0.00020661890228494098
+  },
+  "random_phase_d1": {
+   "estimate": 0.261,
+   "welch_t": 7.61,
+   "welch_p": 0.000185000160562188
+  }
+ },
+ "n_games": 768
+}

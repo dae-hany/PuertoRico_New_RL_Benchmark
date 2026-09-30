@@ -1,0 +1,36 @@
+Device: cpu
+Agents: ['ava', 'ava', 'ava']
+  60/600 games | elapsed 6s
+  120/600 games | elapsed 13s
+  180/600 games | elapsed 20s
+  240/600 games | elapsed 27s
+  300/600 games | elapsed 34s
+  360/600 games | elapsed 41s
+  420/600 games | elapsed 48s
+  480/600 games | elapsed 54s
+  540/600 games | elapsed 61s
+  600/600 games | elapsed 69s
+
+============================================================
+  Evaluation: 600 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ava   ] : 0.333 ± 0.038  [0.297, 0.372]
+    agent_1 [ava   ] : 0.333 ± 0.038  [0.297, 0.372]
+    agent_2 [ava   ] : 0.333 ± 0.038  [0.297, 0.372]
+
+  Seat win rates: seat0=0.330  seat1=0.320  seat2=0.350 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ava   ] : 52.2 ± 9.6
+    player_1 [ava   ] : 52.2 ± 9.6
+    player_2 [ava   ] : 52.2 ± 9.6
+
+  Mean game length : 358.4 ± 22.9 steps
+  Elapsed          : 68.6s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → paper/rev2_from_rev1/measurements/ablation_effect/ava3_abl/eval_20260930_020618.json

@@ -1,0 +1,2066 @@
+{
+ "replicates": 20000,
+ "rng_seed": 20261001,
+ "units": "training seeds resampled within condition; evaluation seeds resampled jointly over conditions and modes",
+ "input_sha256": {
+  "c0_s0.jsonl": "61b624d9085d08d139d9d6604a58588b610b7070413f349ba45623893e711354",
+  "c0_s1.jsonl": "b6c4342f56547412ecdad0eb6cab6138a3a9b75d86482c698244a340b0f4975d",
+  "c0_s2.jsonl": "2916eda913d3c37228a1ab0a6c428eab08083f4059cdf18478ed46faae7d1c8e",
+  "c0_s3.jsonl": "c41eba6f8f041d9e85a0da217c7c5b9d919228aed14922fe5c5a42617b052550",
+  "c0_s4.jsonl": "fdeed1be6496ccf3669bfa827f753c2b87136364dd08a8ecfa3ca09dfdf43974",
+  "c0_s5.jsonl": "bd93d31f96b563fe6fd09ee15a7cf98d874242645f85ea931fb9fd8573b47a90",
+  "c0_s6.jsonl": "5830297fefbe1c8c8a5e1f5fc9bf699d1c5a2ea10adde69b497a2981d1b7b73b",
+  "c0_s7.jsonl": "21fb6e802e2dbe6bef72a5222a6c42fdc239ceb9f719d87e33b3cfc9fd019d3b",
+  "c1_s0.jsonl": "3026954b98ddb7197ad2510549df6ae51fc78f478a56e54deb35c8349f827e31",
+  "c1_s1.jsonl": "15b3f6b32d721f1795d49078ee008c8936f5963548ce1adf3843f4f955a64bf9",
+  "c1_s2.jsonl": "f0403b32b88dbbb961beaa5fd182d9d8756173b7797c4d95a63d248dc211d619",
+  "c1_s3.jsonl": "f5beeabc8051a3e277a0aa9f4474f5cfe32355bf73393e9a6ac1ca849749cdaa",
+  "c1_s4.jsonl": "b43061fce351d3564b5cc2db91186d068b696c1d641b4233e3e4b5f2f3cc63e7",
+  "c1_s5.jsonl": "f3ce7d6bf96020edb8277cb255d559200c97c3d566744f6a4a8eeab4dfce7f08",
+  "c1_s6.jsonl": "1f82ed0c1f1612e81331a03845300e43c35909694998704c6c6685bc97b4056d",
+  "c1_s7.jsonl": "89f283c8309c10ba7f317fb64ca79e9f334543ad07e5c7a0bd78a2747fc6a4a7",
+  "c2_s0.jsonl": "6f876790762bea3345acd9b8097c9fd8b8198be6a740f585029f4cadb765066e",
+  "c2_s1.jsonl": "9bd8b1e86432b31187ab4eef0d593c767dc896b2766b92fc6fcc2861facb056e",
+  "c2_s2.jsonl": "f0f5577672a137c288bd75b43f4ae32e312760f591d7879cc408e71c6324059b",
+  "c2_s3.jsonl": "82858d66861443f3e611732215ca718014cbf76b6dbd53023019494b0c6d170e",
+  "c2_s4.jsonl": "cfc54bdac726f437dcb4e126b632ed1e4cf9ecf0e7b58560182e310792f745aa",
+  "c2_s5.jsonl": "3c978d79cf87ddba6d3d1d17fe40f00ef63f32467c0cace90637bd083cb4d0d9",
+  "c2_s6.jsonl": "fd99a10e34b46a0a9a4d49d61633a1eced4554e646cebc8534935bab200bdb56",
+  "c2_s7.jsonl": "1a6b5f4c5cd93b123e7f16228647793747f3d69139d201f6db15942fce578938",
+  "c3_s0.jsonl": "ea6b8392e21eca72756535e5d9fe661b3f9088a0efe6cc01196be5a6f03772fd",
+  "c3_s1.jsonl": "23a9b8b69785143bc29becb877a0a88839b2edfc28ca8649849212d126db1dfa",
+  "c3_s2.jsonl": "c294f7cdf2550a684b438916614aa93ab324af9934081d71b1b73634e6ad944f",
+  "c3_s3.jsonl": "eada2a48ac458a6bac282db8ddc31595f3ba83c0e4eb30a1ca232299f7500dd8",
+  "c3_s4.jsonl": "888e45f0868f013e309347d5cb91be5e1df7102014b7c01453aacadc0593aba2",
+  "c3_s5.jsonl": "ea1e37de9b9cd6c7c9b76ea64dee03751066ddea127c4f0a1b6227876ade0ced",
+  "c3_s6.jsonl": "80da0f2686dcb4261f82d76b0c9c586b7aacdd1f5f429d0e324a5b624c9e27d4",
+  "c3_s7.jsonl": "48a47976be95bf9e0a615702a928115773c51edf3223edaf59fdce6e821ba666",
+  "engine.jsonl": "574a53ba35c81737d709f32c8e4f4f1abf67f36b3c86d7173ca3a7486304cbd4"
+ },
+ "cells": {
+  "standard": {
+   "intact": {
+    "win": {
+     "lower": 0.32861328125,
+     "upper": 0.353515625,
+     "outer95": [
+      0.29345703125,
+      0.388671875
+     ]
+    },
+    "unfinished_games": 51,
+    "games": 2048,
+    "rounds_per_game": 15.3896484375,
+    "calls_per_game": 10.2490234375,
+    "replaced_per_game": 0.0,
+    "changed_per_game": 0.0,
+    "margin_finished_games": -3.5267901852779167,
+    "per_run": [
+     {
+      "lower": 0.2890625,
+      "upper": 0.32421875
+     },
+     {
+      "lower": 0.37890625,
+      "upper": 0.3984375
+     },
+     {
+      "lower": 0.3359375,
+      "upper": 0.3515625
+     },
+     {
+      "lower": 0.3203125,
+      "upper": 0.33984375
+     },
+     {
+      "lower": 0.359375,
+      "upper": 0.38671875
+     },
+     {
+      "lower": 0.30078125,
+      "upper": 0.34375
+     },
+     {
+      "lower": 0.30859375,
+      "upper": 0.32421875
+     },
+     {
+      "lower": 0.3359375,
+      "upper": 0.359375
+     }
+    ]
+   },
+   "other_phase": {
+    "win": {
+     "lower": 0.169921875,
+     "upper": 0.1982421875,
+     "outer95": [
+      0.13818359375,
+      0.232421875
+     ]
+    },
+    "unfinished_games": 58,
+    "games": 2048,
+    "rounds_per_game": 16.18896484375,
+    "calls_per_game": 11.05517578125,
+    "replaced_per_game": 3.7392578125,
+    "changed_per_game": 1.96875,
+    "margin_finished_games": -7.876884422110553,
+    "per_run": [
+     {
+      "lower": 0.1484375,
+      "upper": 0.1875
+     },
+     {
+      "lower": 0.1796875,
+      "upper": 0.20703125
+     },
+     {
+      "lower": 0.15234375,
+      "upper": 0.17578125
+     },
+     {
+      "lower": 0.19140625,
+      "upper": 0.21875
+     },
+     {
+      "lower": 0.21484375,
+      "upper": 0.23828125
+     },
+     {
+      "lower": 0.1328125,
+      "upper": 0.17578125
+     },
+     {
+      "lower": 0.14453125,
+      "upper": 0.1640625
+     },
+     {
+      "lower": 0.1953125,
+      "upper": 0.21875
+     }
+    ]
+   },
+   "own_phase": {
+    "win": {
+     "lower": 0.02197265625,
+     "upper": 0.13330078125,
+     "outer95": [
+      0.01171875,
+      0.16259765625
+     ]
+    },
+    "unfinished_games": 228,
+    "games": 2048,
+    "rounds_per_game": 25.4072265625,
+    "calls_per_game": 23.224609375,
+    "replaced_per_game": 20.23388671875,
+    "changed_per_game": 19.408203125,
+    "margin_finished_games": -30.933516483516485,
+    "per_run": [
+     {
+      "lower": 0.0234375,
+      "upper": 0.125
+     },
+     {
+      "lower": 0.0234375,
+      "upper": 0.11328125
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.1171875
+     },
+     {
+      "lower": 0.0234375,
+      "upper": 0.1484375
+     },
+     {
+      "lower": 0.02734375,
+      "upper": 0.1640625
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.13671875
+     },
+     {
+      "lower": 0.02734375,
+      "upper": 0.125
+     },
+     {
+      "lower": 0.03125,
+      "upper": 0.13671875
+     }
+    ]
+   },
+   "random_phase": {
+    "win": {
+     "lower": 0.072265625,
+     "upper": 0.10986328125,
+     "outer95": [
+      0.048828125,
+      0.13916015625
+     ]
+    },
+    "unfinished_games": 77,
+    "games": 2048,
+    "rounds_per_game": 17.95458984375,
+    "calls_per_game": 12.853515625,
+    "replaced_per_game": 6.40380859375,
+    "changed_per_game": 4.63427734375,
+    "margin_finished_games": -15.728056823947234,
+    "per_run": [
+     {
+      "lower": 0.05859375,
+      "upper": 0.10546875
+     },
+     {
+      "lower": 0.1015625,
+      "upper": 0.15234375
+     },
+     {
+      "lower": 0.08984375,
+      "upper": 0.12890625
+     },
+     {
+      "lower": 0.05859375,
+      "upper": 0.09765625
+     },
+     {
+      "lower": 0.0546875,
+      "upper": 0.078125
+     },
+     {
+      "lower": 0.05078125,
+      "upper": 0.08984375
+     },
+     {
+      "lower": 0.046875,
+      "upper": 0.08203125
+     },
+     {
+      "lower": 0.1171875,
+      "upper": 0.14453125
+     }
+    ]
+   }
+  },
+  "other_phase": {
+   "intact": {
+    "win": {
+     "lower": 0.2841796875,
+     "upper": 0.2998046875,
+     "outer95": [
+      0.2470703125,
+      0.33740234375
+     ]
+    },
+    "unfinished_games": 32,
+    "games": 2048,
+    "rounds_per_game": 15.9501953125,
+    "calls_per_game": 11.4169921875,
+    "replaced_per_game": 0.0,
+    "changed_per_game": 0.0,
+    "margin_finished_games": -5.5,
+    "per_run": [
+     {
+      "lower": 0.23828125,
+      "upper": 0.26171875
+     },
+     {
+      "lower": 0.30078125,
+      "upper": 0.30859375
+     },
+     {
+      "lower": 0.34375,
+      "upper": 0.3515625
+     },
+     {
+      "lower": 0.2578125,
+      "upper": 0.27734375
+     },
+     {
+      "lower": 0.31640625,
+      "upper": 0.32421875
+     },
+     {
+      "lower": 0.24609375,
+      "upper": 0.26171875
+     },
+     {
+      "lower": 0.28125,
+      "upper": 0.3125
+     },
+     {
+      "lower": 0.2890625,
+      "upper": 0.30078125
+     }
+    ]
+   },
+   "other_phase": {
+    "win": {
+     "lower": 0.197265625,
+     "upper": 0.21435546875,
+     "outer95": [
+      0.16650390625,
+      0.2470703125
+     ]
+    },
+    "unfinished_games": 35,
+    "games": 2048,
+    "rounds_per_game": 16.50830078125,
+    "calls_per_game": 12.2421875,
+    "replaced_per_game": 3.05859375,
+    "changed_per_game": 1.52197265625,
+    "margin_finished_games": -8.872329855936414,
+    "per_run": [
+     {
+      "lower": 0.17578125,
+      "upper": 0.1953125
+     },
+     {
+      "lower": 0.22265625,
+      "upper": 0.234375
+     },
+     {
+      "lower": 0.2265625,
+      "upper": 0.23828125
+     },
+     {
+      "lower": 0.1484375,
+      "upper": 0.1640625
+     },
+     {
+      "lower": 0.19921875,
+      "upper": 0.2109375
+     },
+     {
+      "lower": 0.19921875,
+      "upper": 0.22265625
+     },
+     {
+      "lower": 0.19921875,
+      "upper": 0.234375
+     },
+     {
+      "lower": 0.20703125,
+      "upper": 0.21484375
+     }
+    ]
+   },
+   "own_phase": {
+    "win": {
+     "lower": 0.00146484375,
+     "upper": 0.14794921875,
+     "outer95": [
+      0.0,
+      0.17919921875
+     ]
+    },
+    "unfinished_games": 300,
+    "games": 2048,
+    "rounds_per_game": 29.69921875,
+    "calls_per_game": 28.75390625,
+    "replaced_per_game": 24.8359375,
+    "changed_per_game": 23.76611328125,
+    "margin_finished_games": -32.95823798627002,
+    "per_run": [
+     {
+      "lower": 0.00390625,
+      "upper": 0.16796875
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.15625
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.125
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.140625
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.109375
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.18359375
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.1484375
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.15234375
+     }
+    ]
+   },
+   "random_phase": {
+    "win": {
+     "lower": 0.0205078125,
+     "upper": 0.04345703125,
+     "outer95": [
+      0.009765625,
+      0.060546875
+     ]
+    },
+    "unfinished_games": 47,
+    "games": 2048,
+    "rounds_per_game": 18.12841796875,
+    "calls_per_game": 14.43701171875,
+    "replaced_per_game": 7.18359375,
+    "changed_per_game": 5.73388671875,
+    "margin_finished_games": -21.104447776111943,
+    "per_run": [
+     {
+      "lower": 0.01953125,
+      "upper": 0.03515625
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.0234375
+     },
+     {
+      "lower": 0.03515625,
+      "upper": 0.0546875
+     },
+     {
+      "lower": 0.01171875,
+      "upper": 0.02734375
+     },
+     {
+      "lower": 0.03125,
+      "upper": 0.0546875
+     },
+     {
+      "lower": 0.03125,
+      "upper": 0.04296875
+     },
+     {
+      "lower": 0.01953125,
+      "upper": 0.0625
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.046875
+     }
+    ]
+   }
+  },
+  "own_phase": {
+   "intact": {
+    "win": {
+     "lower": 0.02734375,
+     "upper": 0.087890625,
+     "outer95": [
+      0.01318359375,
+      0.1162109375
+     ]
+    },
+    "unfinished_games": 124,
+    "games": 2048,
+    "rounds_per_game": 20.1689453125,
+    "calls_per_game": 12.16650390625,
+    "replaced_per_game": 0.0,
+    "changed_per_game": 0.0,
+    "margin_finished_games": -15.51039501039501,
+    "per_run": [
+     {
+      "lower": 0.0625,
+      "upper": 0.13671875
+     },
+     {
+      "lower": 0.03125,
+      "upper": 0.10546875
+     },
+     {
+      "lower": 0.04296875,
+      "upper": 0.0859375
+     },
+     {
+      "lower": 0.01171875,
+      "upper": 0.0625
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.06640625
+     },
+     {
+      "lower": 0.01171875,
+      "upper": 0.09375
+     },
+     {
+      "lower": 0.03125,
+      "upper": 0.10546875
+     },
+     {
+      "lower": 0.0234375,
+      "upper": 0.046875
+     }
+    ]
+   },
+   "other_phase": {
+    "win": {
+     "lower": 0.0224609375,
+     "upper": 0.0771484375,
+     "outer95": [
+      0.0107421875,
+      0.10595703125
+     ]
+    },
+    "unfinished_games": 112,
+    "games": 2048,
+    "rounds_per_game": 19.87109375,
+    "calls_per_game": 11.8798828125,
+    "replaced_per_game": 4.56396484375,
+    "changed_per_game": 2.36376953125,
+    "margin_finished_games": -16.664256198347108,
+    "per_run": [
+     {
+      "lower": 0.05859375,
+      "upper": 0.12890625
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.07421875
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.04296875
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.04296875
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.05859375
+     },
+     {
+      "lower": 0.0234375,
+      "upper": 0.1171875
+     },
+     {
+      "lower": 0.01953125,
+      "upper": 0.08203125
+     },
+     {
+      "lower": 0.02734375,
+      "upper": 0.0703125
+     }
+    ]
+   },
+   "own_phase": {
+    "win": {
+     "lower": 0.00439453125,
+     "upper": 0.17626953125,
+     "outer95": [
+      0.0,
+      0.21044921875
+     ]
+    },
+    "unfinished_games": 352,
+    "games": 2048,
+    "rounds_per_game": 30.71337890625,
+    "calls_per_game": 27.103515625,
+    "replaced_per_game": 23.3134765625,
+    "changed_per_game": 21.50341796875,
+    "margin_finished_games": -28.28360849056604,
+    "per_run": [
+     {
+      "lower": 0.00390625,
+      "upper": 0.1796875
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.1484375
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.171875
+     },
+     {
+      "lower": 0.01171875,
+      "upper": 0.18359375
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.1875
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.234375
+     },
+     {
+      "lower": 0.0078125,
+      "upper": 0.1640625
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.140625
+     }
+    ]
+   },
+   "random_phase": {
+    "win": {
+     "lower": 0.009765625,
+     "upper": 0.0751953125,
+     "outer95": [
+      0.0029296875,
+      0.09765625
+     ]
+    },
+    "unfinished_games": 134,
+    "games": 2048,
+    "rounds_per_game": 21.1865234375,
+    "calls_per_game": 13.3896484375,
+    "replaced_per_game": 6.65625,
+    "changed_per_game": 3.32080078125,
+    "margin_finished_games": -19.50783699059561,
+    "per_run": [
+     {
+      "lower": 0.01171875,
+      "upper": 0.078125
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.09765625
+     },
+     {
+      "lower": 0.0,
+      "upper": 0.05078125
+     },
+     {
+      "lower": 0.0078125,
+      "upper": 0.08203125
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.08203125
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.08984375
+     },
+     {
+      "lower": 0.02734375,
+      "upper": 0.08984375
+     },
+     {
+      "lower": 0.0078125,
+      "upper": 0.03125
+     }
+    ]
+   }
+  },
+  "random_phase": {
+   "intact": {
+    "win": {
+     "lower": 0.2421875,
+     "upper": 0.27294921875,
+     "outer95": [
+      0.20751953125,
+      0.3115234375
+     ]
+    },
+    "unfinished_games": 63,
+    "games": 2048,
+    "rounds_per_game": 15.74755859375,
+    "calls_per_game": 9.4140625,
+    "replaced_per_game": 0.0,
+    "changed_per_game": 0.0,
+    "margin_finished_games": -4.926448362720403,
+    "per_run": [
+     {
+      "lower": 0.296875,
+      "upper": 0.33203125
+     },
+     {
+      "lower": 0.2734375,
+      "upper": 0.31640625
+     },
+     {
+      "lower": 0.2265625,
+      "upper": 0.2578125
+     },
+     {
+      "lower": 0.234375,
+      "upper": 0.25390625
+     },
+     {
+      "lower": 0.234375,
+      "upper": 0.26953125
+     },
+     {
+      "lower": 0.203125,
+      "upper": 0.25390625
+     },
+     {
+      "lower": 0.24609375,
+      "upper": 0.26171875
+     },
+     {
+      "lower": 0.22265625,
+      "upper": 0.23828125
+     }
+    ]
+   },
+   "other_phase": {
+    "win": {
+     "lower": 0.12548828125,
+     "upper": 0.15673828125,
+     "outer95": [
+      0.09912109375,
+      0.18701171875
+     ]
+    },
+    "unfinished_games": 64,
+    "games": 2048,
+    "rounds_per_game": 16.39306640625,
+    "calls_per_game": 10.21875,
+    "replaced_per_game": 4.2646484375,
+    "changed_per_game": 2.29443359375,
+    "margin_finished_games": -8.857862903225806,
+    "per_run": [
+     {
+      "lower": 0.1328125,
+      "upper": 0.16796875
+     },
+     {
+      "lower": 0.16796875,
+      "upper": 0.19140625
+     },
+     {
+      "lower": 0.1171875,
+      "upper": 0.1328125
+     },
+     {
+      "lower": 0.12890625,
+      "upper": 0.15625
+     },
+     {
+      "lower": 0.140625,
+      "upper": 0.1796875
+     },
+     {
+      "lower": 0.109375,
+      "upper": 0.171875
+     },
+     {
+      "lower": 0.10546875,
+      "upper": 0.125
+     },
+     {
+      "lower": 0.1015625,
+      "upper": 0.12890625
+     }
+    ]
+   },
+   "own_phase": {
+    "win": {
+     "lower": 0.0166015625,
+     "upper": 0.1376953125,
+     "outer95": [
+      0.0078125,
+      0.16796875
+     ]
+    },
+    "unfinished_games": 248,
+    "games": 2048,
+    "rounds_per_game": 25.994140625,
+    "calls_per_game": 23.19287109375,
+    "replaced_per_game": 20.02294921875,
+    "changed_per_game": 18.80712890625,
+    "margin_finished_games": -29.267222222222223,
+    "per_run": [
+     {
+      "lower": 0.0078125,
+      "upper": 0.1640625
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.109375
+     },
+     {
+      "lower": 0.00390625,
+      "upper": 0.14453125
+     },
+     {
+      "lower": 0.01953125,
+      "upper": 0.14453125
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.09765625
+     },
+     {
+      "lower": 0.02734375,
+      "upper": 0.1484375
+     },
+     {
+      "lower": 0.02734375,
+      "upper": 0.1484375
+     },
+     {
+      "lower": 0.015625,
+      "upper": 0.14453125
+     }
+    ]
+   },
+   "random_phase": {
+    "win": {
+     "lower": 0.05419921875,
+     "upper": 0.08837890625,
+     "outer95": [
+      0.03564453125,
+      0.11279296875
+     ]
+    },
+    "unfinished_games": 70,
+    "games": 2048,
+    "rounds_per_game": 17.38916015625,
+    "calls_per_game": 12.02880859375,
+    "replaced_per_game": 5.99951171875,
+    "changed_per_game": 4.0048828125,
+    "margin_finished_games": -14.75025278058645,
+    "per_run": [
+     {
+      "lower": 0.0625,
+      "upper": 0.10546875
+     },
+     {
+      "lower": 0.08203125,
+      "upper": 0.109375
+     },
+     {
+      "lower": 0.03125,
+      "upper": 0.08203125
+     },
+     {
+      "lower": 0.0546875,
+      "upper": 0.0703125
+     },
+     {
+      "lower": 0.0703125,
+      "upper": 0.10546875
+     },
+     {
+      "lower": 0.04296875,
+      "upper": 0.0859375
+     },
+     {
+      "lower": 0.04296875,
+      "upper": 0.0703125
+     },
+     {
+      "lower": 0.046875,
+      "upper": 0.078125
+     }
+    ]
+   }
+  }
+ },
+ "losses": {
+  "standard": {
+   "other_phase": {
+    "lower": 0.13037109375,
+    "upper": 0.18359375,
+    "outer95": [
+     0.09423828125,
+     0.21826171875
+    ]
+   },
+   "own_phase": {
+    "lower": 0.1953125,
+    "upper": 0.33154296875,
+    "outer95": [
+     0.15234375,
+     0.36474609375
+    ]
+   },
+   "random_phase": {
+    "lower": 0.21875,
+    "upper": 0.28125,
+    "outer95": [
+     0.1806640625,
+     0.31787109375
+    ]
+   }
+  },
+  "other_phase": {
+   "other_phase": {
+    "lower": 0.06982421875,
+    "upper": 0.1025390625,
+    "outer95": [
+     0.0361328125,
+     0.13525390625
+    ]
+   },
+   "own_phase": {
+    "lower": 0.13623046875,
+    "upper": 0.29833984375,
+    "outer95": [
+     0.0830078125,
+     0.33544921875
+    ]
+   },
+   "random_phase": {
+    "lower": 0.24072265625,
+    "upper": 0.279296875,
+    "outer95": [
+     0.203125,
+     0.31689453125
+    ]
+   }
+  },
+  "own_phase": {
+   "other_phase": {
+    "lower": -0.0498046875,
+    "upper": 0.0654296875,
+    "outer95": [
+     -0.0771484375,
+     0.09033203125
+    ]
+   },
+   "own_phase": {
+    "lower": -0.14892578125,
+    "upper": 0.08349609375,
+    "outer95": [
+     -0.1884765625,
+     0.111328125
+    ]
+   },
+   "random_phase": {
+    "lower": -0.0478515625,
+    "upper": 0.078125,
+    "outer95": [
+     -0.0751953125,
+     0.1044921875
+    ]
+   }
+  },
+  "random_phase": {
+   "other_phase": {
+    "lower": 0.08544921875,
+    "upper": 0.1474609375,
+    "outer95": [
+     0.05078125,
+     0.1806640625
+    ]
+   },
+   "own_phase": {
+    "lower": 0.1044921875,
+    "upper": 0.25634765625,
+    "outer95": [
+     0.05908203125,
+     0.2958984375
+    ]
+   },
+   "random_phase": {
+    "lower": 0.15380859375,
+    "upper": 0.21875,
+    "outer95": [
+     0.12060546875,
+     0.2529296875
+    ]
+   }
+  }
+ },
+ "contrasts": {
+  "standard__minus__other_phase": {
+   "intact": {
+    "lower": 0.02880859375,
+    "upper": 0.0693359375,
+    "outer95": [
+     -0.021484375,
+     0.1181640625
+    ]
+   },
+   "other_phase": {
+    "lower": -0.04443359375,
+    "upper": 0.0009765625,
+    "outer95": [
+     -0.08839111328124999,
+     0.044921875
+    ]
+   },
+   "own_phase": {
+    "lower": -0.1259765625,
+    "upper": 0.1318359375,
+    "outer95": [
+     -0.15869140625,
+     0.1611328125
+    ]
+   },
+   "random_phase": {
+    "lower": 0.02880859375,
+    "upper": 0.08935546875,
+    "outer95": [
+     0.00048828125,
+     0.1201171875
+    ]
+   }
+  },
+  "standard__minus__own_phase": {
+   "intact": {
+    "lower": 0.24072265625,
+    "upper": 0.326171875,
+    "outer95": [
+     0.19677734375,
+     0.36376953125
+    ]
+   },
+   "other_phase": {
+    "lower": 0.0927734375,
+    "upper": 0.17578125,
+    "outer95": [
+     0.0517578125,
+     0.21142578125
+    ]
+   },
+   "own_phase": {
+    "lower": -0.154296875,
+    "upper": 0.12890625,
+    "outer95": [
+     -0.189453125,
+     0.15869140625
+    ]
+   },
+   "random_phase": {
+    "lower": -0.0029296875,
+    "upper": 0.10009765625,
+    "outer95": [
+     -0.03515625,
+     0.1298828125
+    ]
+   }
+  },
+  "standard__minus__random_phase": {
+   "intact": {
+    "lower": 0.0556640625,
+    "upper": 0.111328125,
+    "outer95": [
+     0.00537109375,
+     0.15771484375
+    ]
+   },
+   "other_phase": {
+    "lower": 0.01318359375,
+    "upper": 0.07275390625,
+    "outer95": [
+     -0.02587890625,
+     0.11083984375
+    ]
+   },
+   "own_phase": {
+    "lower": -0.11572265625,
+    "upper": 0.11669921875,
+    "outer95": [
+     -0.1474609375,
+     0.14697265625
+    ]
+   },
+   "random_phase": {
+    "lower": -0.01611328125,
+    "upper": 0.0556640625,
+    "outer95": [
+     -0.046875,
+     0.08740234375
+    ]
+   }
+  },
+  "other_phase__minus__own_phase": {
+   "intact": {
+    "lower": 0.1962890625,
+    "upper": 0.2724609375,
+    "outer95": [
+     0.15087890625,
+     0.31201171875
+    ]
+   },
+   "other_phase": {
+    "lower": 0.1201171875,
+    "upper": 0.19189453125,
+    "outer95": [
+     0.080078125,
+     0.22705078125
+    ]
+   },
+   "own_phase": {
+    "lower": -0.1748046875,
+    "upper": 0.1435546875,
+    "outer95": [
+     -0.208984375,
+     0.17529296875
+    ]
+   },
+   "random_phase": {
+    "lower": -0.0546875,
+    "upper": 0.03369140625,
+    "outer95": [
+     -0.07958984375,
+     0.05126953125
+    ]
+   }
+  },
+  "other_phase__minus__random_phase": {
+   "intact": {
+    "lower": 0.01123046875,
+    "upper": 0.0576171875,
+    "outer95": [
+     -0.04150390625,
+     0.1064453125
+    ]
+   },
+   "other_phase": {
+    "lower": 0.04052734375,
+    "upper": 0.0888671875,
+    "outer95": [
+     0.0,
+     0.12939453125
+    ]
+   },
+   "own_phase": {
+    "lower": -0.13623046875,
+    "upper": 0.13134765625,
+    "outer95": [
+     -0.1669921875,
+     0.1640625
+    ]
+   },
+   "random_phase": {
+    "lower": -0.06787109375,
+    "upper": -0.0107421875,
+    "outer95": [
+     -0.09423828125,
+     0.01416015625
+    ]
+   }
+  }
+ },
+ "engine": {
+  "intact": {
+   "win": {
+    "lower": 0.49609375,
+    "upper": 0.50390625,
+    "outer95": [
+     0.48828125,
+     0.51171875
+    ]
+   },
+   "unfinished_games": 2,
+   "changed_per_game": 0.0
+  },
+  "other_phase": {
+   "win": {
+    "lower": 0.2578125,
+    "upper": 0.2734375,
+    "outer95": [
+     0.2109375,
+     0.32421875
+    ]
+   },
+   "unfinished_games": 4,
+   "changed_per_game": 2.2578125
+  },
+  "own_phase": {
+   "win": {
+    "lower": 0.03125,
+    "upper": 0.1328125,
+    "outer95": [
+     0.01171875,
+     0.17578125
+    ]
+   },
+   "unfinished_games": 26,
+   "changed_per_game": 20.47265625
+  },
+  "random_phase": {
+   "win": {
+    "lower": 0.109375,
+    "upper": 0.12890625,
+    "outer95": [
+     0.0703125,
+     0.171875
+    ]
+   },
+   "unfinished_games": 5,
+   "changed_per_game": 5.1796875
+  }
+ },
+ "curves": {
+  "standard": [
+   {
+    "games": 2500,
+    "win": {
+     "lower": 0.1279296875,
+     "upper": 0.1640625,
+     "outer95": [
+      0.0859375,
+      0.20703125
+     ]
+    },
+    "unfinished_games": 37
+   },
+   {
+    "games": 5000,
+    "win": {
+     "lower": 0.2177734375,
+     "upper": 0.2421875,
+     "outer95": [
+      0.1748046875,
+      0.2900390625
+     ]
+    },
+    "unfinished_games": 25
+   },
+   {
+    "games": 7500,
+    "win": {
+     "lower": 0.2392578125,
+     "upper": 0.265625,
+     "outer95": [
+      0.1962890625,
+      0.3134765625
+     ]
+    },
+    "unfinished_games": 27
+   },
+   {
+    "games": 10000,
+    "win": {
+     "lower": 0.271484375,
+     "upper": 0.30078125,
+     "outer95": [
+      0.2236328125,
+      0.359375
+     ]
+    },
+    "unfinished_games": 30
+   },
+   {
+    "games": 12500,
+    "win": {
+     "lower": 0.265625,
+     "upper": 0.2890625,
+     "outer95": [
+      0.2197265625,
+      0.3359375
+     ]
+    },
+    "unfinished_games": 24
+   },
+   {
+    "games": 15000,
+    "win": {
+     "lower": 0.30078125,
+     "upper": 0.3203125,
+     "outer95": [
+      0.2490234375,
+      0.3740234375
+     ]
+    },
+    "unfinished_games": 20
+   },
+   {
+    "games": 17500,
+    "win": {
+     "lower": 0.306640625,
+     "upper": 0.3388671875,
+     "outer95": [
+      0.26171875,
+      0.3818359375
+     ]
+    },
+    "unfinished_games": 33
+   },
+   {
+    "games": 20000,
+    "win": {
+     "lower": 0.3154296875,
+     "upper": 0.34375,
+     "outer95": [
+      0.265625,
+      0.39453125
+     ]
+    },
+    "unfinished_games": 29
+   },
+   {
+    "games": 22500,
+    "win": {
+     "lower": 0.322265625,
+     "upper": 0.3486328125,
+     "outer95": [
+      0.2685546875,
+      0.4013671875
+     ]
+    },
+    "unfinished_games": 27
+   },
+   {
+    "games": 25000,
+    "win": {
+     "lower": 0.32421875,
+     "upper": 0.353515625,
+     "outer95": [
+      0.2744140625,
+      0.4052734375
+     ]
+    },
+    "unfinished_games": 30
+   }
+  ],
+  "other_phase": [
+   {
+    "games": 2500,
+    "win": {
+     "lower": 0.1650390625,
+     "upper": 0.2060546875,
+     "outer95": [
+      0.125,
+      0.2607421875
+     ]
+    },
+    "unfinished_games": 42
+   },
+   {
+    "games": 5000,
+    "win": {
+     "lower": 0.201171875,
+     "upper": 0.2373046875,
+     "outer95": [
+      0.1630859375,
+      0.283203125
+     ]
+    },
+    "unfinished_games": 37
+   },
+   {
+    "games": 7500,
+    "win": {
+     "lower": 0.21875,
+     "upper": 0.2451171875,
+     "outer95": [
+      0.1767578125,
+      0.2900390625
+     ]
+    },
+    "unfinished_games": 27
+   },
+   {
+    "games": 10000,
+    "win": {
+     "lower": 0.244140625,
+     "upper": 0.2666015625,
+     "outer95": [
+      0.19921875,
+      0.314453125
+     ]
+    },
+    "unfinished_games": 23
+   },
+   {
+    "games": 12500,
+    "win": {
+     "lower": 0.2783203125,
+     "upper": 0.2919921875,
+     "outer95": [
+      0.234375,
+      0.3369140625
+     ]
+    },
+    "unfinished_games": 14
+   },
+   {
+    "games": 15000,
+    "win": {
+     "lower": 0.26171875,
+     "upper": 0.279296875,
+     "outer95": [
+      0.2158203125,
+      0.3291015625
+     ]
+    },
+    "unfinished_games": 18
+   },
+   {
+    "games": 17500,
+    "win": {
+     "lower": 0.2685546875,
+     "upper": 0.2880859375,
+     "outer95": [
+      0.22265625,
+      0.3369140625
+     ]
+    },
+    "unfinished_games": 20
+   },
+   {
+    "games": 20000,
+    "win": {
+     "lower": 0.275390625,
+     "upper": 0.287109375,
+     "outer95": [
+      0.2314453125,
+      0.333984375
+     ]
+    },
+    "unfinished_games": 12
+   },
+   {
+    "games": 22500,
+    "win": {
+     "lower": 0.302734375,
+     "upper": 0.322265625,
+     "outer95": [
+      0.25390625,
+      0.375
+     ]
+    },
+    "unfinished_games": 20
+   },
+   {
+    "games": 25000,
+    "win": {
+     "lower": 0.2705078125,
+     "upper": 0.28515625,
+     "outer95": [
+      0.22265625,
+      0.3349609375
+     ]
+    },
+    "unfinished_games": 15
+   }
+  ],
+  "own_phase": [
+   {
+    "games": 2500,
+    "win": {
+     "lower": 0.0205078125,
+     "upper": 0.083984375,
+     "outer95": [
+      0.0078125,
+      0.1201171875
+     ]
+    },
+    "unfinished_games": 65
+   },
+   {
+    "games": 5000,
+    "win": {
+     "lower": 0.03125,
+     "upper": 0.0908203125,
+     "outer95": [
+      0.013671875,
+      0.12014160156249787
+     ]
+    },
+    "unfinished_games": 61
+   },
+   {
+    "games": 7500,
+    "win": {
+     "lower": 0.0224609375,
+     "upper": 0.0830078125,
+     "outer95": [
+      0.0087890625,
+      0.115234375
+     ]
+    },
+    "unfinished_games": 62
+   },
+   {
+    "games": 10000,
+    "win": {
+     "lower": 0.025390625,
+     "upper": 0.0810546875,
+     "outer95": [
+      0.0107421875,
+      0.111328125
+     ]
+    },
+    "unfinished_games": 57
+   },
+   {
+    "games": 12500,
+    "win": {
+     "lower": 0.0244140625,
+     "upper": 0.0849609375,
+     "outer95": [
+      0.009765625,
+      0.1181640625
+     ]
+    },
+    "unfinished_games": 62
+   },
+   {
+    "games": 15000,
+    "win": {
+     "lower": 0.03515625,
+     "upper": 0.078125,
+     "outer95": [
+      0.0166015625,
+      0.109375
+     ]
+    },
+    "unfinished_games": 44
+   },
+   {
+    "games": 17500,
+    "win": {
+     "lower": 0.0302734375,
+     "upper": 0.087890625,
+     "outer95": [
+      0.013671875,
+      0.1162109375
+     ]
+    },
+    "unfinished_games": 59
+   },
+   {
+    "games": 20000,
+    "win": {
+     "lower": 0.03515625,
+     "upper": 0.09375,
+     "outer95": [
+      0.0166015625,
+      0.12600097656249787
+     ]
+    },
+    "unfinished_games": 60
+   },
+   {
+    "games": 22500,
+    "win": {
+     "lower": 0.03515625,
+     "upper": 0.0849609375,
+     "outer95": [
+      0.0185546875,
+      0.1162109375
+     ]
+    },
+    "unfinished_games": 51
+   },
+   {
+    "games": 25000,
+    "win": {
+     "lower": 0.0244140625,
+     "upper": 0.0859375,
+     "outer95": [
+      0.0107421875,
+      0.123046875
+     ]
+    },
+    "unfinished_games": 63
+   }
+  ],
+  "random_phase": [
+   {
+    "games": 2500,
+    "win": {
+     "lower": 0.1123046875,
+     "upper": 0.162109375,
+     "outer95": [
+      0.0693359375,
+      0.2099609375
+     ]
+    },
+    "unfinished_games": 51
+   },
+   {
+    "games": 5000,
+    "win": {
+     "lower": 0.1240234375,
+     "upper": 0.158203125,
+     "outer95": [
+      0.0859375,
+      0.20703125
+     ]
+    },
+    "unfinished_games": 35
+   },
+   {
+    "games": 7500,
+    "win": {
+     "lower": 0.1826171875,
+     "upper": 0.208984375,
+     "outer95": [
+      0.140625,
+      0.2568359375
+     ]
+    },
+    "unfinished_games": 27
+   },
+   {
+    "games": 10000,
+    "win": {
+     "lower": 0.1865234375,
+     "upper": 0.224609375,
+     "outer95": [
+      0.1455078125,
+      0.2744140625
+     ]
+    },
+    "unfinished_games": 39
+   },
+   {
+    "games": 12500,
+    "win": {
+     "lower": 0.19140625,
+     "upper": 0.2392578125,
+     "outer95": [
+      0.146484375,
+      0.291015625
+     ]
+    },
+    "unfinished_games": 49
+   },
+   {
+    "games": 15000,
+    "win": {
+     "lower": 0.2119140625,
+     "upper": 0.2509765625,
+     "outer95": [
+      0.16796875,
+      0.30078125
+     ]
+    },
+    "unfinished_games": 40
+   },
+   {
+    "games": 17500,
+    "win": {
+     "lower": 0.1884765625,
+     "upper": 0.234375,
+     "outer95": [
+      0.138671875,
+      0.2890625
+     ]
+    },
+    "unfinished_games": 47
+   },
+   {
+    "games": 20000,
+    "win": {
+     "lower": 0.1953125,
+     "upper": 0.2314453125,
+     "outer95": [
+      0.1474609375,
+      0.287109375
+     ]
+    },
+    "unfinished_games": 37
+   },
+   {
+    "games": 22500,
+    "win": {
+     "lower": 0.1943359375,
+     "upper": 0.23828125,
+     "outer95": [
+      0.154296875,
+      0.283203125
+     ]
+    },
+    "unfinished_games": 45
+   },
+   {
+    "games": 25000,
+    "win": {
+     "lower": 0.193359375,
+     "upper": 0.2333984375,
+     "outer95": [
+      0.1494140625,
+      0.2880859375
+     ]
+    },
+    "unfinished_games": 41
+   }
+  ]
+ },
+ "training": {
+  "standard": {
+   "runs": 8,
+   "mean": {
+    "natural_share_last": 0.9757,
+    "rounds_last": 13.71475,
+    "vp_winner_last": 30.018900000000002,
+    "calls_per_game_last": 18.2815,
+    "replaced_per_game_last": 0.0,
+    "changed_per_game_last": 0.0,
+    "natural_share_all": 0.9488150000000001,
+    "elapsed_h": 0.4976041666666666
+   },
+   "per_run": [
+    {
+     "natural_share_last": 0.9624,
+     "rounds_last": 13.5884,
+     "vp_winner_last": 28.1968,
+     "calls_per_game_last": 17.3696,
+     "replaced_per_game_last": 0.0,
+     "changed_per_game_last": 0.0,
+     "natural_share_all": 0.9606,
+     "elapsed_h": 0.4716666666666667
+    },
+    {
+     "natural_share_last": 0.984,
+     "rounds_last": 13.5824,
+     "vp_winner_last": 30.3044,
+     "calls_per_game_last": 18.0696,
+     "replaced_per_game_last": 0.0,
+     "changed_per_game_last": 0.0,
+     "natural_share_all": 0.95048,
+     "elapsed_h": 0.5111111111111111
+    },
+    {
+     "natural_share_last": 0.9724,
+     "rounds_last": 13.842,
+     "vp_winner_last": 30.3356,
+     "calls_per_game_last": 17.9568,
+     "replaced_per_game_last": 0.0,
+     "changed_per_game_last": 0.0,
+     "natural_share_all": 0.94188,
+     "elapsed_h": 0.5319444444444444
+    },
+    {
+     "natural_share_last": 0.9804,
+     "rounds_last": 13.526,
+     "vp_winner_last": 30.1112,
+     "calls_per_game_last": 17.8064,
+     "replaced_per_game_last": 0.0,
+     "changed_per_game_last": 0.0,
+     "natural_share_all": 0.94048,
+     "elapsed_h": 0.4736111111111111
+    },
+    {
+     "natural_share_last": 0.9792,
+     "rounds_last": 13.6996,
+     "vp_winner_last": 30.5892,
+     "calls_per_game_last": 19.0976,
+     "replaced_per_game_last": 0.0,
+     "changed_per_game_last": 0.0,
+     "natural_share_all": 0.95532,
+     "elapsed_h": 0.4825
+    },
+    {
+     "natural_share_last": 0.974,
+     "rounds_last": 13.8604,
+     "vp_winner_last": 30.5428,
+     "calls_per_game_last": 18.988,
+     "replaced_per_game_last": 0.0,
+     "changed_per_game_last": 0.0,
+     "natural_share_all": 0.959,
+     "elapsed_h": 0.5341666666666667
+    },
+    {
+     "natural_share_last": 0.9772,
+     "rounds_last": 14.0632,
+     "vp_winner_last": 30.4852,
+     "calls_per_game_last": 19.1776,
+     "replaced_per_game_last": 0.0,
+     "changed_per_game_last": 0.0,
+     "natural_share_all": 0.92792,
+     "elapsed_h": 0.5030555555555556
+    },
+    {
+     "natural_share_last": 0.976,
+     "rounds_last": 13.556,
+     "vp_winner_last": 29.586,
+     "calls_per_game_last": 17.7864,
+     "replaced_per_game_last": 0.0,
+     "changed_per_game_last": 0.0,
+     "natural_share_all": 0.95484,
+     "elapsed_h": 0.4727777777777778
+    }
+   ]
+  },
+  "other_phase": {
+   "runs": 8,
+   "mean": {
+    "natural_share_last": 0.9762500000000001,
+    "rounds_last": 18.3389,
+    "vp_winner_last": 34.49085,
+    "calls_per_game_last": 33.76689999999999,
+    "replaced_per_game_last": 15.041799999999999,
+    "changed_per_game_last": 9.0016,
+    "natural_share_all": 0.94023,
+    "elapsed_h": 0.7740625
+   },
+   "per_run": [
+    {
+     "natural_share_last": 0.974,
+     "rounds_last": 18.358,
+     "vp_winner_last": 34.1016,
+     "calls_per_game_last": 33.6344,
+     "replaced_per_game_last": 15.0564,
+     "changed_per_game_last": 9.0084,
+     "natural_share_all": 0.93284,
+     "elapsed_h": 0.7619444444444444
+    },
+    {
+     "natural_share_last": 0.97,
+     "rounds_last": 18.6464,
+     "vp_winner_last": 34.8612,
+     "calls_per_game_last": 33.9608,
+     "replaced_per_game_last": 15.1016,
+     "changed_per_game_last": 9.2532,
+     "natural_share_all": 0.94048,
+     "elapsed_h": 0.7272222222222222
+    },
+    {
+     "natural_share_last": 0.99,
+     "rounds_last": 17.7144,
+     "vp_winner_last": 34.2556,
+     "calls_per_game_last": 33.6048,
+     "replaced_per_game_last": 14.934,
+     "changed_per_game_last": 9.2504,
+     "natural_share_all": 0.95608,
+     "elapsed_h": 0.7513888888888889
+    },
+    {
+     "natural_share_last": 0.9744,
+     "rounds_last": 18.6724,
+     "vp_winner_last": 34.9492,
+     "calls_per_game_last": 32.416,
+     "replaced_per_game_last": 14.4296,
+     "changed_per_game_last": 8.4556,
+     "natural_share_all": 0.92868,
+     "elapsed_h": 0.7638888888888888
+    },
+    {
+     "natural_share_last": 0.9776,
+     "rounds_last": 18.2492,
+     "vp_winner_last": 35.1304,
+     "calls_per_game_last": 33.0248,
+     "replaced_per_game_last": 14.77,
+     "changed_per_game_last": 8.8712,
+     "natural_share_all": 0.94288,
+     "elapsed_h": 0.7819444444444444
+    },
+    {
+     "natural_share_last": 0.9812,
+     "rounds_last": 17.904,
+     "vp_winner_last": 33.3776,
+     "calls_per_game_last": 34.5896,
+     "replaced_per_game_last": 15.3768,
+     "changed_per_game_last": 8.8372,
+     "natural_share_all": 0.93964,
+     "elapsed_h": 0.8144444444444444
+    },
+    {
+     "natural_share_last": 0.9792,
+     "rounds_last": 18.626,
+     "vp_winner_last": 34.4028,
+     "calls_per_game_last": 34.4656,
+     "replaced_per_game_last": 15.308,
+     "changed_per_game_last": 9.0692,
+     "natural_share_all": 0.9388,
+     "elapsed_h": 0.8194444444444444
+    },
+    {
+     "natural_share_last": 0.9636,
+     "rounds_last": 18.5408,
+     "vp_winner_last": 34.8484,
+     "calls_per_game_last": 34.4392,
+     "replaced_per_game_last": 15.358,
+     "changed_per_game_last": 9.2676,
+     "natural_share_all": 0.94244,
+     "elapsed_h": 0.7722222222222223
+    }
+   ]
+  },
+  "own_phase": {
+   "runs": 8,
+   "mean": {
+    "natural_share_last": 0.09054999999999999,
+    "rounds_last": 29.176399999999997,
+    "vp_winner_last": 10.47335,
+    "calls_per_game_last": 74.3198,
+    "replaced_per_game_last": 48.956199999999995,
+    "changed_per_game_last": 39.99735,
+    "natural_share_all": 0.06797,
+    "elapsed_h": 0.8355208333333333
+   },
+   "per_run": [
+    {
+     "natural_share_last": 0.096,
+     "rounds_last": 29.0384,
+     "vp_winner_last": 10.37,
+     "calls_per_game_last": 74.8832,
+     "replaced_per_game_last": 49.7472,
+     "changed_per_game_last": 40.5532,
+     "natural_share_all": 0.0714,
+     "elapsed_h": 0.7961111111111111
+    },
+    {
+     "natural_share_last": 0.0296,
+     "rounds_last": 29.758,
+     "vp_winner_last": 8.6868,
+     "calls_per_game_last": 76.528,
+     "replaced_per_game_last": 50.9424,
+     "changed_per_game_last": 40.3788,
+     "natural_share_all": 0.02452,
+     "elapsed_h": 0.9069444444444444
+    },
+    {
+     "natural_share_last": 0.1932,
+     "rounds_last": 28.2568,
+     "vp_winner_last": 13.6388,
+     "calls_per_game_last": 70.4312,
+     "replaced_per_game_last": 45.2068,
+     "changed_per_game_last": 38.3076,
+     "natural_share_all": 0.1534,
+     "elapsed_h": 0.8186111111111111
+    },
+    {
+     "natural_share_last": 0.114,
+     "rounds_last": 28.9816,
+     "vp_winner_last": 11.8548,
+     "calls_per_game_last": 70.2416,
+     "replaced_per_game_last": 46.418,
+     "changed_per_game_last": 37.2868,
+     "natural_share_all": 0.089,
+     "elapsed_h": 0.8313888888888888
+    },
+    {
+     "natural_share_last": 0.0848,
+     "rounds_last": 29.2772,
+     "vp_winner_last": 10.6652,
+     "calls_per_game_last": 73.0864,
+     "replaced_per_game_last": 48.1604,
+     "changed_per_game_last": 38.5328,
+     "natural_share_all": 0.04784,
+     "elapsed_h": 0.8713888888888889
+    },
+    {
+     "natural_share_last": 0.0508,
+     "rounds_last": 29.5164,
+     "vp_winner_last": 9.156,
+     "calls_per_game_last": 77.0888,
+     "replaced_per_game_last": 51.024,
+     "changed_per_game_last": 41.6784,
+     "natural_share_all": 0.02816,
+     "elapsed_h": 0.8208333333333333
+    },
+    {
+     "natural_share_last": 0.0716,
+     "rounds_last": 29.3232,
+     "vp_winner_last": 9.672,
+     "calls_per_game_last": 78.0696,
+     "replaced_per_game_last": 50.6704,
+     "changed_per_game_last": 41.9052,
+     "natural_share_all": 0.04872,
+     "elapsed_h": 0.7972222222222223
+    },
+    {
+     "natural_share_last": 0.0844,
+     "rounds_last": 29.2596,
+     "vp_winner_last": 9.7432,
+     "calls_per_game_last": 74.2296,
+     "replaced_per_game_last": 49.4804,
+     "changed_per_game_last": 41.336,
+     "natural_share_all": 0.08072,
+     "elapsed_h": 0.8416666666666667
+    }
+   ]
+  },
+  "random_phase": {
+   "runs": 8,
+   "mean": {
+    "natural_share_last": 0.9489,
+    "rounds_last": 16.844,
+    "vp_winner_last": 27.03785,
+    "calls_per_game_last": 26.3261,
+    "replaced_per_game_last": 13.1654,
+    "changed_per_game_last": 9.1541,
+    "natural_share_all": 0.917945,
+    "elapsed_h": 0.5679166666666666
+   },
+   "per_run": [
+    {
+     "natural_share_last": 0.9548,
+     "rounds_last": 16.8136,
+     "vp_winner_last": 27.2676,
+     "calls_per_game_last": 26.044,
+     "replaced_per_game_last": 13.0288,
+     "changed_per_game_last": 9.1132,
+     "natural_share_all": 0.92668,
+     "elapsed_h": 0.5761111111111111
+    },
+    {
+     "natural_share_last": 0.9428,
+     "rounds_last": 16.7828,
+     "vp_winner_last": 27.0548,
+     "calls_per_game_last": 26.1224,
+     "replaced_per_game_last": 13.1148,
+     "changed_per_game_last": 9.1052,
+     "natural_share_all": 0.92228,
+     "elapsed_h": 0.5627777777777778
+    },
+    {
+     "natural_share_last": 0.944,
+     "rounds_last": 17.916,
+     "vp_winner_last": 28.3528,
+     "calls_per_game_last": 29.5952,
+     "replaced_per_game_last": 14.7676,
+     "changed_per_game_last": 10.3964,
+     "natural_share_all": 0.91084,
+     "elapsed_h": 0.6216666666666667
+    },
+    {
+     "natural_share_last": 0.9588,
+     "rounds_last": 16.4548,
+     "vp_winner_last": 26.9144,
+     "calls_per_game_last": 25.7256,
+     "replaced_per_game_last": 12.848,
+     "changed_per_game_last": 9.1832,
+     "natural_share_all": 0.94636,
+     "elapsed_h": 0.5711111111111111
+    },
+    {
+     "natural_share_last": 0.9436,
+     "rounds_last": 17.1968,
+     "vp_winner_last": 26.7036,
+     "calls_per_game_last": 26.1336,
+     "replaced_per_game_last": 13.0484,
+     "changed_per_game_last": 8.8656,
+     "natural_share_all": 0.89628,
+     "elapsed_h": 0.6213888888888889
+    },
+    {
+     "natural_share_last": 0.946,
+     "rounds_last": 16.4436,
+     "vp_winner_last": 26.1524,
+     "calls_per_game_last": 25.0528,
+     "replaced_per_game_last": 12.4956,
+     "changed_per_game_last": 8.2776,
+     "natural_share_all": 0.88796,
+     "elapsed_h": 0.5486111111111112
+    },
+    {
+     "natural_share_last": 0.9604,
+     "rounds_last": 16.2968,
+     "vp_winner_last": 26.8848,
+     "calls_per_game_last": 25.0816,
+     "replaced_per_game_last": 12.5108,
+     "changed_per_game_last": 8.8028,
+     "natural_share_all": 0.92936,
+     "elapsed_h": 0.49805555555555553
+    },
+    {
+     "natural_share_last": 0.9408,
+     "rounds_last": 16.8476,
+     "vp_winner_last": 26.9724,
+     "calls_per_game_last": 26.8536,
+     "replaced_per_game_last": 13.5092,
+     "changed_per_game_last": 9.4888,
+     "natural_share_all": 0.9238,
+     "elapsed_h": 0.5436111111111112
+    }
+   ]
+  }
+ }
+}

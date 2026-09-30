@@ -1,0 +1,38 @@
+Device: cpu
+Agents: ['ppo', 'ppo2', 'ava']
+Loaded PPO checkpoint: results/rerun_20260804/e2_std_stage1_s3/checkpoints/ckpt_final.pt  (step=5013504)
+Loaded PPO2 checkpoint: results/rerun_20260804/e2_abl_stage1_s3/checkpoints/ckpt_final.pt  (step=5013504)
+  99/996 games | elapsed 35s
+  198/996 games | elapsed 69s
+  297/996 games | elapsed 103s
+  396/996 games | elapsed 137s
+  495/996 games | elapsed 172s
+  594/996 games | elapsed 208s
+  693/996 games | elapsed 246s
+  792/996 games | elapsed 282s
+  891/996 games | elapsed 319s
+  990/996 games | elapsed 356s
+
+============================================================
+  Evaluation: 996 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ppo   ] : 0.971 ± 0.011  [0.958, 0.980]
+    agent_1 [ppo2  ] : 0.026 ± 0.010  [0.018, 0.038]
+    agent_2 [ava   ] : 0.003 ± 0.004  [0.001, 0.009]
+
+  Seat win rates: seat0=0.330  seat1=0.330  seat2=0.339 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 47.1 ± 6.0
+    player_1 [ppo2  ] : 29.7 ± 7.2
+    player_2 [ava   ] : 18.7 ± 8.6
+
+  Mean game length : 251.3 ± 52.1 steps
+  Elapsed          : 357.9s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/rerun_20260804/e2_crossplay/stage1_s3_standard/eval_20260806_224420.json

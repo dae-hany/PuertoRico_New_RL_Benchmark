@@ -1,0 +1,158 @@
+{
+ "ava3_std": {
+  "env_mode": "standard",
+  "commit": "8e42e09",
+  "n_games": 600,
+  "n_decks": 100,
+  "decks_with_identical_seatings": 100,
+  "steps": {
+   "mean": 480.48,
+   "ci95": [
+    472.19,
+    488.07
+   ]
+  },
+  "rounds": {
+   "mean": 18.16,
+   "ci95": [
+    18.0,
+    18.32
+   ]
+  },
+  "win_vp": {
+   "mean": 44.36,
+   "ci95": [
+    42.93,
+    45.81
+   ]
+  },
+  "mean_vp": {
+   "mean": 36.48,
+   "ci95": [
+    35.35,
+    37.61
+   ]
+  },
+  "rounds_min_max": [
+   16,
+   20
+  ]
+ },
+ "ava3_abl": {
+  "env_mode": "aoe_ablation",
+  "commit": "8e42e09",
+  "n_games": 600,
+  "n_decks": 100,
+  "decks_with_identical_seatings": 100,
+  "steps": {
+   "mean": 358.43,
+   "ci95": [
+    354.03,
+    362.93
+   ]
+  },
+  "rounds": {
+   "mean": 37.41,
+   "ci95": [
+    37.03,
+    37.76
+   ]
+  },
+  "win_vp": {
+   "mean": 60.4,
+   "ci95": [
+    59.19,
+    61.58
+   ]
+  },
+  "mean_vp": {
+   "mean": 52.25,
+   "ci95": [
+    51.19,
+    53.17
+   ]
+  },
+  "rounds_min_max": [
+   31,
+   41
+  ]
+ },
+ "ppo3_std_s0": {
+  "env_mode": "standard",
+  "commit": "8e42e09",
+  "n_games": 600,
+  "n_decks": 100,
+  "decks_with_identical_seatings": 100,
+  "steps": {
+   "mean": 223.69,
+   "ci95": [
+    215.55,
+    232.13
+   ]
+  },
+  "rounds": {
+   "mean": 15.74,
+   "ci95": [
+    15.49,
+    15.99
+   ]
+  },
+  "win_vp": {
+   "mean": 44.19,
+   "ci95": [
+    43.37,
+    45.03
+   ]
+  },
+  "mean_vp": {
+   "mean": 38.27,
+   "ci95": [
+    37.68,
+    38.86
+   ]
+  },
+  "rounds_min_max": [
+   14,
+   20
+  ]
+ },
+ "ppo3_abl_s0": {
+  "env_mode": "aoe_ablation",
+  "commit": "8e42e09",
+  "n_games": 600,
+  "n_decks": 100,
+  "decks_with_identical_seatings": 100,
+  "steps": {
+   "mean": 187.56,
+   "ci95": [
+    181.82,
+    193.56
+   ]
+  },
+  "rounds": {
+   "mean": 29.0,
+   "ci95": [
+    28.26,
+    29.82
+   ]
+  },
+  "win_vp": {
+   "mean": 49.78,
+   "ci95": [
+    48.65,
+    51.01
+   ]
+  },
+  "mean_vp": {
+   "mean": 43.24,
+   "ci95": [
+    42.62,
+    43.89
+   ]
+  },
+  "rounds_min_max": [
+   23,
+   44
+  ]
+ }
+}

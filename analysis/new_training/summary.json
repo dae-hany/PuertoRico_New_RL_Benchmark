@@ -1,0 +1,163 @@
+{
+ "n_decks": 128,
+ "games_per_policy_mode": 768,
+ "intact_win_rate": {
+  "standard": {
+   "mean": 0.92,
+   "seeds": [
+    0.898,
+    0.885,
+    0.956,
+    0.917,
+    0.943
+   ]
+  },
+  "selector_only": {
+   "mean": 0.613,
+   "seeds": [
+    0.672,
+    0.581,
+    0.706,
+    0.56,
+    0.544
+   ]
+  },
+  "nonselector_default": {
+   "mean": 0.49,
+   "seeds": [
+    0.63,
+    0.417,
+    0.479,
+    0.607,
+    0.318
+   ]
+  },
+  "ownphase_default": {
+   "mean": 0.81,
+   "seeds": [
+    0.867,
+    0.75,
+    0.706,
+    0.859,
+    0.867
+   ]
+  },
+  "random_phase": {
+   "mean": 0.741,
+   "seeds": [
+    0.758,
+    0.828,
+    0.74,
+    0.635,
+    0.742
+   ]
+  }
+ },
+ "contrasts_intact": {
+  "S-N": {
+   "diff": 0.43,
+   "ci95": [
+    0.322,
+    0.54
+   ]
+  },
+  "S-O": {
+   "diff": 0.11,
+   "ci95": [
+    0.042,
+    0.183
+   ]
+  },
+  "S-R": {
+   "diff": 0.179,
+   "ci95": [
+    0.115,
+    0.249
+   ]
+  },
+  "S-A": {
+   "diff": 0.307,
+   "ci95": [
+    0.238,
+    0.376
+   ]
+  },
+  "N-A": {
+   "diff": -0.122,
+   "ci95": [
+    -0.247,
+    0.001
+   ]
+  },
+  "N-O": {
+   "diff": -0.32,
+   "ci95": [
+    -0.443,
+    -0.197
+   ]
+  },
+  "N-R": {
+   "diff": -0.251,
+   "ci95": [
+    -0.373,
+    -0.13
+   ]
+  }
+ },
+ "contrasts_as_trained": {
+  "S:intact_d1-N:nonselector_d1": {
+   "diff": 0.233,
+   "ci95": [
+    0.181,
+    0.286
+   ]
+  },
+  "N:nonselector_d1-A:intact_d1": {
+   "diff": 0.074,
+   "ci95": [
+    -0.002,
+    0.148
+   ]
+  }
+ },
+ "by_mode_mean": {
+  "standard": {
+   "intact_d1": 0.92,
+   "nonselector_d1": 0.315,
+   "own_phase_d1": 0.475,
+   "random_phase_d1": 0.172
+  },
+  "selector_only": {
+   "intact_d1": 0.613,
+   "nonselector_d1": 0.287,
+   "own_phase_d1": 0.235,
+   "random_phase_d1": 0.088
+  },
+  "nonselector_default": {
+   "intact_d1": 0.49,
+   "nonselector_d1": 0.686,
+   "own_phase_d1": 0.092,
+   "random_phase_d1": 0.122
+  },
+  "ownphase_default": {
+   "intact_d1": 0.81,
+   "nonselector_d1": 0.0,
+   "own_phase_d1": 0.77,
+   "random_phase_d1": 0.309
+  },
+  "random_phase": {
+   "intact_d1": 0.741,
+   "nonselector_d1": 0.127,
+   "own_phase_d1": 0.58,
+   "random_phase_d1": 0.234
+  }
+ },
+ "intact_split_win_share": {
+  "standard": 0.92,
+  "selector_only": 0.611,
+  "nonselector_default": 0.488,
+  "ownphase_default": 0.809,
+  "random_phase": 0.739
+ },
+ "unfinished_games": {}
+}

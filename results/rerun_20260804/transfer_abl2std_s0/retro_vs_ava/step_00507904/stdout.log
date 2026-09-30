@@ -1,0 +1,37 @@
+Device: cpu
+Agents: ['ppo', 'ava', 'ava']
+Loaded PPO checkpoint: results/rerun_20260804/transfer_abl2std_s0/checkpoints/ckpt_00507904.pt  (step=507904)
+  30/300 games | elapsed 7s
+  60/300 games | elapsed 15s
+  90/300 games | elapsed 22s
+  120/300 games | elapsed 29s
+  150/300 games | elapsed 35s
+  180/300 games | elapsed 42s
+  210/300 games | elapsed 48s
+  240/300 games | elapsed 54s
+  270/300 games | elapsed 61s
+  300/300 games | elapsed 68s
+
+============================================================
+  Evaluation: 300 games
+============================================================
+
+  Win rates (95% CI, Wilson)  — seats rotated over all 6 permutations:
+    agent_0 [ppo   ] : 0.713 ± 0.051  [0.660, 0.762]
+    agent_1 [ava   ] : 0.143 ± 0.040  [0.108, 0.188]
+    agent_2 [ava   ] : 0.143 ± 0.040  [0.108, 0.188]
+
+  Seat win rates: seat0=0.313  seat1=0.353  seat2=0.333 (mixes all agents → deviation from 0.333 = seat advantage)
+
+  Mean VP ± std:
+    player_0 [ppo   ] : 47.7 ± 8.9
+    player_1 [ava   ] : 34.8 ± 11.5
+    player_2 [ava   ] : 34.8 ± 11.5
+
+  Mean game length : 394.8 ± 68.3 steps
+  Elapsed          : 67.9s
+
+  Sum of win rates : 1.000  ✓  (tie games: 0)
+============================================================
+
+  Results saved → results/rerun_20260804/transfer_abl2std_s0/retro_vs_ava/step_00507904/eval_20260807_103331.json

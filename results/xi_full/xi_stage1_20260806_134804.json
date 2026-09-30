@@ -1,0 +1,8783 @@
+{
+  "protocol": "A3 full measurement (locked db7d77e)",
+  "stage": 1,
+  "K": 48,
+  "seed": 0,
+  "champion": null,
+  "summary": {
+    "n_states": 300,
+    "xi_total_win": {
+      "median": 0.0,
+      "mean": 0.026996527777777786,
+      "se": 0.006865588709828865,
+      "n": 600,
+      "frac_pos": 0.255,
+      "median_by_role": {
+        "Builder": 0.0,
+        "Captain": 0.0,
+        "Craftsman": 0.0,
+        "Mayor": 0.0,
+        "Settler": 0.0,
+        "Trader": 0.0
+      }
+    },
+    "xi_total_vp": {
+      "median": 0.0,
+      "mean": 0.5143055555555556,
+      "se": 0.09853914072924747,
+      "n": 600,
+      "frac_pos": 0.41333333333333333,
+      "median_by_role": {
+        "Builder": 0.0,
+        "Captain": 0.0,
+        "Craftsman": 0.0,
+        "Mayor": 1.6145833333333357,
+        "Settler": 0.0,
+        "Trader": 0.0
+      }
+    },
+    "xi_choice_win": {
+      "median": 0.0,
+      "mean": -0.003836805555555555,
+      "se": 0.004595469987396332,
+      "n": 600,
+      "frac_pos": 0.155,
+      "median_by_role": {
+        "Builder": 0.0,
+        "Captain": 0.0,
+        "Craftsman": 0.0,
+        "Mayor": 0.0,
+        "Settler": 0.0,
+        "Trader": 0.0
+      }
+    },
+    "xi_choice_vp": {
+      "median": 0.0,
+      "mean": -0.04215277777777776,
+      "se": 0.07098013512956869,
+      "n": 600,
+      "frac_pos": 0.21833333333333332,
+      "median_by_role": {
+        "Builder": 0.0,
+        "Captain": 0.0,
+        "Craftsman": 0.0,
+        "Mayor": -0.07291666666666607,
+        "Settler": 0.0,
+        "Trader": 0.0
+      }
+    },
+    "xi_material_win_median_by_role": {
+      "Builder": 0.0,
+      "Captain": 0.0,
+      "Craftsman": 0.0,
+      "Mayor": 0.0,
+      "Settler": 0.0,
+      "Trader": 0.0
+    },
+    "craftsman_choice_placebo_max_abs": 0.0,
+    "selector_xi_total_win_mean": -0.05399305555555555
+  },
+  "rows": [
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.13541666666666669,
+        -0.11458333333333337
+      ],
+      "xi_total_vp": [
+        -0.2916666666666643,
+        -1.6041666666666643
+      ],
+      "xi_choice_win": [
+        0.13541666666666669,
+        -0.11458333333333337
+      ],
+      "xi_choice_vp": [
+        -0.2916666666666643,
+        -1.6041666666666643
+      ],
+      "xi_total_win_sel": -0.020833333333333332,
+      "xi_choice_win_sel": -0.020833333333333332
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 11,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.020833333333333332,
+        -0.02083333333333337
+      ],
+      "xi_total_vp": [
+        -1.0416666666666643,
+        -0.6875
+      ],
+      "xi_choice_win": [
+        0.020833333333333332,
+        -0.02083333333333337
+      ],
+      "xi_choice_vp": [
+        -1.0416666666666643,
+        -0.6875
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 13,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.05208333333333337,
+        0.05208333333333326
+      ],
+      "xi_total_vp": [
+        0.020833333333335702,
+        -0.7083333333333357
+      ],
+      "xi_choice_win": [
+        -0.05208333333333337,
+        0.05208333333333326
+      ],
+      "xi_choice_vp": [
+        0.020833333333335702,
+        -0.7083333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 6,
+      "phase_len": {
+        "real": 24,
+        "cf_a": 11,
+        "cf_b": 24
+      },
+      "nonsel_decisions_real": 15,
+      "xi_total_win": [
+        0.0,
+        0.28125
+      ],
+      "xi_total_vp": [
+        2.583333333333334,
+        3.6666666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.15625
+      ],
+      "xi_choice_vp": [
+        0.0,
+        -2.2083333333333357
+      ],
+      "xi_total_win_sel": -0.28125,
+      "xi_choice_win_sel": 0.15625
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 11,
+      "phase_len": {
+        "real": 36,
+        "cf_a": 0,
+        "cf_b": 36
+      },
+      "nonsel_decisions_real": 24,
+      "xi_total_win": [
+        0.3333333333333333,
+        0.0
+      ],
+      "xi_total_vp": [
+        6.395833333333336,
+        1.0
+      ],
+      "xi_choice_win": [
+        -0.3958333333333333,
+        0.0
+      ],
+      "xi_choice_vp": [
+        1.3958333333333357,
+        -6.687499999999998
+      ],
+      "xi_total_win_sel": -0.33333333333333337,
+      "xi_choice_win_sel": 0.3958333333333333
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 15,
+      "phase_len": {
+        "real": 40,
+        "cf_a": 0,
+        "cf_b": 40
+      },
+      "nonsel_decisions_real": 26,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.020833333333333037,
+        1.5625
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -3.833333333333334,
+        2.1458333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 5,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.010416666666666657,
+        -0.05208333333333326
+      ],
+      "xi_total_vp": [
+        -1.9375,
+        -3.0833333333333357
+      ],
+      "xi_choice_win": [
+        0.010416666666666657,
+        -0.05208333333333326
+      ],
+      "xi_choice_vp": [
+        -1.9375,
+        -3.0833333333333357
+      ],
+      "xi_total_win_sel": 0.041666666666666664,
+      "xi_choice_win_sel": 0.041666666666666664
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 7,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.0625,
+        0.04166666666666663
+      ],
+      "xi_total_vp": [
+        -4.020833333333329,
+        -1.5208333333333357
+      ],
+      "xi_choice_win": [
+        -0.0625,
+        0.04166666666666663
+      ],
+      "xi_choice_vp": [
+        -4.020833333333329,
+        -1.5208333333333357
+      ],
+      "xi_total_win_sel": 0.020833333333333332,
+      "xi_choice_win_sel": 0.020833333333333332
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 13,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 6,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 12,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.10416666666666667
+      ],
+      "xi_total_vp": [
+        -0.875,
+        -0.7916666666666714
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.10416666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 16,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.15625
+      ],
+      "xi_total_vp": [
+        0.45833333333333304,
+        4.229166666666664
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.15625,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 2,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 11,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 4,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.21875,
+        0.0
+      ],
+      "xi_total_vp": [
+        2.7083333333333286,
+        -0.7708333333333339
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.21875,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 7,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        -0.04166666666666663
+      ],
+      "xi_total_vp": [
+        -3.729166666666666,
+        1.2291666666666714
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.04166666666666667,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 17,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.9166666666666666,
+        -0.8958333333333333
+      ],
+      "xi_total_vp": [
+        2.854166666666668,
+        -1.125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.020833333333333332,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 4,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.16666666666666669
+      ],
+      "xi_total_vp": [
+        2.4791666666666643,
+        1.1041666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.16666666666666669
+      ],
+      "xi_choice_vp": [
+        2.4791666666666643,
+        1.1041666666666643
+      ],
+      "xi_total_win_sel": -0.16666666666666669,
+      "xi_choice_win_sel": -0.16666666666666669
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 8,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.10416666666666663,
+        0.10416666666666667
+      ],
+      "xi_total_vp": [
+        -0.3958333333333357,
+        0.2083333333333286
+      ],
+      "xi_choice_win": [
+        -0.10416666666666663,
+        0.10416666666666667
+      ],
+      "xi_choice_vp": [
+        -0.3958333333333357,
+        0.2083333333333286
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 18,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 5,
+      "phase_len": {
+        "real": 20,
+        "cf_a": 9,
+        "cf_b": 20
+      },
+      "nonsel_decisions_real": 13,
+      "xi_total_win": [
+        0.0,
+        0.10416666666666666
+      ],
+      "xi_total_vp": [
+        -2.875,
+        2.7708333333333286
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.08333333333333331
+      ],
+      "xi_choice_vp": [
+        1.125,
+        -0.375
+      ],
+      "xi_total_win_sel": -0.10416666666666674,
+      "xi_choice_win_sel": -0.08333333333333337
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 10,
+      "phase_len": {
+        "real": 32,
+        "cf_a": 13,
+        "cf_b": 32
+      },
+      "nonsel_decisions_real": 21,
+      "xi_total_win": [
+        0.5625,
+        -0.5625
+      ],
+      "xi_total_vp": [
+        7.9375,
+        -4.083333333333336
+      ],
+      "xi_choice_win": [
+        0.3958333333333333,
+        -0.3958333333333333
+      ],
+      "xi_choice_vp": [
+        3.3541666666666643,
+        -2.375
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 15,
+      "phase_len": {
+        "real": 44,
+        "cf_a": 16,
+        "cf_b": 44
+      },
+      "nonsel_decisions_real": 30,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.10416666666666607
+      ],
+      "xi_choice_win": [
+        0.0625,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.1666666666666643,
+        -0.16666666666666607
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": -0.0625
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 3,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.020833333333333332,
+        -0.020833333333333315
+      ],
+      "xi_total_vp": [
+        1.2291666666666679,
+        -0.5416666666666643
+      ],
+      "xi_choice_win": [
+        -0.020833333333333332,
+        -0.020833333333333315
+      ],
+      "xi_choice_vp": [
+        1.2291666666666679,
+        -0.5416666666666643
+      ],
+      "xi_total_win_sel": 0.04166666666666663,
+      "xi_choice_win_sel": 0.04166666666666663
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.0625,
+        0.0625
+      ],
+      "xi_total_vp": [
+        -2.7083333333333357,
+        1.9166666666666643
+      ],
+      "xi_choice_win": [
+        -0.0625,
+        0.0625
+      ],
+      "xi_choice_vp": [
+        -2.7083333333333357,
+        1.9166666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 13,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 4,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        2.541666666666668,
+        -0.6041666666666679
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 8,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        3.2708333333333357,
+        -2.104166666666666
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 13,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.020833333333333332
+      ],
+      "xi_total_vp": [
+        0.5416666666666661,
+        0.9375
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.02083333333333337,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 6,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 18,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 0,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.010416666666666666,
+        -0.01041666666666663
+      ],
+      "xi_total_vp": [
+        -0.2916666666666714,
+        0.6666666666666643
+      ],
+      "xi_choice_win": [
+        0.010416666666666666,
+        -0.01041666666666663
+      ],
+      "xi_choice_vp": [
+        -0.2916666666666714,
+        0.6666666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 2,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 9,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 2,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        -0.10416666666666666
+      ],
+      "xi_total_vp": [
+        0.5416666666666661,
+        -1.0625
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.10416666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 15,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.08333333333333334,
+        0.4791666666666667
+      ],
+      "xi_total_vp": [
+        -0.3958333333333357,
+        0.6041666666666714
+      ],
+      "xi_choice_win": [
+        -0.1875,
+        0.20833333333333337
+      ],
+      "xi_choice_vp": [
+        -1.0000000000000036,
+        1.0
+      ],
+      "xi_total_win_sel": -0.39583333333333337,
+      "xi_choice_win_sel": -0.020833333333333332
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 5,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.08333333333333326,
+        0.10416666666666666
+      ],
+      "xi_total_vp": [
+        0.7708333333333357,
+        3.25
+      ],
+      "xi_choice_win": [
+        -0.08333333333333326,
+        0.10416666666666666
+      ],
+      "xi_choice_vp": [
+        0.7708333333333357,
+        3.25
+      ],
+      "xi_total_win_sel": -0.02083333333333333,
+      "xi_choice_win_sel": -0.02083333333333333
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 9,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.01041666666666663,
+        0.15625
+      ],
+      "xi_total_vp": [
+        -0.020833333333335702,
+        2.0625
+      ],
+      "xi_choice_win": [
+        0.01041666666666663,
+        0.15625
+      ],
+      "xi_choice_vp": [
+        -0.020833333333335702,
+        2.0625
+      ],
+      "xi_total_win_sel": -0.16666666666666666,
+      "xi_choice_win_sel": -0.16666666666666666
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 14,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -1.5,
+        -1.25
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.5,
+        -1.25
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 3,
+      "phase_len": {
+        "real": 12,
+        "cf_a": 0,
+        "cf_b": 12
+      },
+      "nonsel_decisions_real": 8,
+      "xi_total_win": [
+        0.20833333333333334,
+        -0.22916666666666663
+      ],
+      "xi_total_vp": [
+        1.9166666666666714,
+        -1.8125
+      ],
+      "xi_choice_win": [
+        -0.27083333333333337,
+        0.22916666666666669
+      ],
+      "xi_choice_vp": [
+        -5.729166666666664,
+        -0.2083333333333357
+      ],
+      "xi_total_win_sel": 0.020833333333333332,
+      "xi_choice_win_sel": 0.041666666666666664
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 12,
+      "phase_len": {
+        "real": 25,
+        "cf_a": 0,
+        "cf_b": 25
+      },
+      "nonsel_decisions_real": 25,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        3.8333333333333357,
+        1.75
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -0.1666666666666643,
+        -0.04166666666666785
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 14,
+      "phase_len": {
+        "real": 44,
+        "cf_a": 0,
+        "cf_b": 44
+      },
+      "nonsel_decisions_real": 29,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.9583333333333321,
+        4.875
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.2291666666666679,
+        -1.9166666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 5,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 0,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.14583333333333337,
+        0.020833333333333332
+      ],
+      "xi_total_vp": [
+        -2.2083333333333286,
+        1.2291666666666679
+      ],
+      "xi_choice_win": [
+        -0.14583333333333337,
+        0.020833333333333332
+      ],
+      "xi_choice_vp": [
+        -2.2083333333333286,
+        1.2291666666666679
+      ],
+      "xi_total_win_sel": 0.125,
+      "xi_choice_win_sel": 0.125
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 7,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 4,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.3125,
+        0.0
+      ],
+      "xi_total_vp": [
+        -4.666666666666664,
+        2.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.3125,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.3125,
+        0.0
+      ],
+      "xi_total_vp": [
+        2.7291666666666643,
+        -0.125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.31250000000000006,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 16,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.8333333333333339,
+        3.0833333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 5,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        -0.04166666666666663
+      ],
+      "xi_total_vp": [
+        0.7291666666666679,
+        -2.7916666666666714
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.04166666666666663
+      ],
+      "xi_choice_vp": [
+        0.7291666666666679,
+        -2.7916666666666714
+      ],
+      "xi_total_win_sel": 0.041666666666666664,
+      "xi_choice_win_sel": 0.041666666666666664
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 11,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.4583333333333357,
+        0.1875
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -0.4583333333333357,
+        0.1875
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 17,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 6,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.08333333333333331,
+        0.0
+      ],
+      "xi_total_vp": [
+        -2.4166666666666643,
+        0.9791666666666679
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.08333333333333331,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 7,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.5833333333333334,
+        0.0
+      ],
+      "xi_total_vp": [
+        9.354166666666664,
+        -6.458333333333332
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.5833333333333334,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 17,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.14583333333333334,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.5208333333333357,
+        -0.2916666666666661
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.14583333333333337,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 2,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.21874999999999994,
+        0.21875000000000006
+      ],
+      "xi_total_vp": [
+        -3.625,
+        6.0625
+      ],
+      "xi_choice_win": [
+        -0.21874999999999994,
+        0.21875000000000006
+      ],
+      "xi_choice_vp": [
+        -3.625,
+        6.0625
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 9,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.020833333333333332,
+        -0.08333333333333334
+      ],
+      "xi_total_vp": [
+        4.375,
+        -2.8333333333333357
+      ],
+      "xi_choice_win": [
+        0.020833333333333332,
+        -0.08333333333333334
+      ],
+      "xi_choice_vp": [
+        4.375,
+        -2.8333333333333357
+      ],
+      "xi_total_win_sel": 0.0625,
+      "xi_choice_win_sel": 0.0625
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 16,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 6,
+      "phase_len": {
+        "real": 24,
+        "cf_a": 10,
+        "cf_b": 24
+      },
+      "nonsel_decisions_real": 16,
+      "xi_total_win": [
+        0.28125,
+        -0.26041666666666663
+      ],
+      "xi_total_vp": [
+        4.166666666666664,
+        0.4375
+      ],
+      "xi_choice_win": [
+        0.41666666666666663,
+        -0.41666666666666663
+      ],
+      "xi_choice_vp": [
+        2.1458333333333357,
+        -3.0208333333333357
+      ],
+      "xi_total_win_sel": -0.020833333333333332,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 9,
+      "phase_len": {
+        "real": 21,
+        "cf_a": 13,
+        "cf_b": 21
+      },
+      "nonsel_decisions_real": 10,
+      "xi_total_win": [
+        0.27083333333333337,
+        -0.041666666666666664
+      ],
+      "xi_total_vp": [
+        9.4375,
+        0.6875
+      ],
+      "xi_choice_win": [
+        0.02083333333333337,
+        -0.020833333333333336
+      ],
+      "xi_choice_vp": [
+        -0.4375,
+        -2.479166666666668
+      ],
+      "xi_total_win_sel": -0.22916666666666666,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 19,
+      "phase_len": {
+        "real": 48,
+        "cf_a": 0,
+        "cf_b": 48
+      },
+      "nonsel_decisions_real": 32,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 1,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.020833333333333315,
+        -0.041666666666666664
+      ],
+      "xi_total_vp": [
+        1.9791666666666643,
+        -1.9166666666666643
+      ],
+      "xi_choice_win": [
+        0.020833333333333315,
+        -0.041666666666666664
+      ],
+      "xi_choice_vp": [
+        1.9791666666666643,
+        -1.9166666666666643
+      ],
+      "xi_total_win_sel": 0.020833333333333315,
+      "xi_choice_win_sel": 0.020833333333333315
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 11,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 4,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.04166666666666667,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.04166666666666785,
+        -0.8958333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.04166666666666674,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 16,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.02083333333333333,
+        0.02083333333333337
+      ],
+      "xi_total_vp": [
+        -0.7083333333333286,
+        -0.9375
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 5,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.020833333333333315,
+        0.02083333333333337
+      ],
+      "xi_total_vp": [
+        0.1041666666666714,
+        -0.7708333333333286
+      ],
+      "xi_choice_win": [
+        -0.020833333333333315,
+        0.02083333333333337
+      ],
+      "xi_choice_vp": [
+        0.1041666666666714,
+        -0.7708333333333286
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 8,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 14,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 5,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.03125,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.4375,
+        -0.45833333333333215
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.03125,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.23958333333333331,
+        -0.07291666666666669
+      ],
+      "xi_total_vp": [
+        2.25,
+        -0.125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.16666666666666669,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 14,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 2,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.041666666666666664,
+        0.125
+      ],
+      "xi_total_vp": [
+        -1.875,
+        0.7291666666666714
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.08333333333333334,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.14583333333333331,
+        -0.04166666666666663
+      ],
+      "xi_total_vp": [
+        6.645833333333336,
+        2.0416666666666643
+      ],
+      "xi_choice_win": [
+        0.14583333333333331,
+        -0.04166666666666663
+      ],
+      "xi_choice_vp": [
+        6.645833333333336,
+        2.0416666666666643
+      ],
+      "xi_total_win_sel": -0.10416666666666669,
+      "xi_choice_win_sel": -0.10416666666666669
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 8,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        2.6666666666666643,
+        -1.8958333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        2.6666666666666643,
+        -1.8958333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 13,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.10416666666666785,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.10416666666666785,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 6,
+      "phase_len": {
+        "real": 24,
+        "cf_a": 11,
+        "cf_b": 24
+      },
+      "nonsel_decisions_real": 15,
+      "xi_total_win": [
+        0.0,
+        0.22916666666666666
+      ],
+      "xi_total_vp": [
+        2.8125,
+        3.7083333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.125
+      ],
+      "xi_choice_vp": [
+        -0.9375,
+        0.020833333333335702
+      ],
+      "xi_total_win_sel": -0.22916666666666663,
+      "xi_choice_win_sel": 0.125
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 11,
+      "phase_len": {
+        "real": 26,
+        "cf_a": 0,
+        "cf_b": 26
+      },
+      "nonsel_decisions_real": 13,
+      "xi_total_win": [
+        0.6041666666666666,
+        0.2916666666666667
+      ],
+      "xi_total_vp": [
+        3.354166666666668,
+        5.083333333333336
+      ],
+      "xi_choice_win": [
+        0.47916666666666663,
+        -0.49999999999999994
+      ],
+      "xi_choice_vp": [
+        1.0208333333333357,
+        -3.5833333333333286
+      ],
+      "xi_total_win_sel": -0.8958333333333334,
+      "xi_choice_win_sel": 0.020833333333333343
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 29,
+        "cf_a": 0,
+        "cf_b": 29
+      },
+      "nonsel_decisions_real": 14,
+      "xi_total_win": [
+        -0.0625,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.25,
+        -0.0416666666666643
+      ],
+      "xi_choice_win": [
+        -0.04166666666666666,
+        -0.020833333333333332
+      ],
+      "xi_choice_vp": [
+        -0.1041666666666643,
+        -0.08333333333333215
+      ],
+      "xi_total_win_sel": 0.0625,
+      "xi_choice_win_sel": 0.0625
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 4,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.10416666666666663,
+        0.16666666666666666
+      ],
+      "xi_total_vp": [
+        0.9375,
+        2.3541666666666714
+      ],
+      "xi_choice_win": [
+        -0.10416666666666663,
+        0.16666666666666666
+      ],
+      "xi_choice_vp": [
+        0.9375,
+        2.3541666666666714
+      ],
+      "xi_total_win_sel": -0.0625,
+      "xi_choice_win_sel": -0.0625
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 11,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 17,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 1,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.04166666666666663
+      ],
+      "xi_total_vp": [
+        -0.20833333333333215,
+        2.1458333333333286
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.041666666666666664,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 17,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.2708333333333357,
+        2.604166666666668
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 2,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 8,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.08333333333333337,
+        0.0
+      ],
+      "xi_total_vp": [
+        -1.4791666666666643,
+        0.875
+      ],
+      "xi_choice_win": [
+        -0.08333333333333337,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.4791666666666643,
+        0.875
+      ],
+      "xi_total_win_sel": 0.08333333333333334,
+      "xi_choice_win_sel": 0.08333333333333334
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 16,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 5,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 8,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.25,
+        -0.22916666666666607
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 16,
+      "phase_len": {
+        "real": 4,
+        "cf_a": 2,
+        "cf_b": 4
+      },
+      "nonsel_decisions_real": 3,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -2.6041666666666643,
+        -0.0625
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.0,
+        1.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 6,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.02083333333333326,
+        0.020833333333333332
+      ],
+      "xi_total_vp": [
+        0.1666666666666643,
+        2.229166666666668
+      ],
+      "xi_choice_win": [
+        0.02083333333333326,
+        0.020833333333333332
+      ],
+      "xi_choice_vp": [
+        0.1666666666666643,
+        2.229166666666668
+      ],
+      "xi_total_win_sel": -0.04166666666666666,
+      "xi_choice_win_sel": -0.04166666666666666
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 7,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.041666666666666664,
+        0.10416666666666663
+      ],
+      "xi_total_vp": [
+        3.5,
+        -1.0833333333333357
+      ],
+      "xi_choice_win": [
+        0.041666666666666664,
+        0.10416666666666663
+      ],
+      "xi_choice_vp": [
+        3.5,
+        -1.0833333333333357
+      ],
+      "xi_total_win_sel": -0.14583333333333331,
+      "xi_choice_win_sel": -0.14583333333333331
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 17,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 0,
+      "phase_len": {
+        "real": 4,
+        "cf_a": 0,
+        "cf_b": 4
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.041666666666666664,
+        0.5625
+      ],
+      "xi_total_vp": [
+        -4.604166666666664,
+        16.979166666666668
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.16666666666666663
+      ],
+      "xi_choice_vp": [
+        1.6458333333333357,
+        -1.9375
+      ],
+      "xi_total_win_sel": -0.5208333333333334,
+      "xi_choice_win_sel": 0.16666666666666666
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 7,
+      "phase_len": {
+        "real": 24,
+        "cf_a": 10,
+        "cf_b": 24
+      },
+      "nonsel_decisions_real": 16,
+      "xi_total_win": [
+        0.29166666666666674,
+        -0.0625
+      ],
+      "xi_total_vp": [
+        6.791666666666671,
+        -0.6458333333333321
+      ],
+      "xi_choice_win": [
+        -0.02083333333333326,
+        0.020833333333333332
+      ],
+      "xi_choice_vp": [
+        -0.3541666666666643,
+        0.9583333333333321
+      ],
+      "xi_total_win_sel": -0.22916666666666666,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 14,
+      "phase_len": {
+        "real": 42,
+        "cf_a": 0,
+        "cf_b": 42
+      },
+      "nonsel_decisions_real": 27,
+      "xi_total_win": [
+        0.08333333333333334,
+        -0.08333333333333337
+      ],
+      "xi_total_vp": [
+        2.4166666666666714,
+        0.6041666666666643
+      ],
+      "xi_choice_win": [
+        -0.8333333333333333,
+        0.8333333333333333
+      ],
+      "xi_choice_vp": [
+        -3.875,
+        0.8333333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.020833333333333343,
+        -0.22916666666666663
+      ],
+      "xi_total_vp": [
+        -7.708333333333336,
+        -0.8541666666666643
+      ],
+      "xi_choice_win": [
+        -0.020833333333333343,
+        -0.22916666666666663
+      ],
+      "xi_choice_vp": [
+        -7.708333333333336,
+        -0.8541666666666643
+      ],
+      "xi_total_win_sel": 0.25,
+      "xi_choice_win_sel": 0.25
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 11,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 1,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.020833333333333315,
+        0.14583333333333334
+      ],
+      "xi_total_vp": [
+        1.1875,
+        0.875
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.12499999999999994,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 13,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.5520833333333334
+      ],
+      "xi_total_vp": [
+        -0.6458333333333339,
+        0.9791666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.5520833333333334,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 6,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 8,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 18,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 2,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 11,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.125,
+        -0.041666666666666664
+      ],
+      "xi_total_vp": [
+        0.5,
+        -3.125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.16666666666666674,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 14,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 0,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 3,
+      "xi_total_win": [
+        0.0,
+        -0.020833333333333336
+      ],
+      "xi_total_vp": [
+        0.49999999999999645,
+        -1.9583333333333321
+      ],
+      "xi_choice_win": [
+        0.13541666666666669,
+        -0.25
+      ],
+      "xi_choice_vp": [
+        0.8333333333333321,
+        -1.7708333333333321
+      ],
+      "xi_total_win_sel": 0.02083333333333337,
+      "xi_choice_win_sel": 0.11458333333333337
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 6,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.02083333333333337,
+        -0.02083333333333333
+      ],
+      "xi_total_vp": [
+        -0.4375,
+        0.8333333333333357
+      ],
+      "xi_choice_win": [
+        0.02083333333333337,
+        -0.02083333333333333
+      ],
+      "xi_choice_vp": [
+        -0.4375,
+        0.8333333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 10,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.22916666666666663,
+        0.0
+      ],
+      "xi_total_vp": [
+        -1.2083333333333286,
+        1.166666666666666
+      ],
+      "xi_choice_win": [
+        -0.22916666666666663,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.2083333333333286,
+        1.166666666666666
+      ],
+      "xi_total_win_sel": 0.22916666666666669,
+      "xi_choice_win_sel": 0.22916666666666669
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 16,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 6,
+      "phase_len": {
+        "real": 20,
+        "cf_a": 9,
+        "cf_b": 20
+      },
+      "nonsel_decisions_real": 13,
+      "xi_total_win": [
+        -0.47916666666666663,
+        0.5416666666666666
+      ],
+      "xi_total_vp": [
+        -4.895833333333336,
+        6.895833333333332
+      ],
+      "xi_choice_win": [
+        0.0625,
+        -0.14583333333333337
+      ],
+      "xi_choice_vp": [
+        -1.8958333333333357,
+        -3.2708333333333357
+      ],
+      "xi_total_win_sel": -0.06250000000000001,
+      "xi_choice_win_sel": 0.08333333333333333
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 7,
+      "phase_len": {
+        "real": 28,
+        "cf_a": 11,
+        "cf_b": 28
+      },
+      "nonsel_decisions_real": 19,
+      "xi_total_win": [
+        0.15625,
+        -0.13541666666666669
+      ],
+      "xi_total_vp": [
+        4.9375,
+        0.5208333333333357
+      ],
+      "xi_choice_win": [
+        0.27083333333333337,
+        -0.2708333333333333
+      ],
+      "xi_choice_vp": [
+        1.8958333333333357,
+        -3.2916666666666643
+      ],
+      "xi_total_win_sel": -0.020833333333333332,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 15,
+      "phase_len": {
+        "real": 28,
+        "cf_a": 0,
+        "cf_b": 28
+      },
+      "nonsel_decisions_real": 14,
+      "xi_total_win": [
+        0.07291666666666663,
+        0.0
+      ],
+      "xi_total_vp": [
+        2.25,
+        0.6458333333333321
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.6875,
+        -0.27083333333333215
+      ],
+      "xi_total_win_sel": -0.07291666666666667,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 3,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        -0.2708333333333333
+      ],
+      "xi_total_vp": [
+        4.854166666666668,
+        -6.208333333333336
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.2708333333333333
+      ],
+      "xi_choice_vp": [
+        4.854166666666668,
+        -6.208333333333336
+      ],
+      "xi_total_win_sel": 0.2708333333333333,
+      "xi_choice_win_sel": 0.2708333333333333
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 7,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.4583333333333357,
+        -2.0833333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        1.4583333333333357,
+        -2.0833333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 1,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.04166666666666667,
+        0.1875
+      ],
+      "xi_total_vp": [
+        -1.5416666666666679,
+        3.5208333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.14583333333333334,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 7,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 15,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.08333333333333331,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.0625,
+        -0.14583333333333393
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.08333333333333326,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 5,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 12,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 13,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.14583333333333331,
+        -0.14583333333333337
+      ],
+      "xi_total_vp": [
+        0.7916666666666643,
+        -0.1458333333333357
+      ],
+      "xi_choice_win": [
+        0.14583333333333331,
+        -0.14583333333333337
+      ],
+      "xi_choice_vp": [
+        0.7916666666666643,
+        -0.1458333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 5,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 0,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        2.7708333333333357,
+        -1.2916666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 7,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.2708333333333357,
+        -0.14583333333333215
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 14,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.3958333333333339,
+        1.2291666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 1,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.0625,
+        0.04166666666666663
+      ],
+      "xi_total_vp": [
+        1.4791666666666643,
+        2.3333333333333286
+      ],
+      "xi_choice_win": [
+        -0.0625,
+        0.04166666666666663
+      ],
+      "xi_choice_vp": [
+        1.4791666666666643,
+        2.3333333333333286
+      ],
+      "xi_total_win_sel": 0.020833333333333332,
+      "xi_choice_win_sel": 0.020833333333333332
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 10,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        1.9583333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        1.9583333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 13,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.4166666666666643,
+        2.125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -0.4166666666666643,
+        2.125
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 2,
+      "phase_len": {
+        "real": 8,
+        "cf_a": 5,
+        "cf_b": 8
+      },
+      "nonsel_decisions_real": 5,
+      "xi_total_win": [
+        0.0625,
+        0.0
+      ],
+      "xi_total_vp": [
+        3.7291666666666714,
+        -1.0208333333333321
+      ],
+      "xi_choice_win": [
+        -0.20833333333333331,
+        -0.041666666666666664
+      ],
+      "xi_choice_vp": [
+        2.5625,
+        -6.270833333333332
+      ],
+      "xi_total_win_sel": -0.0625,
+      "xi_choice_win_sel": 0.25
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 7,
+      "phase_len": {
+        "real": 24,
+        "cf_a": 11,
+        "cf_b": 24
+      },
+      "nonsel_decisions_real": 15,
+      "xi_total_win": [
+        0.16666666666666666,
+        0.14583333333333326
+      ],
+      "xi_total_vp": [
+        7.375,
+        -0.2916666666666643
+      ],
+      "xi_choice_win": [
+        -0.19791666666666669,
+        0.13541666666666663
+      ],
+      "xi_choice_vp": [
+        -6.645833333333332,
+        -1.4791666666666643
+      ],
+      "xi_total_win_sel": -0.3125,
+      "xi_choice_win_sel": 0.0625
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 14,
+      "phase_len": {
+        "real": 28,
+        "cf_a": 0,
+        "cf_b": 28
+      },
+      "nonsel_decisions_real": 28,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.1041666666666714,
+        0.5416666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        4.104166666666664,
+        -0.0833333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 5,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.20833333333333326,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.020833333333328596,
+        3.0
+      ],
+      "xi_choice_win": [
+        0.20833333333333326,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.020833333333328596,
+        3.0
+      ],
+      "xi_total_win_sel": -0.20833333333333337,
+      "xi_choice_win_sel": -0.20833333333333337
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.3333333333333333,
+        0.14583333333333331
+      ],
+      "xi_total_vp": [
+        -3.9583333333333357,
+        0.7916666666666643
+      ],
+      "xi_choice_win": [
+        -0.3333333333333333,
+        0.14583333333333331
+      ],
+      "xi_choice_vp": [
+        -3.9583333333333357,
+        0.7916666666666643
+      ],
+      "xi_total_win_sel": 0.1875,
+      "xi_choice_win_sel": 0.1875
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 16,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 6,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        -0.16666666666666669
+      ],
+      "xi_total_vp": [
+        1.25,
+        -3.4166666666666714
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.16666666666666674,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 12,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.6145833333333334,
+        0.05208333333333333
+      ],
+      "xi_total_vp": [
+        2.6458333333333357,
+        -0.14583333333333215
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.6666666666666666,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 13,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.5104166666666666
+      ],
+      "xi_total_vp": [
+        -0.4375000000000009,
+        3.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.5104166666666666,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 3,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.0625,
+        0.020833333333333315
+      ],
+      "xi_total_vp": [
+        -0.375,
+        0.0
+      ],
+      "xi_choice_win": [
+        -0.0625,
+        0.020833333333333315
+      ],
+      "xi_choice_vp": [
+        -0.375,
+        0.0
+      ],
+      "xi_total_win_sel": 0.041666666666666664,
+      "xi_choice_win_sel": 0.041666666666666664
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 9,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 13,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.20833333333333337,
+        -0.20833333333333334
+      ],
+      "xi_total_vp": [
+        0.020833333333335702,
+        -0.9583333333333286
+      ],
+      "xi_choice_win": [
+        0.20833333333333337,
+        -0.20833333333333334
+      ],
+      "xi_choice_vp": [
+        0.020833333333335702,
+        -0.9583333333333286
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 6,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 12,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.27083333333333337,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.7291666666666714,
+        -0.16666666666666607
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.27083333333333326,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 16,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 2,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        1.0
+      ],
+      "xi_total_vp": [
+        1.0,
+        5.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        -1.0
+      ],
+      "xi_total_win_sel": -1.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 1,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.29166666666666663,
+        0.35416666666666663
+      ],
+      "xi_total_vp": [
+        -1.2916666666666714,
+        7.5
+      ],
+      "xi_choice_win": [
+        -0.29166666666666663,
+        0.35416666666666663
+      ],
+      "xi_choice_vp": [
+        -1.2916666666666714,
+        7.5
+      ],
+      "xi_total_win_sel": -0.0625,
+      "xi_choice_win_sel": -0.0625
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 12,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.35416666666666674,
+        0.3541666666666667
+      ],
+      "xi_total_vp": [
+        -0.875,
+        2.4375
+      ],
+      "xi_choice_win": [
+        -0.35416666666666674,
+        0.3541666666666667
+      ],
+      "xi_choice_vp": [
+        -0.875,
+        2.4375
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 17,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 3,
+      "phase_len": {
+        "real": 12,
+        "cf_a": 0,
+        "cf_b": 12
+      },
+      "nonsel_decisions_real": 7,
+      "xi_total_win": [
+        0.16666666666666666,
+        0.1875
+      ],
+      "xi_total_vp": [
+        0.02083333333333215,
+        9.604166666666668
+      ],
+      "xi_choice_win": [
+        0.08333333333333333,
+        0.04166666666666666
+      ],
+      "xi_choice_vp": [
+        2.708333333333332,
+        1.6875000000000036
+      ],
+      "xi_total_win_sel": -0.35416666666666663,
+      "xi_choice_win_sel": -0.125
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 12,
+      "phase_len": {
+        "real": 12,
+        "cf_a": 0,
+        "cf_b": 12
+      },
+      "nonsel_decisions_real": 12,
+      "xi_total_win": [
+        0.0,
+        0.6041666666666667
+      ],
+      "xi_total_vp": [
+        3.666666666666666,
+        0.3125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -0.6875,
+        0.9791666666666643
+      ],
+      "xi_total_win_sel": -0.6041666666666666,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 14,
+      "phase_len": {
+        "real": 40,
+        "cf_a": 0,
+        "cf_b": 40
+      },
+      "nonsel_decisions_real": 26,
+      "xi_total_win": [
+        -0.4270833333333333,
+        0.4270833333333333
+      ],
+      "xi_total_vp": [
+        -0.9791666666666714,
+        3.8333333333333357
+      ],
+      "xi_choice_win": [
+        -0.10416666666666669,
+        0.10416666666666663
+      ],
+      "xi_choice_vp": [
+        -1.1875,
+        -0.2291666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 6,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.4583333333333333,
+        0.45833333333333326
+      ],
+      "xi_total_vp": [
+        -6.125,
+        2.2916666666666643
+      ],
+      "xi_choice_win": [
+        -0.4583333333333333,
+        0.45833333333333326
+      ],
+      "xi_choice_vp": [
+        -6.125,
+        2.2916666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 7,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        -0.22916666666666663
+      ],
+      "xi_total_vp": [
+        0.4375,
+        -0.8958333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.22916666666666663
+      ],
+      "xi_choice_vp": [
+        0.4375,
+        -0.8958333333333357
+      ],
+      "xi_total_win_sel": 0.22916666666666669,
+      "xi_choice_win_sel": 0.22916666666666669
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 14,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 2,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        -0.010416666666666657
+      ],
+      "xi_total_vp": [
+        -0.583333333333333,
+        1.3333333333333286
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.01041666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 14,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.22916666666666669,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.2708333333333357,
+        1.083333333333334
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.22916666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 5,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.125,
+        0.125
+      ],
+      "xi_total_vp": [
+        -1.5208333333333357,
+        1.9166666666666643
+      ],
+      "xi_choice_win": [
+        -0.125,
+        0.125
+      ],
+      "xi_choice_vp": [
+        -1.5208333333333357,
+        1.9166666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 8,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 16,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 2,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 7,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 14,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.20833333333333334,
+        0.0
+      ],
+      "xi_total_vp": [
+        3.1041666666666714,
+        -0.29166666666666696
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.20833333333333326,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 1,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.20833333333333334,
+        0.18749999999999994
+      ],
+      "xi_total_vp": [
+        8.645833333333332,
+        2.1458333333333286
+      ],
+      "xi_choice_win": [
+        0.20833333333333334,
+        0.18749999999999994
+      ],
+      "xi_choice_vp": [
+        8.645833333333332,
+        2.1458333333333286
+      ],
+      "xi_total_win_sel": -0.39583333333333326,
+      "xi_choice_win_sel": -0.39583333333333326
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 9,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.1875,
+        0.1875
+      ],
+      "xi_total_vp": [
+        0.4166666666666714,
+        1.4166666666666643
+      ],
+      "xi_choice_win": [
+        -0.1875,
+        0.1875
+      ],
+      "xi_choice_vp": [
+        0.4166666666666714,
+        1.4166666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 14,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.08333333333333326,
+        0.08333333333333334
+      ],
+      "xi_total_vp": [
+        -0.375,
+        0.1666666666666643
+      ],
+      "xi_choice_win": [
+        -0.08333333333333326,
+        0.08333333333333334
+      ],
+      "xi_choice_vp": [
+        -0.375,
+        0.1666666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 1,
+      "phase_len": {
+        "real": 8,
+        "cf_a": 5,
+        "cf_b": 8
+      },
+      "nonsel_decisions_real": 5,
+      "xi_total_win": [
+        0.0,
+        0.1875
+      ],
+      "xi_total_vp": [
+        0.8333333333333339,
+        3.3333333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.020833333333333315
+      ],
+      "xi_choice_vp": [
+        -0.1041666666666643,
+        0.3125
+      ],
+      "xi_total_win_sel": -0.1875,
+      "xi_choice_win_sel": -0.02083333333333337
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 12,
+      "phase_len": {
+        "real": 36,
+        "cf_a": 13,
+        "cf_b": 36
+      },
+      "nonsel_decisions_real": 25,
+      "xi_total_win": [
+        0.041666666666666664,
+        0.14583333333333334
+      ],
+      "xi_total_vp": [
+        3.9375,
+        4.145833333333336
+      ],
+      "xi_choice_win": [
+        0.041666666666666664,
+        0.06250000000000001
+      ],
+      "xi_choice_vp": [
+        1.0625,
+        1.8125000000000036
+      ],
+      "xi_total_win_sel": -0.1875,
+      "xi_choice_win_sel": -0.10416666666666663
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 13,
+      "phase_len": {
+        "real": 14,
+        "cf_a": 0,
+        "cf_b": 14
+      },
+      "nonsel_decisions_real": 14,
+      "xi_total_win": [
+        0.0,
+        0.33333333333333337
+      ],
+      "xi_total_vp": [
+        1.166666666666666,
+        2.3125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.04166666666666674
+      ],
+      "xi_choice_vp": [
+        1.3125,
+        1.25
+      ],
+      "xi_total_win_sel": -0.3333333333333333,
+      "xi_choice_win_sel": -0.041666666666666664
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 6,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.020833333333333332,
+        -0.27083333333333326
+      ],
+      "xi_total_vp": [
+        2.625,
+        -4.333333333333336
+      ],
+      "xi_choice_win": [
+        0.020833333333333332,
+        -0.27083333333333326
+      ],
+      "xi_choice_vp": [
+        2.625,
+        -4.333333333333336
+      ],
+      "xi_total_win_sel": 0.25,
+      "xi_choice_win_sel": 0.25
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 7,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.5416666666666667,
+        0.5416666666666667
+      ],
+      "xi_total_vp": [
+        -4.208333333333336,
+        3.9791666666666643
+      ],
+      "xi_choice_win": [
+        -0.5416666666666667,
+        0.5416666666666667
+      ],
+      "xi_choice_vp": [
+        -4.208333333333336,
+        3.9791666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 13,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 5,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.47916666666666663,
+        0.0
+      ],
+      "xi_total_vp": [
+        3.3541666666666643,
+        -1.1041666666666679
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.4791666666666667,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.6666666666666667
+      ],
+      "xi_total_vp": [
+        0.0625,
+        0.1458333333333286
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.6666666666666667,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 2,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 10,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 13,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 2,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 2,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.25
+      ],
+      "xi_total_vp": [
+        -0.7083333333333339,
+        1.5208333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.25,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 17,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        2.0,
+        2.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.13541666666666669,
+        -0.11458333333333331
+      ],
+      "xi_total_vp": [
+        2.5208333333333357,
+        0.1458333333333357
+      ],
+      "xi_choice_win": [
+        0.13541666666666669,
+        -0.11458333333333331
+      ],
+      "xi_choice_vp": [
+        2.5208333333333357,
+        0.1458333333333357
+      ],
+      "xi_total_win_sel": -0.020833333333333332,
+      "xi_choice_win_sel": -0.020833333333333332
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 8,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        -0.08333333333333337
+      ],
+      "xi_total_vp": [
+        -0.22916666666666607,
+        -0.2291666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.08333333333333337
+      ],
+      "xi_choice_vp": [
+        -0.22916666666666607,
+        -0.2291666666666643
+      ],
+      "xi_total_win_sel": 0.08333333333333331,
+      "xi_choice_win_sel": 0.08333333333333331
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 17,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 2,
+      "phase_len": {
+        "real": 8,
+        "cf_a": 0,
+        "cf_b": 8
+      },
+      "nonsel_decisions_real": 5,
+      "xi_total_win": [
+        0.10416666666666667,
+        0.25
+      ],
+      "xi_total_vp": [
+        4.645833333333332,
+        2.375
+      ],
+      "xi_choice_win": [
+        0.08333333333333334,
+        -0.0625
+      ],
+      "xi_choice_vp": [
+        1.0208333333333321,
+        -0.5
+      ],
+      "xi_total_win_sel": -0.3541666666666667,
+      "xi_choice_win_sel": -0.02083333333333337
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 8,
+      "phase_len": {
+        "real": 28,
+        "cf_a": 11,
+        "cf_b": 28
+      },
+      "nonsel_decisions_real": 19,
+      "xi_total_win": [
+        0.29166666666666663,
+        0.0
+      ],
+      "xi_total_vp": [
+        5.5,
+        1.6875
+      ],
+      "xi_choice_win": [
+        0.13541666666666663,
+        0.0
+      ],
+      "xi_choice_vp": [
+        1.5833333333333286,
+        4.020833333333332
+      ],
+      "xi_total_win_sel": -0.2916666666666667,
+      "xi_choice_win_sel": -0.13541666666666666
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 18,
+      "phase_len": {
+        "real": 48,
+        "cf_a": 0,
+        "cf_b": 48
+      },
+      "nonsel_decisions_real": 32,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.16666666666666666,
+        -0.22916666666666669
+      ],
+      "xi_total_vp": [
+        -9.541666666666664,
+        -1.4166666666666643
+      ],
+      "xi_choice_win": [
+        -0.16666666666666666,
+        -0.22916666666666669
+      ],
+      "xi_choice_vp": [
+        -9.541666666666664,
+        -1.4166666666666643
+      ],
+      "xi_total_win_sel": 0.39583333333333337,
+      "xi_choice_win_sel": 0.39583333333333337
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 9,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 13,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 5,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.02083333333333215,
+        0.3125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 14,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.16666666666666669
+      ],
+      "xi_total_vp": [
+        0.10416666666666696,
+        1.7708333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.16666666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 4,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 0,
+      "round": 11,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 13,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 2,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.27083333333333337,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.9166666666666643,
+        -2.041666666666668
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.2708333333333333,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 14,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        -0.04166666666666666
+      ],
+      "xi_total_vp": [
+        -0.4375,
+        -0.0833333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.04166666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 2,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.10416666666666663,
+        0.10416666666666669
+      ],
+      "xi_total_vp": [
+        -0.8541666666666643,
+        1.1458333333333286
+      ],
+      "xi_choice_win": [
+        -0.10416666666666663,
+        0.10416666666666669
+      ],
+      "xi_choice_vp": [
+        -0.8541666666666643,
+        1.1458333333333286
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 12,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.125,
+        -0.010416666666666685
+      ],
+      "xi_total_vp": [
+        0.7916666666666714,
+        0.25
+      ],
+      "xi_choice_win": [
+        0.125,
+        -0.010416666666666685
+      ],
+      "xi_choice_vp": [
+        0.7916666666666714,
+        0.25
+      ],
+      "xi_total_win_sel": -0.11458333333333337,
+      "xi_choice_win_sel": -0.11458333333333337
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 19,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 1,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 0,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.20833333333333334,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.875,
+        3.208333333333332
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.20833333333333326,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 12,
+      "phase_len": {
+        "real": 36,
+        "cf_a": 0,
+        "cf_b": 36
+      },
+      "nonsel_decisions_real": 24,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.25,
+        5.75
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -2.0625,
+        3.1666666666666714
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 17,
+      "phase_len": {
+        "real": 44,
+        "cf_a": 0,
+        "cf_b": 44
+      },
+      "nonsel_decisions_real": 29,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.0625,
+        -0.28125
+      ],
+      "xi_total_vp": [
+        -6.875,
+        -1.1666666666666714
+      ],
+      "xi_choice_win": [
+        -0.0625,
+        -0.28125
+      ],
+      "xi_choice_vp": [
+        -6.875,
+        -1.1666666666666714
+      ],
+      "xi_total_win_sel": 0.34375,
+      "xi_choice_win_sel": 0.34375
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 1,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 12,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.47916666666666663,
+        0.0
+      ],
+      "xi_total_vp": [
+        3.4791666666666643,
+        -0.02083333333333215
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.47916666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 17,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.02083333333333326
+      ],
+      "xi_total_vp": [
+        -0.08333333333333304,
+        0.0416666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.020833333333333332,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 3,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.052083333333333336,
+        -0.03125
+      ],
+      "xi_total_vp": [
+        1.1458333333333321,
+        0.5833333333333357
+      ],
+      "xi_choice_win": [
+        0.052083333333333336,
+        -0.03125
+      ],
+      "xi_choice_vp": [
+        1.1458333333333321,
+        0.5833333333333357
+      ],
+      "xi_total_win_sel": -0.020833333333333332,
+      "xi_choice_win_sel": -0.020833333333333332
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 16,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 3,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 12,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 2,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.75,
+        -0.0625
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.020833333333333315,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.4791666666666643,
+        0.20833333333333215
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.02083333333333337,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.13541666666666666,
+        0.19791666666666663
+      ],
+      "xi_total_vp": [
+        -1.5833333333333357,
+        6.083333333333329
+      ],
+      "xi_choice_win": [
+        -0.13541666666666666,
+        0.19791666666666663
+      ],
+      "xi_choice_vp": [
+        -1.5833333333333357,
+        6.083333333333329
+      ],
+      "xi_total_win_sel": -0.0625,
+      "xi_choice_win_sel": -0.0625
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 10,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.20833333333333331,
+        -0.20833333333333331
+      ],
+      "xi_total_vp": [
+        1.6458333333333357,
+        -0.020833333333335702
+      ],
+      "xi_choice_win": [
+        0.20833333333333331,
+        -0.20833333333333331
+      ],
+      "xi_choice_vp": [
+        1.6458333333333357,
+        -0.020833333333335702
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 14,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.708333333333334,
+        -1.5416666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        1.708333333333334,
+        -1.5416666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 3,
+      "phase_len": {
+        "real": 12,
+        "cf_a": 0,
+        "cf_b": 12
+      },
+      "nonsel_decisions_real": 8,
+      "xi_total_win": [
+        0.43749999999999994,
+        -0.375
+      ],
+      "xi_total_vp": [
+        8.395833333333336,
+        -3.4583333333333357
+      ],
+      "xi_choice_win": [
+        0.14583333333333326,
+        -0.16666666666666669
+      ],
+      "xi_choice_vp": [
+        2.0625,
+        -7.6875
+      ],
+      "xi_total_win_sel": -0.0625,
+      "xi_choice_win_sel": 0.020833333333333332
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 7,
+      "phase_len": {
+        "real": 24,
+        "cf_a": 0,
+        "cf_b": 24
+      },
+      "nonsel_decisions_real": 16,
+      "xi_total_win": [
+        0.3229166666666667,
+        -0.2604166666666667
+      ],
+      "xi_total_vp": [
+        5.791666666666671,
+        1.0625
+      ],
+      "xi_choice_win": [
+        -0.05208333333333326,
+        0.05208333333333337
+      ],
+      "xi_choice_vp": [
+        -0.2083333333333286,
+        2.0625
+      ],
+      "xi_total_win_sel": -0.0625,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 16,
+      "phase_len": {
+        "real": 15,
+        "cf_a": 0,
+        "cf_b": 15
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.14583333333333393,
+        1.6666666666666714
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.125,
+        -0.02083333333333337
+      ],
+      "xi_total_vp": [
+        0.2291666666666643,
+        0.8125
+      ],
+      "xi_choice_win": [
+        0.125,
+        -0.02083333333333337
+      ],
+      "xi_choice_vp": [
+        0.2291666666666643,
+        0.8125
+      ],
+      "xi_total_win_sel": -0.10416666666666666,
+      "xi_choice_win_sel": -0.10416666666666666
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -2.5416666666666643,
+        1.7291666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -2.5416666666666643,
+        1.7291666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 18,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 1,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.3541666666666667,
+        0.0
+      ],
+      "xi_total_vp": [
+        -1.5416666666666643,
+        0.3541666666666661
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.35416666666666674,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 16,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        4.020833333333332,
+        2.25
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 4,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.0625,
+        0.0625
+      ],
+      "xi_total_vp": [
+        1.5416666666666643,
+        2.7708333333333357
+      ],
+      "xi_choice_win": [
+        -0.0625,
+        0.0625
+      ],
+      "xi_choice_vp": [
+        1.5416666666666643,
+        2.7708333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 10,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 0,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.34374999999999994,
+        -0.34375000000000006
+      ],
+      "xi_total_vp": [
+        1.5625,
+        -0.8958333333333357
+      ],
+      "xi_choice_win": [
+        0.34374999999999994,
+        -0.34375000000000006
+      ],
+      "xi_choice_vp": [
+        1.5625,
+        -0.8958333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 5,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.10416666666666663,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.1458333333333357,
+        1.625
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.10416666666666674,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 10,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        -0.02083333333333326
+      ],
+      "xi_total_vp": [
+        1.1875,
+        -1.75
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.020833333333333332,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 17,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        3.9166666666666643,
+        0.75
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -0.1458333333333357,
+        0.3125
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 2,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.10416666666666669,
+        0.14583333333333337
+      ],
+      "xi_total_vp": [
+        -2.125,
+        5.166666666666664
+      ],
+      "xi_choice_win": [
+        -0.10416666666666669,
+        0.14583333333333337
+      ],
+      "xi_choice_vp": [
+        -2.125,
+        5.166666666666664
+      ],
+      "xi_total_win_sel": -0.04166666666666667,
+      "xi_choice_win_sel": -0.04166666666666667
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 8,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.04166666666666663
+      ],
+      "xi_total_vp": [
+        0.6666666666666679,
+        0.1041666666666714
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.04166666666666663
+      ],
+      "xi_choice_vp": [
+        0.6666666666666679,
+        0.1041666666666714
+      ],
+      "xi_total_win_sel": -0.041666666666666664,
+      "xi_choice_win_sel": -0.041666666666666664
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 16,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.052083333333333336,
+        -0.05208333333333326
+      ],
+      "xi_total_vp": [
+        1.2083333333333357,
+        0.2708333333333357
+      ],
+      "xi_choice_win": [
+        0.052083333333333336,
+        -0.05208333333333326
+      ],
+      "xi_choice_vp": [
+        1.2083333333333357,
+        0.2708333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 2,
+      "phase_len": {
+        "real": 8,
+        "cf_a": 5,
+        "cf_b": 8
+      },
+      "nonsel_decisions_real": 5,
+      "xi_total_win": [
+        0.020833333333333332,
+        0.20833333333333337
+      ],
+      "xi_total_vp": [
+        5.020833333333332,
+        0.8958333333333357
+      ],
+      "xi_choice_win": [
+        0.041666666666666664,
+        0.19791666666666669
+      ],
+      "xi_choice_vp": [
+        2.020833333333332,
+        2.1041666666666714
+      ],
+      "xi_total_win_sel": -0.22916666666666663,
+      "xi_choice_win_sel": -0.23958333333333337
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 8,
+      "phase_len": {
+        "real": 32,
+        "cf_a": 12,
+        "cf_b": 32
+      },
+      "nonsel_decisions_real": 22,
+      "xi_total_win": [
+        0.041666666666666664,
+        -0.04166666666666663
+      ],
+      "xi_total_vp": [
+        4.375,
+        -0.7083333333333357
+      ],
+      "xi_choice_win": [
+        -0.25,
+        0.25
+      ],
+      "xi_choice_vp": [
+        -4.041666666666668,
+        4.8125
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 17,
+      "phase_len": {
+        "real": 44,
+        "cf_a": 0,
+        "cf_b": 44
+      },
+      "nonsel_decisions_real": 28,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0416666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -0.1041666666666643,
+        0.1458333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 5,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.14583333333333337,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.7083333333333357,
+        -3.1875
+      ],
+      "xi_choice_win": [
+        -0.14583333333333337,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -0.7083333333333357,
+        -3.1875
+      ],
+      "xi_total_win_sel": 0.14583333333333334,
+      "xi_choice_win_sel": 0.14583333333333334
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 7,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 3,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        -0.10416666666666669
+      ],
+      "xi_total_vp": [
+        0.6875,
+        -1.6666666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.10416666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 13,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.04166666666666667,
+        0.75
+      ],
+      "xi_total_vp": [
+        -1.2916666666666679,
+        4.479166666666668
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.7916666666666667,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 6,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 0,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 7,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        -0.6875,
+        0.2708333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 16,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 2,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        5.541666666666664,
+        2.125
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 1,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.04166666666666663,
+        0.0625
+      ],
+      "xi_total_vp": [
+        0.4583333333333357,
+        2.25
+      ],
+      "xi_choice_win": [
+        -0.04166666666666663,
+        0.0625
+      ],
+      "xi_choice_vp": [
+        0.4583333333333357,
+        2.25
+      ],
+      "xi_total_win_sel": -0.020833333333333332,
+      "xi_choice_win_sel": -0.020833333333333332
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 8,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.0625,
+        0.0625
+      ],
+      "xi_total_vp": [
+        -2.125,
+        2.0416666666666643
+      ],
+      "xi_choice_win": [
+        -0.0625,
+        0.0625
+      ],
+      "xi_choice_vp": [
+        -2.125,
+        2.0416666666666643
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 15,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.020833333333333343
+      ],
+      "xi_total_vp": [
+        0.0625,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.020833333333333343
+      ],
+      "xi_choice_vp": [
+        0.0625,
+        0.0
+      ],
+      "xi_total_win_sel": -0.02083333333333337,
+      "xi_choice_win_sel": -0.02083333333333337
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 4,
+      "phase_len": {
+        "real": 16,
+        "cf_a": 8,
+        "cf_b": 16
+      },
+      "nonsel_decisions_real": 10,
+      "xi_total_win": [
+        0.375,
+        0.0
+      ],
+      "xi_total_vp": [
+        6.75,
+        2.625
+      ],
+      "xi_choice_win": [
+        0.20833333333333334,
+        0.0
+      ],
+      "xi_choice_vp": [
+        4.229166666666664,
+        -2.166666666666666
+      ],
+      "xi_total_win_sel": -0.375,
+      "xi_choice_win_sel": -0.20833333333333337
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 9,
+      "phase_len": {
+        "real": 34,
+        "cf_a": 13,
+        "cf_b": 34
+      },
+      "nonsel_decisions_real": 23,
+      "xi_total_win": [
+        0.0625,
+        -0.06250000000000003
+      ],
+      "xi_total_vp": [
+        2.5208333333333357,
+        2.875
+      ],
+      "xi_choice_win": [
+        -0.125,
+        0.12499999999999999
+      ],
+      "xi_choice_vp": [
+        -0.625,
+        3.0208333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 14,
+      "phase_len": {
+        "real": 40,
+        "cf_a": 0,
+        "cf_b": 40
+      },
+      "nonsel_decisions_real": 26,
+      "xi_total_win": [
+        0.10416666666666667,
+        0.75
+      ],
+      "xi_total_vp": [
+        3.708333333333332,
+        1.0625
+      ],
+      "xi_choice_win": [
+        0.125,
+        -0.125
+      ],
+      "xi_choice_vp": [
+        1.6041666666666679,
+        -6.520833333333336
+      ],
+      "xi_total_win_sel": -0.8541666666666666,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.10416666666666669,
+        -0.22916666666666669
+      ],
+      "xi_total_vp": [
+        -10.104166666666664,
+        -0.1458333333333357
+      ],
+      "xi_choice_win": [
+        -0.10416666666666669,
+        -0.22916666666666669
+      ],
+      "xi_choice_vp": [
+        -10.104166666666664,
+        -0.1458333333333357
+      ],
+      "xi_total_win_sel": 0.33333333333333326,
+      "xi_choice_win_sel": 0.33333333333333326
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 8,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 6,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.041666666666666685,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0833333333333357,
+        -0.5
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.04166666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 8,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.25
+      ],
+      "xi_total_vp": [
+        -0.1875,
+        1.1458333333333286
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.25,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 15,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.08333333333333337
+      ],
+      "xi_total_vp": [
+        0.3125,
+        -0.0625
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.08333333333333333,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 1,
+      "round": 2,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 5,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 8,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.20833333333333334
+      ],
+      "xi_total_vp": [
+        -0.08333333333333393,
+        0.020833333333335702
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.20833333333333337,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 2,
+      "round": 14,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 2,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.8125
+      ],
+      "xi_total_vp": [
+        -2.416666666666666,
+        2.5625
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.8125,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.1875,
+        -0.14583333333333337
+      ],
+      "xi_total_vp": [
+        -0.9166666666666643,
+        1.8541666666666643
+      ],
+      "xi_choice_win": [
+        0.1875,
+        -0.14583333333333337
+      ],
+      "xi_choice_vp": [
+        -0.9166666666666643,
+        1.8541666666666643
+      ],
+      "xi_total_win_sel": -0.041666666666666664,
+      "xi_choice_win_sel": -0.041666666666666664
+    },
+    {
+      "role": "Settler",
+      "selector": 1,
+      "round": 12,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.22916666666666669,
+        0.22916666666666663
+      ],
+      "xi_total_vp": [
+        -0.6041666666666643,
+        -0.25
+      ],
+      "xi_choice_win": [
+        -0.22916666666666669,
+        0.22916666666666663
+      ],
+      "xi_choice_vp": [
+        -0.6041666666666643,
+        -0.25
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 13,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.19791666666666666,
+        0.0
+      ],
+      "xi_total_vp": [
+        -1.4166666666666643,
+        0.6875
+      ],
+      "xi_choice_win": [
+        -0.19791666666666666,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.4166666666666643,
+        0.6875
+      ],
+      "xi_total_win_sel": 0.19791666666666663,
+      "xi_choice_win_sel": 0.19791666666666663
+    },
+    {
+      "role": "Mayor",
+      "selector": 2,
+      "round": 0,
+      "phase_len": {
+        "real": 4,
+        "cf_a": 0,
+        "cf_b": 4
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.4166666666666667,
+        -0.08333333333333333
+      ],
+      "xi_total_vp": [
+        12.645833333333332,
+        -6.520833333333332
+      ],
+      "xi_choice_win": [
+        -0.1875,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -3.2916666666666714,
+        0.6666666666666679
+      ],
+      "xi_total_win_sel": -0.3333333333333333,
+      "xi_choice_win_sel": 0.1875
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 9,
+      "phase_len": {
+        "real": 32,
+        "cf_a": 12,
+        "cf_b": 32
+      },
+      "nonsel_decisions_real": 22,
+      "xi_total_win": [
+        -0.020833333333333332,
+        0.02083333333333337
+      ],
+      "xi_total_vp": [
+        0.375,
+        4.5625
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        3.8541666666666643,
+        -2.125
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 16,
+      "phase_len": {
+        "real": 15,
+        "cf_a": 0,
+        "cf_b": 15
+      },
+      "nonsel_decisions_real": 15,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.7916666666666643,
+        0.1875
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 0,
+      "round": 3,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.2708333333333286,
+        -0.5208333333333339
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.2708333333333286,
+        -0.5208333333333339
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 8,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 16,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 4,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.25,
+        0.041666666666666664
+      ],
+      "xi_total_vp": [
+        -6.791666666666671,
+        5.375
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.20833333333333326,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 0,
+      "round": 7,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.08333333333333337
+      ],
+      "xi_total_vp": [
+        7.6875,
+        -3.0416666666666643
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.08333333333333334,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.125
+      ],
+      "xi_total_vp": [
+        3.125,
+        2.8958333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.125,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 0,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 3,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 11,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 2,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        0.10416666666666663
+      ],
+      "xi_total_vp": [
+        -0.14583333333333215,
+        -0.1875
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.10416666666666669,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 1,
+      "round": 17,
+      "phase_len": {
+        "real": 4,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 3,
+      "xi_total_win": [
+        -0.08333333333333333,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.8541666666666643,
+        -4.416666666666664
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        1.0,
+        -2.0
+      ],
+      "xi_total_win_sel": 0.08333333333333337,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 1,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        1.3541666666666643,
+        3.7708333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        1.3541666666666643,
+        3.7708333333333357
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 12,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.04166666666666663,
+        -0.041666666666666664
+      ],
+      "xi_total_vp": [
+        0.1458333333333357,
+        -0.375
+      ],
+      "xi_choice_win": [
+        0.04166666666666663,
+        -0.041666666666666664
+      ],
+      "xi_choice_vp": [
+        0.1458333333333357,
+        -0.375
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 2,
+      "round": 14,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.25,
+        0.25
+      ],
+      "xi_total_vp": [
+        -2.1041666666666643,
+        -0.3333333333333286
+      ],
+      "xi_choice_win": [
+        -0.25,
+        0.25
+      ],
+      "xi_choice_vp": [
+        -2.1041666666666643,
+        -0.3333333333333286
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Mayor",
+      "selector": 0,
+      "round": 3,
+      "phase_len": {
+        "real": 12,
+        "cf_a": 0,
+        "cf_b": 12
+      },
+      "nonsel_decisions_real": 8,
+      "xi_total_win": [
+        -0.14583333333333331,
+        0.14583333333333337
+      ],
+      "xi_total_vp": [
+        -0.6041666666666714,
+        3.1666666666666643
+      ],
+      "xi_choice_win": [
+        0.09375,
+        -0.11458333333333326
+      ],
+      "xi_choice_vp": [
+        -3.0416666666666714,
+        -3.4791666666666714
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.020833333333333332
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 10,
+      "phase_len": {
+        "real": 36,
+        "cf_a": 14,
+        "cf_b": 36
+      },
+      "nonsel_decisions_real": 24,
+      "xi_total_win": [
+        0.0,
+        0.33333333333333337
+      ],
+      "xi_total_vp": [
+        -2.625,
+        5.791666666666671
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.14583333333333331
+      ],
+      "xi_choice_vp": [
+        -3.083333333333334,
+        -1.7291666666666643
+      ],
+      "xi_total_win_sel": -0.33333333333333326,
+      "xi_choice_win_sel": 0.14583333333333337
+    },
+    {
+      "role": "Mayor",
+      "selector": 1,
+      "round": 16,
+      "phase_len": {
+        "real": 31,
+        "cf_a": 0,
+        "cf_b": 31
+      },
+      "nonsel_decisions_real": 31,
+      "xi_total_win": [
+        0.020833333333333332,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0625,
+        0.04166666666666785
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        -1.7708333333333286,
+        -0.0625
+      ],
+      "xi_total_win_sel": -0.02083333333333337,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 2,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        0.0,
+        -0.08333333333333337
+      ],
+      "xi_total_vp": [
+        0.8541666666666679,
+        0.375
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.08333333333333337
+      ],
+      "xi_choice_vp": [
+        0.8541666666666679,
+        0.375
+      ],
+      "xi_total_win_sel": 0.08333333333333331,
+      "xi_choice_win_sel": 0.08333333333333331
+    },
+    {
+      "role": "Builder",
+      "selector": 2,
+      "round": 11,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Builder",
+      "selector": 1,
+      "round": 15,
+      "phase_len": {
+        "real": 0,
+        "cf_a": 0,
+        "cf_b": 0
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 3,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0625,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.6666666666666714,
+        -0.10416666666666607
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.0625,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 2,
+      "round": 11,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.47916666666666674
+      ],
+      "xi_total_vp": [
+        -0.47916666666666785,
+        1.3958333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.4791666666666667,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Craftsman",
+      "selector": 1,
+      "round": 13,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.29166666666666663,
+        0.0
+      ],
+      "xi_total_vp": [
+        3.1666666666666714,
+        -2.854166666666666
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": -0.29166666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Trader",
+      "selector": 2,
+      "round": 2,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 0,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 1,
+      "xi_total_win": [
+        -0.020833333333333332,
+        0.14583333333333337
+      ],
+      "xi_total_vp": [
+        -2.5,
+        3.6041666666666643
+      ],
+      "xi_choice_win": [
+        -0.020833333333333332,
+        0.14583333333333337
+      ],
+      "xi_choice_vp": [
+        -2.5,
+        3.6041666666666643
+      ],
+      "xi_total_win_sel": -0.12499999999999994,
+      "xi_choice_win_sel": -0.12499999999999994
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 4,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.02083333333333333,
+        -0.08333333333333331
+      ],
+      "xi_total_vp": [
+        1.6458333333333321,
+        -1.375
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.10416666666666663,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 9,
+      "phase_len": {
+        "real": 1,
+        "cf_a": 1,
+        "cf_b": 1
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Captain",
+      "selector": 0,
+      "round": 15,
+      "phase_len": {
+        "real": 2,
+        "cf_a": 1,
+        "cf_b": 2
+      },
+      "nonsel_decisions_real": 0,
+      "xi_total_win": [
+        -0.375,
+        0.37500000000000006
+      ],
+      "xi_total_vp": [
+        -1.7083333333333286,
+        -0.7708333333333357
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 0,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        -0.08333333333333331,
+        0.12500000000000006
+      ],
+      "xi_total_vp": [
+        -0.9583333333333286,
+        2.6875
+      ],
+      "xi_choice_win": [
+        -0.08333333333333331,
+        0.12500000000000006
+      ],
+      "xi_choice_vp": [
+        -0.9583333333333286,
+        2.6875
+      ],
+      "xi_total_win_sel": -0.041666666666666664,
+      "xi_choice_win_sel": -0.041666666666666664
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 11,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        -0.0625
+      ],
+      "xi_total_vp": [
+        3.833333333333332,
+        -2.8125
+      ],
+      "xi_choice_win": [
+        0.0,
+        -0.0625
+      ],
+      "xi_choice_vp": [
+        3.833333333333332,
+        -2.8125
+      ],
+      "xi_total_win_sel": 0.0625,
+      "xi_choice_win_sel": 0.0625
+    },
+    {
+      "role": "Settler",
+      "selector": 0,
+      "round": 17,
+      "phase_len": {
+        "real": 3,
+        "cf_a": 1,
+        "cf_b": 3
+      },
+      "nonsel_decisions_real": 2,
+      "xi_total_win": [
+        0.0,
+        0.0
+      ],
+      "xi_total_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_win": [
+        0.0,
+        0.0
+      ],
+      "xi_choice_vp": [
+        0.0,
+        0.0
+      ],
+      "xi_total_win_sel": 0.0,
+      "xi_choice_win_sel": 0.0
+    }
+  ],
+  "elapsed_s": 554.1
+}

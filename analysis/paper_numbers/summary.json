@@ -1,0 +1,231 @@
+{
+ "training_episode_length": {
+  "std": {
+   "mean_ep_len": 282.1
+  },
+  "abl": {
+   "mean_ep_len": 236.7
+  },
+  "terminal_reward_ratio_abl_over_std": 1.192
+ },
+ "xi_choice_negative_share": {
+  "Settler": 0.405,
+  "Mayor": 0.411,
+  "Builder": 0.458,
+  "Craftsman": 0.0,
+  "Trader": 0.083,
+  "Captain": 0.06
+ },
+ "phases_without_nonselector_decision": {
+  "Settler": "0/84",
+  "Mayor": "6/84",
+  "Builder": "2/84",
+  "Craftsman": "84/84",
+  "Trader": "61/84",
+  "Captain": "28/84"
+ },
+ "captain_xi_choice_vp": {
+  "mean": -0.008,
+  "min": -7.48,
+  "max": 4.0
+ },
+ "co_primary_xi_total_by_stage": {
+  "stage1": {
+   "mean": 0.027,
+   "se": 0.0069,
+   "median": 0.0,
+   "has_source_game_ids": false
+  },
+  "stage2": {
+   "mean": 0.0123,
+   "se": 0.0051,
+   "median": 0.0,
+   "has_source_game_ids": false
+  },
+  "stage3": {
+   "mean": 0.0113,
+   "se": 0.003,
+   "median": 0.0,
+   "has_source_game_ids": true
+  }
+ },
+ "ladder_steps_vs_2ava": {
+  "mcts50": {
+   "win_rate": 0.521,
+   "games": 144
+  },
+  "mcts100": {
+   "win_rate": 0.812,
+   "games": 96
+  },
+  "mcts300": {
+   "win_rate": 0.99,
+   "games": 96
+  },
+  "mcts800": {
+   "win_rate": 0.986,
+   "games": 144
+  },
+  "ppo_00507904": {
+   "win_rate": 0.694,
+   "games": 288
+  },
+  "ppo_01507328": {
+   "win_rate": 0.729,
+   "games": 288
+  },
+  "ppo_02506752": {
+   "win_rate": 0.903,
+   "games": 288
+  },
+  "ppo_final": {
+   "win_rate": 0.896,
+   "games": 288
+  }
+ },
+ "ava_vs_2random_standard": {
+  "win_rate": 0.924,
+  "games": 996,
+  "wilson95": [
+   0.906,
+   0.939
+  ]
+ },
+ "mcts200_vs_2ava_standard": {
+  "win_rate": 0.9,
+  "games": 300,
+  "wilson95": [
+   0.861,
+   0.929
+  ]
+ },
+ "ava_vs_2random_ablation": {
+  "win_rate": 0.994,
+  "games": 996,
+  "wilson95": [
+   0.987,
+   0.997
+  ]
+ },
+ "mcts200_vs_2ava_ablation": {
+  "win_rate": 0.65,
+  "games": 300,
+  "wilson95": [
+   0.594,
+   0.702
+  ]
+ },
+ "depth_comparison_b200": {
+  "mcts_win_depth100": 0.26,
+  "mcts_win_unbounded": 0.243,
+  "diff_unbounded_minus_100": -0.017,
+  "ci95": [
+   -0.086,
+   0.053
+  ],
+  "vp_margin_depth100": 12.82,
+  "vp_margin_unbounded": 14.76,
+  "vp_margin_p_two_sided": 0.084
+ },
+ "br_vs_2sp_ppo_0": {
+  "seed0": {
+   "win_rate": 0.6486,
+   "distinct_games": 498,
+   "wilson95": [
+    0.606,
+    0.689
+   ]
+  },
+  "seed1": {
+   "win_rate": 0.6285,
+   "distinct_games": 498,
+   "wilson95": [
+    0.585,
+    0.67
+   ]
+  }
+ },
+ "br_training_runs": {
+  "br_vs_champion_s0": {
+   "transitions": 5013504,
+   "first_rolling_win": 0.0,
+   "max_rolling_win": 0.0,
+   "last_rolling_win": 0.0,
+   "lr_first": 0.000299
+  },
+  "br_vs_champion_s1": {
+   "transitions": 5013504,
+   "first_rolling_win": 0.0,
+   "max_rolling_win": 0.0,
+   "last_rolling_win": 0.0,
+   "lr_first": 0.000299
+  },
+  "br_warm_s0": {
+   "transitions": 573440,
+   "first_rolling_win": 0.2269,
+   "max_rolling_win": 0.2269,
+   "last_rolling_win": 0.0,
+   "lr_first": 0.000299
+  },
+  "br_warm_s1": {
+   "transitions": 606208,
+   "first_rolling_win": 0.2685,
+   "max_rolling_win": 0.2685,
+   "last_rolling_win": 0.0,
+   "lr_first": 0.000299
+  },
+  "br_ft_s0": {
+   "transitions": 5013504,
+   "first_rolling_win": 0.2269,
+   "max_rolling_win": 0.63,
+   "last_rolling_win": 0.598,
+   "lr_first": 9.97e-05
+  },
+  "br_ft_s1": {
+   "transitions": 5013504,
+   "first_rolling_win": 0.2685,
+   "max_rolling_win": 0.632,
+   "last_rolling_win": 0.592,
+   "lr_first": 9.97e-05
+  }
+ },
+ "masking": {
+  "full": {
+   "mean": 0.914,
+   "sd": 0.016,
+   "vp_margin": 17.7
+  },
+  "masked": {
+   "mean": 0.981,
+   "sd": 0.011,
+   "vp_margin": 29.0
+  },
+  "welch_p": 0.00012169537281911242,
+  "mann_whitney_p": 0.007936507936507936,
+  "cohens_d_full_minus_masked": -4.89,
+  "head_to_head": {
+   "masked_vs_2sp_ppo_0": {
+    "win_rate": 0.3474,
+    "distinct_games": 498,
+    "wilson95": [
+     0.307,
+     0.39
+    ]
+   },
+   "sp_ppo_0_vs_2masked": {
+    "win_rate": 0.3032,
+    "distinct_games": 498,
+    "wilson95": [
+     0.264,
+     0.345
+    ]
+   }
+  }
+ },
+ "transfer": {
+  "transfer_0.5M": 0.713,
+  "scratch_0.5M_mean": 0.727,
+  "transfer_final_996": 0.93,
+  "scratch_final_996_mean": 0.914
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "sppo0_ava2_std": {
+  "distinct_games": 498,
+  "games_vp_differs": 3,
+  "games_winner_differs": 0,
+  "win_rate_fixed": {
+   "ppo": 0.9016,
+   "ava": 0.0492
+  },
+  "win_rate_prefix": {
+   "ppo": 0.9016,
+   "ava": 0.0492
+  }
+ },
+ "noaoe_ava2_std": {
+  "distinct_games": 498,
+  "games_vp_differs": 6,
+  "games_winner_differs": 1,
+  "win_rate_fixed": {
+   "ppo": 0.5562,
+   "ava": 0.2239
+  },
+  "win_rate_prefix": {
+   "ppo": 0.5582,
+   "ava": 0.2229
+  }
+ },
+ "noaoe_ava2_abl": {
+  "distinct_games": 498,
+  "games_vp_differs": 81,
+  "games_winner_differs": 1,
+  "win_rate_fixed": {
+   "ppo": 0.9478,
+   "ava": 0.0261
+  },
+  "win_rate_prefix": {
+   "ppo": 0.9498,
+   "ava": 0.0251
+  }
+ },
+ "cross_abl": {
+  "distinct_games": 996,
+  "games_vp_differs": 112,
+  "games_winner_differs": 7,
+  "win_rate_fixed": {
+   "ppo": 0.0131,
+   "ppo2": 0.9508,
+   "ava": 0.0382
+  },
+  "win_rate_prefix": {
+   "ppo": 0.0141,
+   "ppo2": 0.9558,
+   "ava": 0.0321
+  }
+ }
+}

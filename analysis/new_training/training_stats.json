@@ -1,0 +1,97 @@
+{
+ "standard": {
+  "games": 16580,
+  "rounds_per_game": 18.482,
+  "replaced_per_game": 0.0,
+  "replaced_other_per_game": 0.0,
+  "replaced_own_per_game": 0.0,
+  "stored_per_game": 302.422,
+  "stored_other_phase_share": 0.521,
+  "vp_margin_vs_ava": 19.92,
+  "win_rate_vs_sp_ppo_0": 0.282,
+  "win_rate_vs_sp_ppo_0_seeds": [
+   0.219,
+   0.281,
+   0.323,
+   0.294,
+   0.294
+  ],
+  "games_vs_sp_ppo_0_per_policy": 768
+ },
+ "selector_only": {
+  "games": 19878,
+  "rounds_per_game": 35.763,
+  "replaced_per_game": 0.0,
+  "replaced_other_per_game": 0.0,
+  "replaced_own_per_game": 0.0,
+  "stored_per_game": 252.426,
+  "stored_other_phase_share": 0.0,
+  "vp_margin_vs_ava": 9.5,
+  "win_rate_vs_sp_ppo_0": 0.01,
+  "win_rate_vs_sp_ppo_0_seeds": [
+   0.005,
+   0.016,
+   0.01,
+   0.018,
+   0.0
+  ],
+  "games_vs_sp_ppo_0_per_policy": 768
+ },
+ "nonselector_default": {
+  "games": 36350,
+  "rounds_per_game": 24.489,
+  "replaced_per_game": 108.346,
+  "replaced_other_per_game": 108.346,
+  "replaced_own_per_game": 0.0,
+  "stored_per_game": 137.939,
+  "stored_other_phase_share": 0.0,
+  "vp_margin_vs_ava": 5.18,
+  "win_rate_vs_sp_ppo_0": 0.026,
+  "win_rate_vs_sp_ppo_0_seeds": [
+   0.023,
+   0.031,
+   0.026,
+   0.029,
+   0.021
+  ],
+  "games_vs_sp_ppo_0_per_policy": 768
+ },
+ "ownphase_default": {
+  "games": 36553,
+  "rounds_per_game": 23.405,
+  "replaced_per_game": 42.59,
+  "replaced_other_per_game": 0.0,
+  "replaced_own_per_game": 42.59,
+  "stored_per_game": 137.226,
+  "stored_other_phase_share": 0.469,
+  "vp_margin_vs_ava": 13.75,
+  "win_rate_vs_sp_ppo_0": 0.001,
+  "win_rate_vs_sp_ppo_0_seeds": [
+   0.0,
+   0.0,
+   0.003,
+   0.0,
+   0.0
+  ],
+  "games_vs_sp_ppo_0_per_policy": 768
+ },
+ "random_phase": {
+  "games": 39259,
+  "rounds_per_game": 25.759,
+  "replaced_per_game": 95.19,
+  "replaced_other_per_game": 58.562,
+  "replaced_own_per_game": 36.628,
+  "stored_per_game": 127.749,
+  "stored_other_phase_share": 0.231,
+  "vp_margin_vs_ava": 12.28,
+  "win_rate_vs_sp_ppo_0": 0.011,
+  "win_rate_vs_sp_ppo_0_seeds": [
+   0.01,
+   0.013,
+   0.021,
+   0.0,
+   0.013
+  ],
+  "games_vs_sp_ppo_0_per_policy": 768
+ }
+}
