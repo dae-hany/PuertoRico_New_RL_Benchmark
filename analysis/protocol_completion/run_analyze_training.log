@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "./paper/revision2/claude/experiments/analyze_training.py", line 243, in <module>
+    main()
+  File "./paper/revision2/claude/experiments/analyze_training.py", line 177, in main
+    win[seed, r["deck_seed"] - lo2] += r["win"] / 6
+                                       ~~~~~~~~~^~~
+TypeError: unsupported operand type(s) for /: 'NoneType' and 'int'
+
+real	0m5.278s
+user	0m5.130s
+sys	0m0.145s

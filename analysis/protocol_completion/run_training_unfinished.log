@@ -1,0 +1,17 @@
+arch_standard {'intact_d1': 0.901, 'nonselector_d1': 0.338, 'own_phase_d1': 0.343, 'random_phase_d1': 0.153, 'nonselector_d0': 0.334, 'random_phase_d0': 0.153}
+arch_selector_only {'intact_d1': 0.58, 'nonselector_d1': 0.267, 'own_phase_d1': 0.212, 'random_phase_d1': 0.093, 'nonselector_d0': 0.265, 'random_phase_d0': 0.092}
+new_standard {'intact_d1': 0.92, 'nonselector_d1': 0.315, 'own_phase_d1': 0.475, 'random_phase_d1': 0.172, 'nonselector_d0': 0.312, 'random_phase_d0': 0.172}
+new_nonselector_default {'intact_d1': 0.49, 'nonselector_d1': 0.686, 'own_phase_d1': 0.092, 'random_phase_d1': 0.122, 'nonselector_d0': 0.664, 'random_phase_d0': 0.118}
+new_ownphase_default {'intact_d1': 0.81, 'nonselector_d1': 0.0, 'own_phase_d1': 0.77, 'random_phase_d1': 0.309, 'nonselector_d0': 0.0, 'random_phase_d0': 0.308}
+new_random_phase {'intact_d1': 0.741, 'nonselector_d1': 0.127, 'own_phase_d1': 0.58, 'random_phase_d1': 0.234, 'nonselector_d0': 0.126, 'random_phase_d0': 0.233}
+new_selector_only {'intact_d1': 0.613, 'nonselector_d1': 0.287, 'own_phase_d1': 0.235, 'random_phase_d1': 0.088, 'nonselector_d0': 0.288, 'random_phase_d0': 0.087}
+new_standard__minus__new_nonselector_default 0.43 [0.32, 0.541]
+new_standard__minus__new_ownphase_default 0.11 [0.042, 0.184]
+new_standard__minus__new_random_phase 0.179 [0.114, 0.249]
+new_standard__minus__new_selector_only 0.307 [0.239, 0.374]
+new_nonselector_default__minus__new_selector_only -0.122 [-0.245, -0.002]
+new_nonselector_default__minus__new_ownphase_default -0.32 [-0.443, -0.197]
+new_nonselector_default__minus__new_random_phase -0.251 [-0.374, -0.128]
+new_standard__minus__arch_standard 0.019 [-0.017, 0.053]
+new_selector_only__minus__arch_selector_only 0.033 [-0.066, 0.137]
+arch_standard__minus__arch_selector_only 0.321 [0.241, 0.41]

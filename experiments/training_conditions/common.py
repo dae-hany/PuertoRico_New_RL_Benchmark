@@ -17,6 +17,7 @@ for _name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
+RES = ROOT / "results" / "training_conditions"
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 

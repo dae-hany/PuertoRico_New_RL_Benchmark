@@ -1,0 +1,962 @@
+[
+ {
+  "label": "ckpt__rs_S__s0__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s0__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s1__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s2__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s3__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s4__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s5__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s6__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_S__s7__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s0__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s1__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s2__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s3__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s4__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s5__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s6__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_D__s7__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s0__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s1__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s2__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s3__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s4__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s5__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s6__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_final.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00100000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00100000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00200000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00200000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00300000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00300000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00400000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00400000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00500000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00500000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00600000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00600000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00700000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00700000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00800000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00800000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__00900000",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_00900000.pt"
+ },
+ {
+  "label": "ckpt__rs_Rnd__s7__final",
+  "checkpoint": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_final.pt"
+ }
+]

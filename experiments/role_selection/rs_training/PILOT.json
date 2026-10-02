@@ -1,0 +1,14 @@
+{
+ "baseline_win_rate": 0.0,
+ "baseline_games": 300,
+ "opponents": "ava",
+ "transitions_per_hour": 137936.4103540481,
+ "throughput_run": {
+  "transitions": 69765,
+  "games": 3721,
+  "elapsed_s": 1820.8,
+  "transitions_per_hour": 137936.4103540481
+ },
+ "budget": 1000000,
+ "rule": "PROTOCOL.md B5: opponents=ava if baseline < 0.05; budget=min(1e6, floor50k(20 h x throughput)), at least 2e5"
+}

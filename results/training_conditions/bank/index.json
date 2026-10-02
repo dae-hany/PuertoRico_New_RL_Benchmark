@@ -1,0 +1,9555 @@
+[
+ {
+  "game": 109,
+  "deck_seed": 20263109,
+  "profile": "ava_eps",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "f1674d28ac9ddd5e6d955e51dfb8e2ab843da15eea9c093c3f9fccd3c1ef2234",
+  "state": 0
+ },
+ {
+  "game": 45,
+  "deck_seed": 20263045,
+  "profile": "ava_eps",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "10dd6dd114a3d3e721960e5c79ac4c22a5d6bdeb1aa208162b1d824b158b8805",
+  "state": 1
+ },
+ {
+  "game": 63,
+  "deck_seed": 20263063,
+  "profile": "ava_eps",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "786915197befc4d36c945d265270f84d4572a46db3e6d0ff43c4e910c8076a25",
+  "state": 2
+ },
+ {
+  "game": 57,
+  "deck_seed": 20263057,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "64080354c5d8aee0c6e40126d75e13afe59ce1456dfb795ea35071c3ab3fe6d4",
+  "state": 3
+ },
+ {
+  "game": 91,
+  "deck_seed": 20263091,
+  "profile": "ava_eps",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "dd1ba713a70cbcc4e45b72670a5e3ca792f5f3739e0d69d7fb07429b3fbb7d6a",
+  "state": 4
+ },
+ {
+  "game": 89,
+  "deck_seed": 20263089,
+  "profile": "ava_eps",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "8fa8f47baf162426ee826336f0ad8f501803e22191cad830bf44e01ee85eb832",
+  "state": 5
+ },
+ {
+  "game": 79,
+  "deck_seed": 20263079,
+  "profile": "ava_eps",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "9deb42e9f6f379d43ec5de50b73763dfc9521bf7e825d82bf3e3ae2b78ad9119",
+  "state": 6
+ },
+ {
+  "game": 87,
+  "deck_seed": 20263087,
+  "profile": "ava_eps",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "f8061bcb3265949cba347274eae6432b01aee0a5eeffd1bc439dcf00262ef9a4",
+  "state": 7
+ },
+ {
+  "game": 31,
+  "deck_seed": 20263031,
+  "profile": "ava_eps",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "966d53ecaa79084dd16fc668fcbca75e161a08c4401ab7d54fdfa223acf66a49",
+  "state": 8
+ },
+ {
+  "game": 27,
+  "deck_seed": 20263027,
+  "profile": "ava_eps",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "b218895c07867b9ff0693b55e1bdcb0ec597ed704f372d61f5793b594572160e",
+  "state": 9
+ },
+ {
+  "game": 121,
+  "deck_seed": 20263121,
+  "profile": "ava_eps",
+  "candidate": 16,
+  "round": 5,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "326aa7da13caa4c53ea515db33db3212dd6d8c711026f3cdfcdc9eaceeb27a19",
+  "state": 10
+ },
+ {
+  "game": 35,
+  "deck_seed": 20263035,
+  "profile": "ava_eps",
+  "candidate": 11,
+  "round": 3,
+  "tercile": 0,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "ee35a1f0051e467eeae7b0657a2f0d1a7a1d5ee1407c5d156f271303aad188ed",
+  "state": 11
+ },
+ {
+  "game": 119,
+  "deck_seed": 20263119,
+  "profile": "ava_eps",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "230774a12beb7e46ab4226580ea120c5a64d582f0340545cb5c0ed80eb239cd4",
+  "state": 12
+ },
+ {
+  "game": 53,
+  "deck_seed": 20263053,
+  "profile": "ava_eps",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "a77bc300e7dac4736c2e8994176f8cd5a77653ab2187cc7d3eac89c42e74befc",
+  "state": 13
+ },
+ {
+  "game": 53,
+  "deck_seed": 20263053,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3f068bf421aac1440945890454504ee2a0972552b76859163244e59bb1604ab8",
+  "state": 14
+ },
+ {
+  "game": 57,
+  "deck_seed": 20263057,
+  "profile": "ava_eps",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b981005fdb6c618795d75772944e0b7adb1c7b474a25006e9dc153dd3f837c85",
+  "state": 15
+ },
+ {
+  "game": 39,
+  "deck_seed": 20263039,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d9140a6e7686a1c56c6bc3422d557acfa899feee4c860fcb644c829d2f3eabe6",
+  "state": 16
+ },
+ {
+  "game": 91,
+  "deck_seed": 20263091,
+  "profile": "ava_eps",
+  "candidate": 32,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "9cd3b45c606b499130f67f336b2347c24d56df683c3119b8edfaee572e0d1505",
+  "state": 17
+ },
+ {
+  "game": 3,
+  "deck_seed": 20263003,
+  "profile": "ava_eps",
+  "candidate": 35,
+  "round": 11,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "588b901b66661ab37abc3111343acca743a511bd315076c86b41ac5330db0556",
+  "state": 18
+ },
+ {
+  "game": 105,
+  "deck_seed": 20263105,
+  "profile": "ava_eps",
+  "candidate": 35,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "digest": "ea39e9a3aee0bdb9a511702f89bf0d0912b5cc5f345e4cbf6fd9ff8b68f27b9c",
+  "state": 19
+ },
+ {
+  "game": 5,
+  "deck_seed": 20263005,
+  "profile": "ava_eps",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "46223a22558ce2616818f5e7ec51b97af6dc539cc6185bfd7a6f8e03774455ee",
+  "state": 20
+ },
+ {
+  "game": 39,
+  "deck_seed": 20263039,
+  "profile": "ava_eps",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3f350f509463b55a2abf0171e407012a2d38fee5cab53bf611bd25638e2d356b",
+  "state": 21
+ },
+ {
+  "game": 53,
+  "deck_seed": 20263053,
+  "profile": "ava_eps",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "d0d7fe41ab6b81ea9eaad60782c0c5abe63a1996d7b1719adb29a4b91426c816",
+  "state": 22
+ },
+ {
+  "game": 31,
+  "deck_seed": 20263031,
+  "profile": "ava_eps",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 1,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ba27c02d8d2b62a9d03d147a15b2c64f606a1a197ea6bd092bd1b87f82ed9b32",
+  "state": 23
+ },
+ {
+  "game": 115,
+  "deck_seed": 20263115,
+  "profile": "ava_eps",
+  "candidate": 32,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "87534f58153953354f5619b2ac48d9c3b88e5ba91cfc845a1544982ca9916611",
+  "state": 24
+ },
+ {
+  "game": 71,
+  "deck_seed": 20263071,
+  "profile": "ava_eps",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "8e01a54bef296a63dfffe8200eaab05a346641144f740a34d3f25f48e556ba9e",
+  "state": 25
+ },
+ {
+  "game": 19,
+  "deck_seed": 20263019,
+  "profile": "ava_eps",
+  "candidate": 31,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "45534c385f29f0eb9b41eab49a639e1af38eb128b9027b4e67c021fd3a683f9f",
+  "state": 26
+ },
+ {
+  "game": 123,
+  "deck_seed": 20263123,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "920a6d30480e2cd63e152a20fcbaedb1b3009cc813e96bc0fa8813902e9346e5",
+  "state": 27
+ },
+ {
+  "game": 99,
+  "deck_seed": 20263099,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "46735ffd252a307f22e3f4c72b344cdcb043b0c911d4dae81c6e0bb08ff5bdb3",
+  "state": 28
+ },
+ {
+  "game": 9,
+  "deck_seed": 20263009,
+  "profile": "ava_eps",
+  "candidate": 53,
+  "round": 17,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "e82eb1c54ddaf77f7b8bab5087a927b20c0040fb94f27842593df59abbabd160",
+  "state": 29
+ },
+ {
+  "game": 9,
+  "deck_seed": 20263009,
+  "profile": "ava_eps",
+  "candidate": 55,
+  "round": 18,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "9be1794869b7603764f2035a9c04d094858302e707b72eda7ef27c881f442cc6",
+  "state": 30
+ },
+ {
+  "game": 91,
+  "deck_seed": 20263091,
+  "profile": "ava_eps",
+  "candidate": 41,
+  "round": 13,
+  "tercile": 2,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "09afb415ad7738b7cd9adeb9a21cc1b5eb1e1905387ef653186935ff580eb1b8",
+  "state": 31
+ },
+ {
+  "game": 93,
+  "deck_seed": 20263093,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "d0c69c544d5a70a91d375819ec3b94d4bd40b38d3733650398c249a960dea76a",
+  "state": 32
+ },
+ {
+  "game": 69,
+  "deck_seed": 20263069,
+  "profile": "ava_eps",
+  "candidate": 55,
+  "round": 18,
+  "tercile": 2,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "4d9bb40cfe8445a011bf849707a0904022b1e94feace568f2111852389d680ab",
+  "state": 33
+ },
+ {
+  "game": 99,
+  "deck_seed": 20263099,
+  "profile": "ava_eps",
+  "candidate": 53,
+  "round": 17,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "0e641abffa7883e1c7229a652b66084242e72862349c42303d5dbd2d820443a6",
+  "state": 34
+ },
+ {
+  "game": 63,
+  "deck_seed": 20263063,
+  "profile": "ava_eps",
+  "candidate": 55,
+  "round": 18,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "fad5daf18583b5aa95120852f29d9d43c8753a2bb0a00a5f21716af1ae3fb105",
+  "state": 35
+ },
+ {
+  "game": 7,
+  "deck_seed": 20263007,
+  "profile": "ava_eps",
+  "candidate": 58,
+  "round": 19,
+  "tercile": 2,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "a334722c46eb49694b5fb48e4a94a594fe1d70352e06ddc1e39d13a46388d2ac",
+  "state": 36
+ },
+ {
+  "game": 125,
+  "deck_seed": 20263125,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "32dde3e8eac56f5ed2693d51b61b8c28129681fa8e0fe2461866b54c2060354e",
+  "state": 37
+ },
+ {
+  "game": 29,
+  "deck_seed": 20263029,
+  "profile": "ava_eps",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "16ceaeda1922917c132feed2e9732b13cbf15387f60290175e3b430afad763e4",
+  "state": 38
+ },
+ {
+  "game": 51,
+  "deck_seed": 20263051,
+  "profile": "ava_eps",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ead06f96cbec44774b1a296abda9e0df7271ccf8c32d780d1e075d74d25ebe0a",
+  "state": 39
+ },
+ {
+  "game": 1,
+  "deck_seed": 20263001,
+  "profile": "ava_eps",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "a0a230d7dc5631a31874d9214bdd88f1eedf05732d8e55b05908fee729d951e0",
+  "state": 40
+ },
+ {
+  "game": 83,
+  "deck_seed": 20263083,
+  "profile": "ava_eps",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "57ca71b91511e9f91c3974c4c29b4bda233cad5891fdbdd670c8c78fa1829396",
+  "state": 41
+ },
+ {
+  "game": 99,
+  "deck_seed": 20263099,
+  "profile": "ava_eps",
+  "candidate": 18,
+  "round": 6,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "57e24e88e19147d417108ce9bc97f46d739bdc944256165465b9aa9173ad0f0b",
+  "state": 42
+ },
+ {
+  "game": 95,
+  "deck_seed": 20263095,
+  "profile": "ava_eps",
+  "candidate": 2,
+  "round": 0,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "d5e8459250145b3f1d8c6bc55334212b04c58ca8dc0d4517013a855f918ec9dc",
+  "state": 43
+ },
+ {
+  "game": 99,
+  "deck_seed": 20263099,
+  "profile": "ava_eps",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "ad6191265c79301fb23356c4bbc7f4fcba031db4349136b315e8e0246d31b76a",
+  "state": 44
+ },
+ {
+  "game": 57,
+  "deck_seed": 20263057,
+  "profile": "ava_eps",
+  "candidate": 19,
+  "round": 6,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "cb91352f88e203ca5730120cc7911e9f1e6c11b4ed9e939b4faed71213775b4c",
+  "state": 45
+ },
+ {
+  "game": 109,
+  "deck_seed": 20263109,
+  "profile": "ava_eps",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "431ab856577ba0ae0c7bfc73d111a747b66085533d4da02aaca3886c35cd91e4",
+  "state": 46
+ },
+ {
+  "game": 41,
+  "deck_seed": 20263041,
+  "profile": "ava_eps",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "digest": "cbbc2a4fe7bb741cab71a5ec85cdf7c9c3635a31137936f31aea43f44508e36b",
+  "state": 47
+ },
+ {
+  "game": 51,
+  "deck_seed": 20263051,
+  "profile": "ava_eps",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "digest": "a448c9b1d11e9fa3e989d0d1ff18eabc7068234db637ed476c6ea4e67691a6bf",
+  "state": 48
+ },
+ {
+  "game": 119,
+  "deck_seed": 20263119,
+  "profile": "ava_eps",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "d0589907b2e714741eddc4c65f2b7fa00c4e539f951a61b47849c26168e17375",
+  "state": 49
+ },
+ {
+  "game": 5,
+  "deck_seed": 20263005,
+  "profile": "ava_eps",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "0bbbf8dee8afb9d156544dc123445f9216f82860884a6cee590594fb14c01476",
+  "state": 50
+ },
+ {
+  "game": 121,
+  "deck_seed": 20263121,
+  "profile": "ava_eps",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "b4d11d0ac4894f4d2856d451536ea80b413c2bdc6c2ecd0028a46b180f48bdf0",
+  "state": 51
+ },
+ {
+  "game": 75,
+  "deck_seed": 20263075,
+  "profile": "ava_eps",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "565a78d2838cba24c0a3c533e4a232932a2fa5b8404f88a71f6b8622157eb624",
+  "state": 52
+ },
+ {
+  "game": 91,
+  "deck_seed": 20263091,
+  "profile": "ava_eps",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "2089a6ad983d7b415e9bbc90dc3ed892c2b9236ac59a6b9297e21bac2217c352",
+  "state": 53
+ },
+ {
+  "game": 101,
+  "deck_seed": 20263101,
+  "profile": "ava_eps",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "c649947230d2534a1cf0a4022c5dc44f266d486d5ecdb2fa59c1f7b872072448",
+  "state": 54
+ },
+ {
+  "game": 3,
+  "deck_seed": 20263003,
+  "profile": "ava_eps",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9a9b7aa6c03009c614dcf03530c825856d400d1db728881e4005b777639c63a6",
+  "state": 55
+ },
+ {
+  "game": 43,
+  "deck_seed": 20263043,
+  "profile": "ava_eps",
+  "candidate": 36,
+  "round": 12,
+  "tercile": 1,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9d2bd2d7a4c3a77efbbddfde6a8de29cf2c382dc1f1124adbe281087a2c3bcd3",
+  "state": 56
+ },
+ {
+  "game": 89,
+  "deck_seed": 20263089,
+  "profile": "ava_eps",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "250451d6a471dffbf33870911d64481e69d68599fa79ca4a3b5fbf363a16666d",
+  "state": 57
+ },
+ {
+  "game": 61,
+  "deck_seed": 20263061,
+  "profile": "ava_eps",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "4fbc994e34fa9f13f10bd091e9c633ced19941627ea8e67dae5f1145a2fc4ccd",
+  "state": 58
+ },
+ {
+  "game": 71,
+  "deck_seed": 20263071,
+  "profile": "ava_eps",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "266e540caa049844dbfae417fadf5456b6b090945a15bc1939a72c2373f5f8fa",
+  "state": 59
+ },
+ {
+  "game": 59,
+  "deck_seed": 20263059,
+  "profile": "ava_eps",
+  "candidate": 27,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f18664e99b748ede968a8492b0134c041a4be5587cd91dd7486403252689fabe",
+  "state": 60
+ },
+ {
+  "game": 7,
+  "deck_seed": 20263007,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b4eca684629324ba654c9d0125a8d9103752efb8e4588e5a2f506461b23717cd",
+  "state": 61
+ },
+ {
+  "game": 73,
+  "deck_seed": 20263073,
+  "profile": "ava_eps",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "90f5906ac24096bb6c119025e39f390453b5a7a30ae73029a09a25d70a462026",
+  "state": 62
+ },
+ {
+  "game": 87,
+  "deck_seed": 20263087,
+  "profile": "ava_eps",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "e85324f5a4b54e37980cc299307274d1a96efc6ac64f41debc096ff8e8b335c0",
+  "state": 63
+ },
+ {
+  "game": 117,
+  "deck_seed": 20263117,
+  "profile": "ava_eps",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "3c7cb9ccf08d0aa3380f027a944db76dfa464e6acde102cd08256bcc90e33722",
+  "state": 64
+ },
+ {
+  "game": 19,
+  "deck_seed": 20263019,
+  "profile": "ava_eps",
+  "candidate": 24,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "e7c69680947e9a19a77ec5e9d66e9344e825e12bcbe18d593d25d4ccea1c41d4",
+  "state": 65
+ },
+ {
+  "game": 89,
+  "deck_seed": 20263089,
+  "profile": "ava_eps",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "a8d5c3f323622caf53fb2fddc3f5da649fe0111304629754cb9845845ef5c91c",
+  "state": 66
+ },
+ {
+  "game": 19,
+  "deck_seed": 20263019,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "dec3221c4b29fda8a0a05734f1f14b4ce7abdf8bbd38a10a67ddbe413714dbdf",
+  "state": 67
+ },
+ {
+  "game": 79,
+  "deck_seed": 20263079,
+  "profile": "ava_eps",
+  "candidate": 34,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "587af6b6a9ea211396055a1180d22558f00e6fcc520807532063e7c93184e9ff",
+  "state": 68
+ },
+ {
+  "game": 21,
+  "deck_seed": 20263021,
+  "profile": "ava_eps",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "5f6407e4475d851c7cc14a8d0b51b8ca6aa8db31441c7c6ad714af7b6f00ec9f",
+  "state": 69
+ },
+ {
+  "game": 31,
+  "deck_seed": 20263031,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "635dadffb7b64cf2097abc2bd31ff4a8ea9dbcb91339d088b7113acfbb9d00f7",
+  "state": 70
+ },
+ {
+  "game": 123,
+  "deck_seed": 20263123,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "05481c4a68bddbab678e352bf96b3d795189f90a203e1890e91501fccb021c59",
+  "state": 71
+ },
+ {
+  "game": 39,
+  "deck_seed": 20263039,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "310c680208812c543248ab67c170bd08f92894d3fd6e6bba5821097e1ee2a5db",
+  "state": 72
+ },
+ {
+  "game": 65,
+  "deck_seed": 20263065,
+  "profile": "ava_eps",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "d5c588378a1dacd6f500c9bd00575a990a44bc108f4cadc10f225363a35efbf2",
+  "state": 73
+ },
+ {
+  "game": 43,
+  "deck_seed": 20263043,
+  "profile": "ava_eps",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "eeffc5f58dcb335a37e9356b6cfdbbdad4904120c336ebd58c32250ad603b0e4",
+  "state": 74
+ },
+ {
+  "game": 113,
+  "deck_seed": 20263113,
+  "profile": "ava_eps",
+  "candidate": 53,
+  "round": 17,
+  "tercile": 2,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "94e41ff2e61f26731464aed67b687335237792787707f654af215eab393c8121",
+  "state": 75
+ },
+ {
+  "game": 69,
+  "deck_seed": 20263069,
+  "profile": "ava_eps",
+  "candidate": 57,
+  "round": 19,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ca2297362d0304a6647dac7f084130b6a716039ef90b79919ce942215f78fbf6",
+  "state": 76
+ },
+ {
+  "game": 61,
+  "deck_seed": 20263061,
+  "profile": "ava_eps",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "c8cbeb6053eaba164a1bf3af4513707210024e8b820e4270f72decdf0d39f7a2",
+  "state": 77
+ },
+ {
+  "game": 63,
+  "deck_seed": 20263063,
+  "profile": "ava_eps",
+  "candidate": 41,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "eb122d421cbefe021a3aaf1beccff7722c9c491326006d0f7579ceaf128498e8",
+  "state": 78
+ },
+ {
+  "game": 119,
+  "deck_seed": 20263119,
+  "profile": "ava_eps",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "digest": "59c30b95fa0dc2a035d2dcc6c93623c5e89d6d77a4b1dfa693ac08806c2c09fb",
+  "state": 79
+ },
+ {
+  "game": 15,
+  "deck_seed": 20263015,
+  "profile": "ava_eps",
+  "candidate": 53,
+  "round": 17,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "4e8c776811ef6535f47a8a34f759fb7e147f7ee4ce8be553ee9a60f343cc228d",
+  "state": 80
+ },
+ {
+  "game": 111,
+  "deck_seed": 20263111,
+  "profile": "ava_eps",
+  "candidate": 52,
+  "round": 17,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "9dd208c2bdca5653797494bf2f4070ff13675cec65e653d24f1c4525e5032db5",
+  "state": 81
+ },
+ {
+  "game": 13,
+  "deck_seed": 20263013,
+  "profile": "ava_eps",
+  "candidate": 61,
+  "round": 20,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b69c9ad5bc62242e49a8c0102dff7535cf634c4ed37922240e1193a337441710",
+  "state": 82
+ },
+ {
+  "game": 27,
+  "deck_seed": 20263027,
+  "profile": "ava_eps",
+  "candidate": 48,
+  "round": 16,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "8d0e2437467c7d73116aee79d442aef9f1871e1ace9b2f5be054cbef5f70ea3c",
+  "state": 83
+ },
+ {
+  "game": 85,
+  "deck_seed": 20263085,
+  "profile": "ava_eps",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "d31f9357afcdce7d2d5b45ebb82b097b1d66d0c3289bad1b97b5a521054a00af",
+  "state": 84
+ },
+ {
+  "game": 67,
+  "deck_seed": 20263067,
+  "profile": "ava_eps",
+  "candidate": 3,
+  "round": 1,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f5a8d087806cba3331672718234923cf87c5675404045f3dc1c559fba749eac4",
+  "state": 85
+ },
+ {
+  "game": 37,
+  "deck_seed": 20263037,
+  "profile": "ava_eps",
+  "candidate": 19,
+  "round": 6,
+  "tercile": 0,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "5dfbf64fc210024f77849654f63bf0ad49afeeb8d6c47448b278714c320c40cd",
+  "state": 86
+ },
+ {
+  "game": 105,
+  "deck_seed": 20263105,
+  "profile": "ava_eps",
+  "candidate": 9,
+  "round": 3,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "e0f503cdc224989afe25e30eccf5fe716e14f8c1fae0b8419d9635bac4b21a79",
+  "state": 87
+ },
+ {
+  "game": 59,
+  "deck_seed": 20263059,
+  "profile": "ava_eps",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "59fbd720ea09343de6cabe528f7a2c6603cbc3bebdade82ed6e181bd17feb98a",
+  "state": 88
+ },
+ {
+  "game": 75,
+  "deck_seed": 20263075,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "1bedbe9f624cb4abea23b130122259e35ccd8399f62c5e10e357eb30b2bab53c",
+  "state": 89
+ },
+ {
+  "game": 103,
+  "deck_seed": 20263103,
+  "profile": "ava_eps",
+  "candidate": 18,
+  "round": 6,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ec2c15baad5e672676277de16d016280dcb02400f3890e5dfa7d5f8a70c4bbc9",
+  "state": 90
+ },
+ {
+  "game": 87,
+  "deck_seed": 20263087,
+  "profile": "ava_eps",
+  "candidate": 9,
+  "round": 3,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6fea8044bc22062221ce3e6d9b0d24e1ace73e5063d6ca00e30512f41c89e508",
+  "state": 91
+ },
+ {
+  "game": 69,
+  "deck_seed": 20263069,
+  "profile": "ava_eps",
+  "candidate": 0,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9eeafbdc8b55be13f20b7bc58346e6688577c8006d8968ef039422db0744f676",
+  "state": 92
+ },
+ {
+  "game": 71,
+  "deck_seed": 20263071,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "a7c972cf48893f0dd8bb3e6aed4ff5c3924cdf74408dc16400b5b00fd4ac970f",
+  "state": 93
+ },
+ {
+  "game": 61,
+  "deck_seed": 20263061,
+  "profile": "ava_eps",
+  "candidate": 5,
+  "round": 1,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "d62c112149c3fedcc13c6bdd3dc94d3d90983f4975b4c6cb53ad4af3e8af98c9",
+  "state": 94
+ },
+ {
+  "game": 125,
+  "deck_seed": 20263125,
+  "profile": "ava_eps",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "1dc8c22174e59136abdb5cb101e9c1261193efe5d1f826ce14c1a2e638ae9fbb",
+  "state": 95
+ },
+ {
+  "game": 9,
+  "deck_seed": 20263009,
+  "profile": "ava_eps",
+  "candidate": 0,
+  "round": 0,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "8f9a42b544a3bbb209cf7e205b4df9a040a6f229fbc403cd5427f03f6d0af238",
+  "state": 96
+ },
+ {
+  "game": 115,
+  "deck_seed": 20263115,
+  "profile": "ava_eps",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "c0dbe3701ff95f7305a577754f81ee4579555013abcf6ae758dc6d711faf8ba0",
+  "state": 97
+ },
+ {
+  "game": 47,
+  "deck_seed": 20263047,
+  "profile": "ava_eps",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "d3674d050bf1db782972732e97eea84585466b048acc5f37e39794de37672a72",
+  "state": 98
+ },
+ {
+  "game": 61,
+  "deck_seed": 20263061,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "24b800257b5040e35646c539f5ecfff006d66c412db35a9f9684202388467f8f",
+  "state": 99
+ },
+ {
+  "game": 9,
+  "deck_seed": 20263009,
+  "profile": "ava_eps",
+  "candidate": 27,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "5567c833a3d7a9f2e4597643ee0a1bc8db7010277470c348e05ecc437b222303",
+  "state": 100
+ },
+ {
+  "game": 13,
+  "deck_seed": 20263013,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "788dde8d9247b5be88f3c9a396687b417592a5ae258019becce596d43b0cd96d",
+  "state": 101
+ },
+ {
+  "game": 7,
+  "deck_seed": 20263007,
+  "profile": "ava_eps",
+  "candidate": 23,
+  "round": 7,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "523933f18de7a0d7cc8eb1eb16bb88568a68269420039db5b16c8caffa33456d",
+  "state": 102
+ },
+ {
+  "game": 53,
+  "deck_seed": 20263053,
+  "profile": "ava_eps",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "eabb438de8cc86ed40525f07ce33f2028a8b293288b5e00120bacc2fc19c8598",
+  "state": 103
+ },
+ {
+  "game": 91,
+  "deck_seed": 20263091,
+  "profile": "ava_eps",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "05c5b700c1d054639bf840069bbd33e80a2ac3ecf859300b2d4f8236a98f5a90",
+  "state": 104
+ },
+ {
+  "game": 31,
+  "deck_seed": 20263031,
+  "profile": "ava_eps",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "722437307a25b7bc1797fc30604ef7a7994d0eee38d593ffe4ee19707c022b2d",
+  "state": 105
+ },
+ {
+  "game": 91,
+  "deck_seed": 20263091,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "a4f433048dd7df17edcb6a6e1775f379ad0c1f827914b04d7264ff84838cd154",
+  "state": 106
+ },
+ {
+  "game": 113,
+  "deck_seed": 20263113,
+  "profile": "ava_eps",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "62afab4bc9d95c40da2deb00765f9169cea3875dd96b9adb42b7ca8cb5263f6d",
+  "state": 107
+ },
+ {
+  "game": 29,
+  "deck_seed": 20263029,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "13c593429eb0e6fb075e2108b9b0cf25a2347803ff53007afeb1057c37eea269",
+  "state": 108
+ },
+ {
+  "game": 29,
+  "deck_seed": 20263029,
+  "profile": "ava_eps",
+  "candidate": 36,
+  "round": 12,
+  "tercile": 1,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3a2216512678d4d12f23b7b5471185d4e964cf743d92979dc9cc856947ca5b1c",
+  "state": 109
+ },
+ {
+  "game": 65,
+  "deck_seed": 20263065,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "122a2a1e30aa975fdb9b5ed8a828532c64e9eddbb91ad26844c7ac1858c1d422",
+  "state": 110
+ },
+ {
+  "game": 27,
+  "deck_seed": 20263027,
+  "profile": "ava_eps",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 1,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "a8995952ca7afd1932e343fd998705be98424c7f691c31a8f2c44ff2c95589e4",
+  "state": 111
+ },
+ {
+  "game": 29,
+  "deck_seed": 20263029,
+  "profile": "ava_eps",
+  "candidate": 56,
+  "round": 18,
+  "tercile": 2,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "4d777f431d5521199a3e38278b694d47b1c5262012028f9463583192d87cbaf7",
+  "state": 112
+ },
+ {
+  "game": 37,
+  "deck_seed": 20263037,
+  "profile": "ava_eps",
+  "candidate": 53,
+  "round": 17,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "0d29262dfb6771f59b1e7a4ec3b68eff481813f607203647b54e574712233db0",
+  "state": 113
+ },
+ {
+  "game": 27,
+  "deck_seed": 20263027,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "ee3a9699b6d912f3b1d9e5027b4955395e9b91528fca101e905ab293ac917e50",
+  "state": 114
+ },
+ {
+  "game": 7,
+  "deck_seed": 20263007,
+  "profile": "ava_eps",
+  "candidate": 47,
+  "round": 15,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "2198785c6d4538e5aabf55d642c8c706b807afc3914b7cff7e1a3fd1b5f07437",
+  "state": 115
+ },
+ {
+  "game": 43,
+  "deck_seed": 20263043,
+  "profile": "ava_eps",
+  "candidate": 43,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "23a4fa08b53406a334787389009197880bd0468be10cfdffd7612a2fb6b8311a",
+  "state": 116
+ },
+ {
+  "game": 75,
+  "deck_seed": 20263075,
+  "profile": "ava_eps",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "361a83b67ee9504147de5e68454b29b5350f2eb3ca8e73533857d83a216ab329",
+  "state": 117
+ },
+ {
+  "game": 25,
+  "deck_seed": 20263025,
+  "profile": "ava_eps",
+  "candidate": 51,
+  "round": 17,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9b759001fb13bc73d9ea50621ca04969cbc34a5d88b5e21baab834a68484d4da",
+  "state": 118
+ },
+ {
+  "game": 31,
+  "deck_seed": 20263031,
+  "profile": "ava_eps",
+  "candidate": 47,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "df57a2cc3468b86e3d84744132b33c39a1b17b0bdd40b52dc6558b722f59f738",
+  "state": 119
+ },
+ {
+  "game": 5,
+  "deck_seed": 20263005,
+  "profile": "ava_eps",
+  "candidate": 54,
+  "round": 18,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d5170ebc1dea073dc428a597d11e3f69640de847ae84cff2b0096a2d6373e896",
+  "state": 120
+ },
+ {
+  "game": 11,
+  "deck_seed": 20263011,
+  "profile": "ava_eps",
+  "candidate": 59,
+  "round": 19,
+  "tercile": 2,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d9471dba56e0ccc1c629163c7a896ff31e54973b0502579258985bdc866a4aac",
+  "state": 121
+ },
+ {
+  "game": 57,
+  "deck_seed": 20263057,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "0101d2a86e19939c2f9e4a3281d615ed8022f99000c3085ccc16f273c07b894a",
+  "state": 122
+ },
+ {
+  "game": 107,
+  "deck_seed": 20263107,
+  "profile": "ava_eps",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "60fdd813a266b7b3e19db8280c098aecf2308b1fc386e8b2fad92f5570e5490e",
+  "state": 123
+ },
+ {
+  "game": 11,
+  "deck_seed": 20263011,
+  "profile": "ava_eps",
+  "candidate": 55,
+  "round": 18,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "e0ea9b4a6d474a0e0ff9b934c05890c524e05f6e87ac5832e6e623ae0295e5a6",
+  "state": 124
+ },
+ {
+  "game": 17,
+  "deck_seed": 20263017,
+  "profile": "ava_eps",
+  "candidate": 50,
+  "round": 16,
+  "tercile": 2,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "7e8830713d24a5c6481049a31c53dec9236ba4de44888e43fe92f754728b79c9",
+  "state": 125
+ },
+ {
+  "game": 11,
+  "deck_seed": 20263011,
+  "profile": "ava_eps",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "525159e7f1a4e83d0f813eb6310810eea3b272dfa8a2f8b16c4faaddb2e61117",
+  "state": 126
+ },
+ {
+  "game": 89,
+  "deck_seed": 20263089,
+  "profile": "ava_eps",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "d6c6e09399e3e4e6333f6a299a919230e3f03521abfea78d9bd0dbb60d8cf66c",
+  "state": 127
+ },
+ {
+  "game": 55,
+  "deck_seed": 20263055,
+  "profile": "ava_eps",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 0,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "381ac5ffe72c37ed23d955f5eea7de139a13f1cacc31b420874a765e992e9536",
+  "state": 128
+ },
+ {
+  "game": 69,
+  "deck_seed": 20263069,
+  "profile": "ava_eps",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3837419c57445380466a9798203b9744e536fa2244d350cfdc11ee831e9e663a",
+  "state": 129
+ },
+ {
+  "game": 109,
+  "deck_seed": 20263109,
+  "profile": "ava_eps",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "fc97bc1b54f3152af87596972d6bcb0a78d851abf955d433b0287bd9d0df204e",
+  "state": 130
+ },
+ {
+  "game": 51,
+  "deck_seed": 20263051,
+  "profile": "ava_eps",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "81986bd563c110cb1d7ed17a3bd8ac2d632843ab7ed5485374dcfe912abd882d",
+  "state": 131
+ },
+ {
+  "game": 119,
+  "deck_seed": 20263119,
+  "profile": "ava_eps",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "de961712037f81763c764e6eff354b1ae4b6d610f3c83b968fef08f3b17add66",
+  "state": 132
+ },
+ {
+  "game": 53,
+  "deck_seed": 20263053,
+  "profile": "ava_eps",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "f5b24ac73252282dfb106d612c0fa1aaa418b886d766c057de49aec58f24dd9f",
+  "state": 133
+ },
+ {
+  "game": 49,
+  "deck_seed": 20263049,
+  "profile": "ava_eps",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f7d72ac5174aeb897647752f9798b6110e5a255e120352a038c5baff39e29b8d",
+  "state": 134
+ },
+ {
+  "game": 45,
+  "deck_seed": 20263045,
+  "profile": "ava_eps",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "7500e22de15dd8a7490000f25b8aba0778b8f7f9a07701026b3dfd06ee7663c0",
+  "state": 135
+ },
+ {
+  "game": 119,
+  "deck_seed": 20263119,
+  "profile": "ava_eps",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b53e4b5ac95b312de1f8152772d5619bdeb667533704931b4b4c35c0f284c04e",
+  "state": 136
+ },
+ {
+  "game": 107,
+  "deck_seed": 20263107,
+  "profile": "ava_eps",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "c33d248d960f0491b4d86f9cf1c34bdb609c660874e1ba964f5356f4b077029a",
+  "state": 137
+ },
+ {
+  "game": 57,
+  "deck_seed": 20263057,
+  "profile": "ava_eps",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ed8a866af647ba564a922cd6ef05cb7c65298e147c1de32e5ce73a183615b7e2",
+  "state": 138
+ },
+ {
+  "game": 5,
+  "deck_seed": 20263005,
+  "profile": "ava_eps",
+  "candidate": 11,
+  "round": 3,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "7cddd27f9b264d9f8005a5a3dabb64dedcbe18cc34e5858eb29a74e289782cf2",
+  "state": 139
+ },
+ {
+  "game": 49,
+  "deck_seed": 20263049,
+  "profile": "ava_eps",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "8032aee50cf37a91e6dfbf1fd650efa35331c2398739feeabde21e62478e0701",
+  "state": 140
+ },
+ {
+  "game": 25,
+  "deck_seed": 20263025,
+  "profile": "ava_eps",
+  "candidate": 27,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "bdc2a84d5ac5c3b2169fac0ec4255e181655785e73635384bcfc1655728ac291",
+  "state": 141
+ },
+ {
+  "game": 9,
+  "deck_seed": 20263009,
+  "profile": "ava_eps",
+  "candidate": 35,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "3d2ec0173b3fe59f29b2864a8de6aaf75058a7dea5952225b98f6694a7985613",
+  "state": 142
+ },
+ {
+  "game": 107,
+  "deck_seed": 20263107,
+  "profile": "ava_eps",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "c6337c03a08ad96e7cad730df5d80231b2d22299f4030715e99b17b4a4dd7345",
+  "state": 143
+ },
+ {
+  "game": 103,
+  "deck_seed": 20263103,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "fc0cce3461f444491791f6895e4e9b573c7c03934a6fb8657f1aeb2f6b25a0c5",
+  "state": 144
+ },
+ {
+  "game": 39,
+  "deck_seed": 20263039,
+  "profile": "ava_eps",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "758b4a317d9b4c9c09b4bc1457e89a0690146cdb9bb2998ead9e76a6bc8a9735",
+  "state": 145
+ },
+ {
+  "game": 27,
+  "deck_seed": 20263027,
+  "profile": "ava_eps",
+  "candidate": 24,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "855035fb7f4ef7b380820a8ddc478d7745a0e3f6045c4b2a9b5a3b749f0e5d0c",
+  "state": 146
+ },
+ {
+  "game": 29,
+  "deck_seed": 20263029,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ca13244cf6390801cea4e47721fded7ba8e133f0789a536ad7872d48925d80a8",
+  "state": 147
+ },
+ {
+  "game": 17,
+  "deck_seed": 20263017,
+  "profile": "ava_eps",
+  "candidate": 24,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "0d96b4c88da4672de5d905cf37ba558ed40a3c45a5150abd0c36709f8d61b3af",
+  "state": 148
+ },
+ {
+  "game": 89,
+  "deck_seed": 20263089,
+  "profile": "ava_eps",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "673ef5fa53fc4ea6767effcd1e21377cc1a9c2973a1619dd1ee22c1d887ceb28",
+  "state": 149
+ },
+ {
+  "game": 107,
+  "deck_seed": 20263107,
+  "profile": "ava_eps",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "43f474a4ea986854b81838d86aeabc7eb575e9e9e0902f5f636cdc092cb7af8f",
+  "state": 150
+ },
+ {
+  "game": 105,
+  "deck_seed": 20263105,
+  "profile": "ava_eps",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "f353c50a1725073a00ea038e125d8afe800ce22ff4f2a40ae31bb71867473043",
+  "state": 151
+ },
+ {
+  "game": 115,
+  "deck_seed": 20263115,
+  "profile": "ava_eps",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "4cb244b41308c540b8c4d9808f291b4f99abb31eaa23c0426f4ff63faf67917c",
+  "state": 152
+ },
+ {
+  "game": 63,
+  "deck_seed": 20263063,
+  "profile": "ava_eps",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "46f42f6d141efcf6e4cd81113e4b6e32f348b063d1e1d1845fe323b38b99ce00",
+  "state": 153
+ },
+ {
+  "game": 99,
+  "deck_seed": 20263099,
+  "profile": "ava_eps",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "81ce4041b97d6194d196508ceef8eecf230f84916c6cfd6b2f3637cb9cd1b08f",
+  "state": 154
+ },
+ {
+  "game": 11,
+  "deck_seed": 20263011,
+  "profile": "ava_eps",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "a6ec35f54611d058010f44ec343275173dd99af35be8c979256d6b87d6e3fe57",
+  "state": 155
+ },
+ {
+  "game": 101,
+  "deck_seed": 20263101,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "a474de3a01f2b7affc996113919c0cc49819ea9533b3054f8706e249f5497c85",
+  "state": 156
+ },
+ {
+  "game": 99,
+  "deck_seed": 20263099,
+  "profile": "ava_eps",
+  "candidate": 43,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "bf395e6231f15ed8e7b08ef51bb1f43b830717e46d5819f03dcf07452cd53bdd",
+  "state": 157
+ },
+ {
+  "game": 3,
+  "deck_seed": 20263003,
+  "profile": "ava_eps",
+  "candidate": 51,
+  "round": 17,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6ecedf23bf53b296ca990e17b952f43e29111415e6e31c3a2e12d5cc2837c6d0",
+  "state": 158
+ },
+ {
+  "game": 67,
+  "deck_seed": 20263067,
+  "profile": "ava_eps",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "5ab5dd9e9711c93efe124b85f6af91b27e3434c980ce67288b6760fd6f9549a8",
+  "state": 159
+ },
+ {
+  "game": 125,
+  "deck_seed": 20263125,
+  "profile": "ava_eps",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f27f23d217dcbba57c4c722ecd0b1d65727085cd14f6a4eeafbd43257b562e25",
+  "state": 160
+ },
+ {
+  "game": 71,
+  "deck_seed": 20263071,
+  "profile": "ava_eps",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "0415f9f1c29ebc3ed0e62ddaa5f38d2f09de340fadb634223496819d080b2f6b",
+  "state": 161
+ },
+ {
+  "game": 57,
+  "deck_seed": 20263057,
+  "profile": "ava_eps",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "a7d944d4c2b7d80048dab0df86692b596814c1bbf01355b6388d0bf73011261e",
+  "state": 162
+ },
+ {
+  "game": 117,
+  "deck_seed": 20263117,
+  "profile": "ava_eps",
+  "candidate": 41,
+  "round": 13,
+  "tercile": 2,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "3fb8a2adfef2b9aaf64d63d8c87f7480df3d87f3dc65bd32bf6ca72402259ce2",
+  "state": 163
+ },
+ {
+  "game": 105,
+  "deck_seed": 20263105,
+  "profile": "ava_eps",
+  "candidate": 51,
+  "round": 17,
+  "tercile": 2,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "70070fa09a74313a7e16a6a41b8cfcdab4607fcb14391966b0632166698489bd",
+  "state": 164
+ },
+ {
+  "game": 123,
+  "deck_seed": 20263123,
+  "profile": "ava_eps",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "de6df523cbd21dcb54e7ce6fe059162bcf44bf69b7f7b377743016a02f17c2e2",
+  "state": 165
+ },
+ {
+  "game": 15,
+  "deck_seed": 20263015,
+  "profile": "ava_eps",
+  "candidate": 50,
+  "round": 16,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "f0df6b22af5892c8e042686aa92a646d367e5db55cd8d4bdba622d15bf8d32d7",
+  "state": 166
+ },
+ {
+  "game": 7,
+  "deck_seed": 20263007,
+  "profile": "ava_eps",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "cc6bf1418c5dc8287acf23e70e866cb52a7b01d32c35f98e70983205f10e3974",
+  "state": 167
+ },
+ {
+  "game": 95,
+  "deck_seed": 20263095,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "1201e349dbdb9398ca17ca42c8351d66b7da93df956c80ae8d7f2e63dc81b9e0",
+  "state": 168
+ },
+ {
+  "game": 101,
+  "deck_seed": 20263101,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "531a05129caf8e4e365c9f06bc8ea4dff2836aadc4f261cc6e7625dac09c0eba",
+  "state": 169
+ },
+ {
+  "game": 103,
+  "deck_seed": 20263103,
+  "profile": "ava_eps",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "0309714857b55e303525aeeceee0e02e3191d0c2359cfc2f57b5367ddca8b9ab",
+  "state": 170
+ },
+ {
+  "game": 125,
+  "deck_seed": 20263125,
+  "profile": "ava_eps",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "4b9488d3ec3c968d9e4b1d38d4ed3c93089ef0315260bb9aaba9cf8f6bac4289",
+  "state": 171
+ },
+ {
+  "game": 69,
+  "deck_seed": 20263069,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "46b32613750f09233dc6fe1015e39b981bfe4e67853c2d83f4c673bc31926822",
+  "state": 172
+ },
+ {
+  "game": 33,
+  "deck_seed": 20263033,
+  "profile": "ava_eps",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "589484cbf7710098157661f6b7aa40a36fb7c23d97316ef7bd2cea11d8fcf96f",
+  "state": 173
+ },
+ {
+  "game": 5,
+  "deck_seed": 20263005,
+  "profile": "ava_eps",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "108e95300f2e4b894b062afbbcf2f100c57e14b4fd330f4b94e560fc167111dc",
+  "state": 174
+ },
+ {
+  "game": 39,
+  "deck_seed": 20263039,
+  "profile": "ava_eps",
+  "candidate": 18,
+  "round": 6,
+  "tercile": 0,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "79aa23e42a1863be241348841d19787b03e1db3fc0789645c982543cfe44c1bc",
+  "state": 175
+ },
+ {
+  "game": 47,
+  "deck_seed": 20263047,
+  "profile": "ava_eps",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d98963806312e48e4f1da4c07517e5869b4c04ea760e901968988893bfe1c1ea",
+  "state": 176
+ },
+ {
+  "game": 65,
+  "deck_seed": 20263065,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "072587ac8647ee9a33a78f702ac8819d15e506f0bcae48f08e86be18bb988f78",
+  "state": 177
+ },
+ {
+  "game": 99,
+  "deck_seed": 20263099,
+  "profile": "ava_eps",
+  "candidate": 5,
+  "round": 1,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "8c9986571f1ad0031525d5abe3c3aefdb2e21f1b06fe84b79db8b0ff73451f69",
+  "state": 178
+ },
+ {
+  "game": 41,
+  "deck_seed": 20263041,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "dccef2e43ae54a75c4d3d673b237c4bb6a2ee6b30873ba48c60d7539122188f9",
+  "state": 179
+ },
+ {
+  "game": 121,
+  "deck_seed": 20263121,
+  "profile": "ava_eps",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "cbaf5e4d7da6fb49291eeef07e6c6f1a22d69d5d66d5c1edac13666d8c2a7189",
+  "state": 180
+ },
+ {
+  "game": 3,
+  "deck_seed": 20263003,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "b79c42dfca1213bea6163b1981ab313ddc688e91b668b842ae73c7121bf59d73",
+  "state": 181
+ },
+ {
+  "game": 17,
+  "deck_seed": 20263017,
+  "profile": "ava_eps",
+  "candidate": 27,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b09bf51f39131e4238b9156dbfb2a93de0299873c30f5bc6077c201aaee16fb4",
+  "state": 182
+ },
+ {
+  "game": 51,
+  "deck_seed": 20263051,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "8b6087f3ac34671c8500ba82d9bedce4f0fa65765e82d6bac4dba5a302d3c473",
+  "state": 183
+ },
+ {
+  "game": 125,
+  "deck_seed": 20263125,
+  "profile": "ava_eps",
+  "candidate": 31,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "fef16722d3a1a25ae5294194d1a5440f650965083f006c383e31d663b279bc68",
+  "state": 184
+ },
+ {
+  "game": 85,
+  "deck_seed": 20263085,
+  "profile": "ava_eps",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "7f1c494d5fbf3b95fee38727c50addd689efb04d24a63d7cf9a633603cfa0f5e",
+  "state": 185
+ },
+ {
+  "game": 93,
+  "deck_seed": 20263093,
+  "profile": "ava_eps",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "02f6a2256640d4f2233566826962c5dc0e845b394772725733998f1d868b13c6",
+  "state": 186
+ },
+ {
+  "game": 101,
+  "deck_seed": 20263101,
+  "profile": "ava_eps",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "f130c8d82e911d3a22ea363385f81093cb508059e251cdbf04d60fa7ca463c62",
+  "state": 187
+ },
+ {
+  "game": 25,
+  "deck_seed": 20263025,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "163baefb42d3f7543de7edf96a95aded492ed69aacfccab06b70d716b735d810",
+  "state": 188
+ },
+ {
+  "game": 47,
+  "deck_seed": 20263047,
+  "profile": "ava_eps",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "b840072b74207a105f4bf004b40227d8bdf407ff5d63b7b0e8a8eb5e2fdb447c",
+  "state": 189
+ },
+ {
+  "game": 7,
+  "deck_seed": 20263007,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d951b9d0f4b53a11d4eb22ad9c3ba215f2348ab3c6e4e9b727008e9b9214dbce",
+  "state": 190
+ },
+ {
+  "game": 83,
+  "deck_seed": 20263083,
+  "profile": "ava_eps",
+  "candidate": 35,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "5ef69ffaafe93364dcc334fb172e9ebaf0f29d02b475fe983ca700798f81b61e",
+  "state": 191
+ },
+ {
+  "game": 37,
+  "deck_seed": 20263037,
+  "profile": "ava_eps",
+  "candidate": 31,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "4ae2b1cadbe0fd959fa71a5906013660d02ebb0e24fb9eb407d76b37ea8b83ea",
+  "state": 192
+ },
+ {
+  "game": 101,
+  "deck_seed": 20263101,
+  "profile": "ava_eps",
+  "candidate": 36,
+  "round": 12,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "a0989999afba063c33dc8deae261bc1fae04ac7566c4d65d1ee68c7920e1bee9",
+  "state": 193
+ },
+ {
+  "game": 45,
+  "deck_seed": 20263045,
+  "profile": "ava_eps",
+  "candidate": 23,
+  "round": 7,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "digest": "f9e6de3455362b6b625aa27a866f2982d5acbc39d2f636829064da26699f4c55",
+  "state": 194
+ },
+ {
+  "game": 43,
+  "deck_seed": 20263043,
+  "profile": "ava_eps",
+  "candidate": 34,
+  "round": 11,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "db8f9323cfec892fcf0acc90464f316cc9de8607208a88e7ab2bac651cb7499a",
+  "state": 195
+ },
+ {
+  "game": 91,
+  "deck_seed": 20263091,
+  "profile": "ava_eps",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "8174ee1c8036de104f6deca702d58bbf850f1e703dcd8175ccde6c58eb7fcc39",
+  "state": 196
+ },
+ {
+  "game": 9,
+  "deck_seed": 20263009,
+  "profile": "ava_eps",
+  "candidate": 54,
+  "round": 18,
+  "tercile": 2,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "7622faae453dbef0855e4dda5f04e1d2457f0f4cebc5bc47d0916b24313a4fd4",
+  "state": 197
+ },
+ {
+  "game": 69,
+  "deck_seed": 20263069,
+  "profile": "ava_eps",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b277c858f83cce7f8b96792493e3eed1a120064162a1f919b5518513a3eb8896",
+  "state": 198
+ },
+ {
+  "game": 37,
+  "deck_seed": 20263037,
+  "profile": "ava_eps",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ebbba37a3d235505ee9e4e15f99b5e793841105f352253cfcae619c6013d826a",
+  "state": 199
+ },
+ {
+  "game": 119,
+  "deck_seed": 20263119,
+  "profile": "ava_eps",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "4289794c4db49fab8c9f74a1ee63d807f6c33de33aff6b6775c3af90329c768a",
+  "state": 200
+ },
+ {
+  "game": 55,
+  "deck_seed": 20263055,
+  "profile": "ava_eps",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "483337fa0ad6980e04226dd47b04c1ca0bb54877a2ae097449310077fe51ae49",
+  "state": 201
+ },
+ {
+  "game": 3,
+  "deck_seed": 20263003,
+  "profile": "ava_eps",
+  "candidate": 50,
+  "round": 16,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "ef8d918492016bcea7384568b90e66d1cc31b689a8b8ff25b2676384f279204b",
+  "state": 202
+ },
+ {
+  "game": 47,
+  "deck_seed": 20263047,
+  "profile": "ava_eps",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "2070b3ff105790f217688961539cd71f00cc8d19ece3a6844e12e29c80eb28af",
+  "state": 203
+ },
+ {
+  "game": 11,
+  "deck_seed": 20263011,
+  "profile": "ava_eps",
+  "candidate": 48,
+  "round": 16,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "cab6fa41dbf5381ec1aee19242fcba0018039646653a088654bd8b8bb9ea068b",
+  "state": 204
+ },
+ {
+  "game": 57,
+  "deck_seed": 20263057,
+  "profile": "ava_eps",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "fc33e6547fe318a417fac125aa77efd60c4b2036bf8a4ad68756e90b2b02c4db",
+  "state": 205
+ },
+ {
+  "game": 89,
+  "deck_seed": 20263089,
+  "profile": "ava_eps",
+  "candidate": 51,
+  "round": 17,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "1c84a1f305289014f7d4a04748a6b3f15dc9904ca9b22ee6fdc6cdc2742d2ac8",
+  "state": 206
+ },
+ {
+  "game": 79,
+  "deck_seed": 20263079,
+  "profile": "ava_eps",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "47e05bdf616801fc8b366a8b6f8e0b1e4fb5a776e841dde379c0c37444cc98e4",
+  "state": 207
+ },
+ {
+  "game": 77,
+  "deck_seed": 20263077,
+  "profile": "ava_eps",
+  "candidate": 47,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "digest": "763d1a98c0230445aa0649ddf61cb87b76f182c64fc5dd38de7c26facc60a6e7",
+  "state": 208
+ },
+ {
+  "game": 3,
+  "deck_seed": 20263003,
+  "profile": "ava_eps",
+  "candidate": 52,
+  "round": 17,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "64acaa201480b1e9ec792c9fef4c87bc00761787be0bac4d17471349e43ccaa9",
+  "state": 209
+ },
+ {
+  "game": 39,
+  "deck_seed": 20263039,
+  "profile": "ava_eps",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "503a77536b25a4bf3ea231095e9e143cf61714fab70d89279259c272e79b96a3",
+  "state": 210
+ },
+ {
+  "game": 69,
+  "deck_seed": 20263069,
+  "profile": "ava_eps",
+  "candidate": 6,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "fc99184c1b3cce0805c6cb7f8e4e9062a612be6aa467c6a7a17279525526ffc2",
+  "state": 211
+ },
+ {
+  "game": 45,
+  "deck_seed": 20263045,
+  "profile": "ava_eps",
+  "candidate": 6,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "db2a762cb687fe405b81f3c6843549823c7a003db124867d483286eba5de530a",
+  "state": 212
+ },
+ {
+  "game": 81,
+  "deck_seed": 20263081,
+  "profile": "ava_eps",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "b40ca24592dbac780d4d29778eeed8256a7857a2d3ee89531c2e1d17228adbde",
+  "state": 213
+ },
+ {
+  "game": 109,
+  "deck_seed": 20263109,
+  "profile": "ava_eps",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "475243329e666000913bd176a0535ae2bf4162dcced312d6c10056e6b2548855",
+  "state": 214
+ },
+ {
+  "game": 23,
+  "deck_seed": 20263023,
+  "profile": "ava_eps",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "d55a0023b6eee07e9b503b54c58dacbcff3e9d00d22d333a4d3ac9492d3e0fe4",
+  "state": 215
+ },
+ {
+  "game": 27,
+  "deck_seed": 20263027,
+  "profile": "ava_eps",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "490a048e8f08271bb2d19d4db5b71dd4137209fb58a2652c983164c0892dafc3",
+  "state": 216
+ },
+ {
+  "game": 51,
+  "deck_seed": 20263051,
+  "profile": "ava_eps",
+  "candidate": 6,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b9299351cfb7415e8ecfeb5d568c48b1d7bea8c817c924dcdf9588b8b3dbdedb",
+  "state": 217
+ },
+ {
+  "game": 63,
+  "deck_seed": 20263063,
+  "profile": "ava_eps",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "3b340ec7a31c0f097ee0455cdb9a0739c862ae852a5120c40410cde0bb74388b",
+  "state": 218
+ },
+ {
+  "game": 65,
+  "deck_seed": 20263065,
+  "profile": "ava_eps",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "598eb69d6b6b6748be95e8da17ce8b613aa12b9d04c989ba09130caafc37d088",
+  "state": 219
+ },
+ {
+  "game": 23,
+  "deck_seed": 20263023,
+  "profile": "ava_eps",
+  "candidate": 16,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "b4a6e9aac392e74a1c9966e70be0c8354e2d4d502f050b32b5caac99c5133fb2",
+  "state": 220
+ },
+ {
+  "game": 81,
+  "deck_seed": 20263081,
+  "profile": "ava_eps",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "d01f6662e08d88b562e479e5da24122073cfa46de54b32e3b23eee2dc7cd96ef",
+  "state": 221
+ },
+ {
+  "game": 107,
+  "deck_seed": 20263107,
+  "profile": "ava_eps",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "3fa09dd1d536a6bed3d48439935034dda16f5acad13ea7c037ff39aa462f5e6c",
+  "state": 222
+ },
+ {
+  "game": 103,
+  "deck_seed": 20263103,
+  "profile": "ava_eps",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "f065ec40a755d6eccc8fcba64407049142c59806fbd3668278d7d4d95d47f902",
+  "state": 223
+ },
+ {
+  "game": 1,
+  "deck_seed": 20263001,
+  "profile": "ava_eps",
+  "candidate": 34,
+  "round": 11,
+  "tercile": 1,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "db4f61b8ae244bfe7e3bb77343d420196abb274e71e3287d437321b92324b52a",
+  "state": 224
+ },
+ {
+  "game": 67,
+  "deck_seed": 20263067,
+  "profile": "ava_eps",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ae4444f566a863bf8cdb1e5b966aab001d6915042b16f4592c5ad8110fcb8f7e",
+  "state": 225
+ },
+ {
+  "game": 105,
+  "deck_seed": 20263105,
+  "profile": "ava_eps",
+  "candidate": 23,
+  "round": 7,
+  "tercile": 1,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "dc711b381e8b6f5ff638cfdc150c4a05bf93ec2126e719cb0d1a325a9a18e885",
+  "state": 226
+ },
+ {
+  "game": 83,
+  "deck_seed": 20263083,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6aa10618b150172a8381d90497221efe99a571d4b18aed21c5820cb1040b3522",
+  "state": 227
+ },
+ {
+  "game": 33,
+  "deck_seed": 20263033,
+  "profile": "ava_eps",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "7f855a96dc3853ded7172c5ad7ca8b8b348cc2b88189763c5ae3f5dc257e5984",
+  "state": 228
+ },
+ {
+  "game": 113,
+  "deck_seed": 20263113,
+  "profile": "ava_eps",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "bdcea8ab6ae00c679425166846d21f3a7a2dca0088bf34ba197b9e7b7400baa1",
+  "state": 229
+ },
+ {
+  "game": 103,
+  "deck_seed": 20263103,
+  "profile": "ava_eps",
+  "candidate": 31,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "f09bf7891d165ac10544797e80e10f49e40b6af8d25b0410e8c521628cf71b28",
+  "state": 230
+ },
+ {
+  "game": 97,
+  "deck_seed": 20263097,
+  "profile": "ava_eps",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d636964514dcb0bdbb062ec3893ae5691abb1946345a9169cc4f2a8cb37bc99e",
+  "state": 231
+ },
+ {
+  "game": 53,
+  "deck_seed": 20263053,
+  "profile": "ava_eps",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "a92362e6e03b4ee09112b1bf6cf11a0afceda8f28edbe6bdec63364131e04267",
+  "state": 232
+ },
+ {
+  "game": 57,
+  "deck_seed": 20263057,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "dc1e1f391a8c206af4cc9d218c3e56e152545395311231f51f42c7066ad4be11",
+  "state": 233
+ },
+ {
+  "game": 15,
+  "deck_seed": 20263015,
+  "profile": "ava_eps",
+  "candidate": 31,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "a51fc525cf406df36523958bfe1a88013fec33adc0e782dcab3b8c94fd3180f3",
+  "state": 234
+ },
+ {
+  "game": 25,
+  "deck_seed": 20263025,
+  "profile": "ava_eps",
+  "candidate": 34,
+  "round": 11,
+  "tercile": 1,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "42afd5c64afd2323995cc5c9ebb798f3fcc733ab5c33fd666b03a634c7a45548",
+  "state": 235
+ },
+ {
+  "game": 119,
+  "deck_seed": 20263119,
+  "profile": "ava_eps",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9cd8adebb5167793b97a87cbbe6671be5fae36249212ab9047c830df0b2af173",
+  "state": 236
+ },
+ {
+  "game": 51,
+  "deck_seed": 20263051,
+  "profile": "ava_eps",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "a19c297bb1d6ea65b2866e841548c7d0d130a551de0265d59a2ca991b9dcef65",
+  "state": 237
+ },
+ {
+  "game": 99,
+  "deck_seed": 20263099,
+  "profile": "ava_eps",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "92ce19813def4bffe0ed986d9529fdaf5aa18671916a83647d56e0577ebbe64a",
+  "state": 238
+ },
+ {
+  "game": 79,
+  "deck_seed": 20263079,
+  "profile": "ava_eps",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6d633bec9243d9022219710a55e42a6dfdafb035845bd72daef6e4e4eb725f78",
+  "state": 239
+ },
+ {
+  "game": 11,
+  "deck_seed": 20263011,
+  "profile": "ava_eps",
+  "candidate": 47,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "bce477c18ea07f473975fbeaa4de1f867d9a2e5cc503aab7efde66fb5a7aac9a",
+  "state": 240
+ },
+ {
+  "game": 5,
+  "deck_seed": 20263005,
+  "profile": "ava_eps",
+  "candidate": 58,
+  "round": 19,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "6753319ddca95068113d3424c583a915b6d80e3c4108ae59c96a47403aefcdcc",
+  "state": 241
+ },
+ {
+  "game": 5,
+  "deck_seed": 20263005,
+  "profile": "ava_eps",
+  "candidate": 41,
+  "round": 13,
+  "tercile": 2,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "2c85d2bbba464921d9b2f28c7740024c20f54406cb6b35fa7e69d31500a63ff7",
+  "state": 242
+ },
+ {
+  "game": 41,
+  "deck_seed": 20263041,
+  "profile": "ava_eps",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "deca5fba3fc33b6d52269e96f5c3938902eea8229709f97c51bc2d769a3dca5c",
+  "state": 243
+ },
+ {
+  "game": 59,
+  "deck_seed": 20263059,
+  "profile": "ava_eps",
+  "candidate": 50,
+  "round": 16,
+  "tercile": 2,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "294a1f5bab49398022673a2eb2325a3f2610d7982f41e91a542ba89022a78602",
+  "state": 244
+ },
+ {
+  "game": 117,
+  "deck_seed": 20263117,
+  "profile": "ava_eps",
+  "candidate": 61,
+  "round": 20,
+  "tercile": 2,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "40729366abf3ce3929845c851f54c3540dfde27d0c94370bac746c259f67d784",
+  "state": 245
+ },
+ {
+  "game": 67,
+  "deck_seed": 20263067,
+  "profile": "ava_eps",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "988631eb99048c8c6fa80f056f4bf3dcd422a355099b00fa42ab876d573dfc35",
+  "state": 246
+ },
+ {
+  "game": 31,
+  "deck_seed": 20263031,
+  "profile": "ava_eps",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "4172a137525ab42c21070f0be4f4c6feb924fc2e69afeaafebb71be5680f8e89",
+  "state": 247
+ },
+ {
+  "game": 101,
+  "deck_seed": 20263101,
+  "profile": "ava_eps",
+  "candidate": 52,
+  "round": 17,
+  "tercile": 2,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "f5b70e01d4eabfa65e79434872aff2b89a947ae5609fd3aeb1972e18fa7c5f89",
+  "state": 248
+ },
+ {
+  "game": 93,
+  "deck_seed": 20263093,
+  "profile": "ava_eps",
+  "candidate": 58,
+  "round": 19,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "48eaa409f8369680900d2802192a699065e3e7c365b1ab980e04815cd4b574ad",
+  "state": 249
+ },
+ {
+  "game": 1,
+  "deck_seed": 20263001,
+  "profile": "ava_eps",
+  "candidate": 51,
+  "round": 17,
+  "tercile": 2,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "02b7a7e9b4cd5f011ba975a2ea8a0c00948e2d7e063b648740ca8cb937c4c587",
+  "state": 250
+ },
+ {
+  "game": 39,
+  "deck_seed": 20263039,
+  "profile": "ava_eps",
+  "candidate": 50,
+  "round": 16,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "bc0213640365bced17bac6ac581c9f2de1851431a92a1f7f1596b6855028d21c",
+  "state": 251
+ },
+ {
+  "game": 60,
+  "deck_seed": 20263060,
+  "profile": "ppo",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "03274e6e7f81c4449c507d6198e5a90c5445f22386823e49e08326498bcabe9e",
+  "state": 252
+ },
+ {
+  "game": 116,
+  "deck_seed": 20263116,
+  "profile": "ppo",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "01c76bab28ac586428713769608a825d617221bdb4f186375b339588a2942c21",
+  "state": 253
+ },
+ {
+  "game": 34,
+  "deck_seed": 20263034,
+  "profile": "ppo",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6d285d624dd41d96944b787586177b60ae73093e3df1195039f8023fa46af13a",
+  "state": 254
+ },
+ {
+  "game": 42,
+  "deck_seed": 20263042,
+  "profile": "ppo",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "90b34b3fc7629951dee84c52beb3ad8a806394408c3ed8073055c020259d8085",
+  "state": 255
+ },
+ {
+  "game": 124,
+  "deck_seed": 20263124,
+  "profile": "ppo",
+  "candidate": 9,
+  "round": 3,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3b5e564916bd84043a477ee863c8d83dce4ca820d71018340e5fe38e678429d4",
+  "state": 256
+ },
+ {
+  "game": 74,
+  "deck_seed": 20263074,
+  "profile": "ppo",
+  "candidate": 0,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "5e52c8975b4793f899ac8895cc97a1be954f27c07440a3d703a48c7db8d62b4f",
+  "state": 257
+ },
+ {
+  "game": 80,
+  "deck_seed": 20263080,
+  "profile": "ppo",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "abd3fccb2fee5aa90aa2e1d8d82a2542e7d2da00632f3b847aad3baf89da219f",
+  "state": 258
+ },
+ {
+  "game": 68,
+  "deck_seed": 20263068,
+  "profile": "ppo",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "ed3f970348f7b2dc5999a7403512e7d0637ee18146e9351daff390f47ab3c502",
+  "state": 259
+ },
+ {
+  "game": 2,
+  "deck_seed": 20263002,
+  "profile": "ppo",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f12c950758fca39dc0612a393eab93a829bb50daabfbc4bede185ea4add36f8a",
+  "state": 260
+ },
+ {
+  "game": 100,
+  "deck_seed": 20263100,
+  "profile": "ppo",
+  "candidate": 0,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "bed0b083d6f84ea4e2d222ba15c9ac6d5467288236e6c6bf8c9e0f72443ba222",
+  "state": 261
+ },
+ {
+  "game": 72,
+  "deck_seed": 20263072,
+  "profile": "ppo",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "4bdc497027a946b80d146f6bccf6a3d8202c93f0e120bcd89d7ab34c887428c0",
+  "state": 262
+ },
+ {
+  "game": 68,
+  "deck_seed": 20263068,
+  "profile": "ppo",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "6eb408cb86f21387c321cf406c6ffbb3577bc41a7763f6cd1ba7a4b57915deb5",
+  "state": 263
+ },
+ {
+  "game": 58,
+  "deck_seed": 20263058,
+  "profile": "ppo",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "28011dda241d4af39f0a7eec6c2b1cf2c3e372ba4565eddc4af71a2e574ba99c",
+  "state": 264
+ },
+ {
+  "game": 80,
+  "deck_seed": 20263080,
+  "profile": "ppo",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "55a4c3c5389c1b058cc5f4e1391268d39055bb8d917d18c3cf0fd9cf864db946",
+  "state": 265
+ },
+ {
+  "game": 110,
+  "deck_seed": 20263110,
+  "profile": "ppo",
+  "candidate": 19,
+  "round": 6,
+  "tercile": 1,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "e593e9d964b4fb9c6fadf0affad74929781e05a5e35e2198f411157664d29841",
+  "state": 266
+ },
+ {
+  "game": 116,
+  "deck_seed": 20263116,
+  "profile": "ppo",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "3d2db43feca34537527a4ee441761d2d241a114cd1015c9db138f4836ff02a4a",
+  "state": 267
+ },
+ {
+  "game": 94,
+  "deck_seed": 20263094,
+  "profile": "ppo",
+  "candidate": 23,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "5602851c8167f942ddf595ec8bedf5f039c2b0277bce1268a148b46eb964b1e3",
+  "state": 268
+ },
+ {
+  "game": 110,
+  "deck_seed": 20263110,
+  "profile": "ppo",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "4d8757f427437033e0e9fad265e274524136bbae813ee9f1720e73083a836acf",
+  "state": 269
+ },
+ {
+  "game": 20,
+  "deck_seed": 20263020,
+  "profile": "ppo",
+  "candidate": 31,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ee5e4def3d6014cdf849ab8dfc906f8f0600a2c29e632e09c7b84a29d63aebcc",
+  "state": 270
+ },
+ {
+  "game": 60,
+  "deck_seed": 20263060,
+  "profile": "ppo",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "ba246a445c691f31f5c7e314f51278f038ea9648e56ff95b82552b2bf10f7b44",
+  "state": 271
+ },
+ {
+  "game": 124,
+  "deck_seed": 20263124,
+  "profile": "ppo",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "5e8e78beb18668345ab4bd27db3590853ae08ad793d4da7abcaadd75024423ba",
+  "state": 272
+ },
+ {
+  "game": 0,
+  "deck_seed": 20263000,
+  "profile": "ppo",
+  "candidate": 27,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "e5799a5f6534a102c3cd70b156cbd9aba30e4dd8f5765de09e95b111347be0df",
+  "state": 273
+ },
+ {
+  "game": 46,
+  "deck_seed": 20263046,
+  "profile": "ppo",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "ae52a23daca239baf3c15ce676c7ff8fd442f15bba83c9173a6f90c48d9698f1",
+  "state": 274
+ },
+ {
+  "game": 54,
+  "deck_seed": 20263054,
+  "profile": "ppo",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b88e1b192d50515227cdaae674b59d59b363f198709f13b1b8adcac3e50e52e6",
+  "state": 275
+ },
+ {
+  "game": 74,
+  "deck_seed": 20263074,
+  "profile": "ppo",
+  "candidate": 19,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b271d4387000f72f176ca3e702059d01fcfd5aed3b8d5e95f0b804e2830afb8a",
+  "state": 276
+ },
+ {
+  "game": 20,
+  "deck_seed": 20263020,
+  "profile": "ppo",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d8444d8bc7c8446b160ff4eaee21844e9e6d604b02dc92c831b939e830894f1c",
+  "state": 277
+ },
+ {
+  "game": 14,
+  "deck_seed": 20263014,
+  "profile": "ppo",
+  "candidate": 27,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f0badea78c0be42bbed90db1ea0211cc5d2ef7c0c2100b0c3465be863a2b711b",
+  "state": 278
+ },
+ {
+  "game": 60,
+  "deck_seed": 20263060,
+  "profile": "ppo",
+  "candidate": 19,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "9dd237d9763ec3e6507e0f2b89a367ffa9970d4fb2d1d7c41557aa7707be69ca",
+  "state": 279
+ },
+ {
+  "game": 98,
+  "deck_seed": 20263098,
+  "profile": "ppo",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "e908e9f1a4df44585eb9cbcaddc4bbdfb35298324798df5d35591c1eb707946e",
+  "state": 280
+ },
+ {
+  "game": 54,
+  "deck_seed": 20263054,
+  "profile": "ppo",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3b4b6adb529a540c5205a8aa0537974b66a69a41419b7d74d2fdd153c53da9fb",
+  "state": 281
+ },
+ {
+  "game": 66,
+  "deck_seed": 20263066,
+  "profile": "ppo",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "624ec09a8bbcd8e48231903d11769c8ce1b7d75612803a91042cc525ed71632b",
+  "state": 282
+ },
+ {
+  "game": 94,
+  "deck_seed": 20263094,
+  "profile": "ppo",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6c2893af701cab73d1f3faf965ac1669c436a285ac8e2fcca476827ad23a60da",
+  "state": 283
+ },
+ {
+  "game": 106,
+  "deck_seed": 20263106,
+  "profile": "ppo",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "490478d296856d439ee48fe5285522f87afd7be6e0c45c53445f00897f817f21",
+  "state": 284
+ },
+ {
+  "game": 114,
+  "deck_seed": 20263114,
+  "profile": "ppo",
+  "candidate": 52,
+  "round": 17,
+  "tercile": 2,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "cfa3f8b8645aac771104b4a9421002318bb48345c2a49e359a92164a82d5260a",
+  "state": 285
+ },
+ {
+  "game": 46,
+  "deck_seed": 20263046,
+  "profile": "ppo",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "ab89b46d7d1bebf38bd28008d054c99694463e6c6fb7ec882519ef3fa52e85b1",
+  "state": 286
+ },
+ {
+  "game": 28,
+  "deck_seed": 20263028,
+  "profile": "ppo",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "78a530f8b528182c826d257bfb31ce74fb36502080386bcc5532388990e848d4",
+  "state": 287
+ },
+ {
+  "game": 0,
+  "deck_seed": 20263000,
+  "profile": "ppo",
+  "candidate": 39,
+  "round": 13,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "674761207d4049481901f1ff1f5c2f58aaf53b6e1c9964d60fb970fa21478453",
+  "state": 288
+ },
+ {
+  "game": 22,
+  "deck_seed": 20263022,
+  "profile": "ppo",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "6f9dce10e803aa50cbb21cd0e45e873a9b412d8e7265d0ca6b1d1e90e034ca98",
+  "state": 289
+ },
+ {
+  "game": 4,
+  "deck_seed": 20263004,
+  "profile": "ppo",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 2,
+  "selector": 2,
+  "role": 0,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "cda9715d9e5ce22796ad23aaafe15372d050a13f1b75449c5d6f894aeb3007b1",
+  "state": 290
+ },
+ {
+  "game": 86,
+  "deck_seed": 20263086,
+  "profile": "ppo",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 2,
+  "selector": 1,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "afa20a088e72d7cdf55ddc0f27b7cdd880a1fc1ec32fc155c1bce60b1a5e73fb",
+  "state": 291
+ },
+ {
+  "game": 92,
+  "deck_seed": 20263092,
+  "profile": "ppo",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "3457560e716b5ffd1b5ba3fb32674ea1046e1fa386e2fae96e98d71630845e8b",
+  "state": 292
+ },
+ {
+  "game": 94,
+  "deck_seed": 20263094,
+  "profile": "ppo",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 0,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "934f6883ad1b465533b73a46cc03204410e80e45671e02d16c319b175745fd5a",
+  "state": 293
+ },
+ {
+  "game": 74,
+  "deck_seed": 20263074,
+  "profile": "ppo",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3d742d3a38761477d619baba051e6b0b2082c2cbd9ab3641da76cc1e74e8d6c5",
+  "state": 294
+ },
+ {
+  "game": 62,
+  "deck_seed": 20263062,
+  "profile": "ppo",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f6737709340c5eb61ec4e4af54297afcd23a26aa9a990694ca48921fd538fc2a",
+  "state": 295
+ },
+ {
+  "game": 82,
+  "deck_seed": 20263082,
+  "profile": "ppo",
+  "candidate": 16,
+  "round": 5,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "c32a58f4f7a8c7c8a2867119e1257ffa79a84ec5eeea8a5890c9173598cc0dd4",
+  "state": 296
+ },
+ {
+  "game": 64,
+  "deck_seed": 20263064,
+  "profile": "ppo",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "7dda0a06d8fa06fc076b228cf51e31eb978200ee98cadde5f4f263a182934ff4",
+  "state": 297
+ },
+ {
+  "game": 64,
+  "deck_seed": 20263064,
+  "profile": "ppo",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "306bc1fbc16af3d54fc257025783cec7368f56d62574cb94566f54bc9da8573c",
+  "state": 298
+ },
+ {
+  "game": 114,
+  "deck_seed": 20263114,
+  "profile": "ppo",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "e60cd68abd90a6e8649e8e3b2c26ef5d7c23ccb504798d9ec8838a215d057066",
+  "state": 299
+ },
+ {
+  "game": 18,
+  "deck_seed": 20263018,
+  "profile": "ppo",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "8f0d76abbe5540664ca91dfdb07f25f2544cc472008de10bf81141ef8b01b6f4",
+  "state": 300
+ },
+ {
+  "game": 4,
+  "deck_seed": 20263004,
+  "profile": "ppo",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "42d36712d81c0cb7e36a949c216e0a43a235e6dd5bdec0a0c48495b2b67f75a3",
+  "state": 301
+ },
+ {
+  "game": 56,
+  "deck_seed": 20263056,
+  "profile": "ppo",
+  "candidate": 5,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "f979903c177d711fde76be631b5f6311ca0a514b7c86a9ffdafbc05d1cd45438",
+  "state": 302
+ },
+ {
+  "game": 98,
+  "deck_seed": 20263098,
+  "profile": "ppo",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9f7e0669a3c319ad4f7b8aadf231b91397ef97d0d602e5e83d954824bf3f38d4",
+  "state": 303
+ },
+ {
+  "game": 32,
+  "deck_seed": 20263032,
+  "profile": "ppo",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "cb766d18975a0e0d7d69f11dc07967a7b0d5d30c3697b261b7446de1bc649ce9",
+  "state": 304
+ },
+ {
+  "game": 110,
+  "deck_seed": 20263110,
+  "profile": "ppo",
+  "candidate": 5,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "026222487a98fd0d43debba20ac11be670a4adb3bf2d7a0bd3d9537449fbaf0c",
+  "state": 305
+ },
+ {
+  "game": 48,
+  "deck_seed": 20263048,
+  "profile": "ppo",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "c70da16da6b8108f3df56e6c112aa776f82f85b6109c071b0c40edd773bbccd3",
+  "state": 306
+ },
+ {
+  "game": 8,
+  "deck_seed": 20263008,
+  "profile": "ppo",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "2f32e329903efe74ceec32d43301e3556b9de76cfb5554fe5941ecaeed0b1ab3",
+  "state": 307
+ },
+ {
+  "game": 72,
+  "deck_seed": 20263072,
+  "profile": "ppo",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "11402f0445eee5d7583b3c2a0661bffefa9edee2bf5b504f42498d0f179af422",
+  "state": 308
+ },
+ {
+  "game": 60,
+  "deck_seed": 20263060,
+  "profile": "ppo",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "bc324c1137a136cb51652806a05ded7c5b918e381e996d76b0f4bb311b36d85d",
+  "state": 309
+ },
+ {
+  "game": 96,
+  "deck_seed": 20263096,
+  "profile": "ppo",
+  "candidate": 18,
+  "round": 6,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "78aa558e8bada848a5b4bbcacb72833029e1e2eefe2cba1ab4582aa5a779240c",
+  "state": 310
+ },
+ {
+  "game": 104,
+  "deck_seed": 20263104,
+  "profile": "ppo",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "digest": "9be3108679e683449fcfc9da8931236d3ab74a4ebf14fd43efe0cd6397bf7aa3",
+  "state": 311
+ },
+ {
+  "game": 28,
+  "deck_seed": 20263028,
+  "profile": "ppo",
+  "candidate": 32,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "940cac11134b6cf830575bebe098430815b9b0ae45296b6800b0af772118a95c",
+  "state": 312
+ },
+ {
+  "game": 54,
+  "deck_seed": 20263054,
+  "profile": "ppo",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "8cac40a9884ace3684fad054de0710fa239b37d4cd4ccf91c257faf4679f1773",
+  "state": 313
+ },
+ {
+  "game": 70,
+  "deck_seed": 20263070,
+  "profile": "ppo",
+  "candidate": 18,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "52126863ecce69d9f9eba56875ee8ec85178421a73cac1af97e1f52c2f6e94f5",
+  "state": 314
+ },
+ {
+  "game": 72,
+  "deck_seed": 20263072,
+  "profile": "ppo",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "7950b639d25c167adfe6a599853f8c45b934fc41a48200931443ea60a7cbcadb",
+  "state": 315
+ },
+ {
+  "game": 94,
+  "deck_seed": 20263094,
+  "profile": "ppo",
+  "candidate": 18,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "2a797802b0c0fccc4930496dde463803e810224299bd8cff59af10a23e97a659",
+  "state": 316
+ },
+ {
+  "game": 38,
+  "deck_seed": 20263038,
+  "profile": "ppo",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "96a3aa590bb5d0ec614d0dcfdbb50a54ccece5a28bdb9d17b0bd48c2314e2416",
+  "state": 317
+ },
+ {
+  "game": 86,
+  "deck_seed": 20263086,
+  "profile": "ppo",
+  "candidate": 23,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "8a75331f2b53fee1db3c8f2872ff497c509dfb111f80e586955cb108c7dfa302",
+  "state": 318
+ },
+ {
+  "game": 86,
+  "deck_seed": 20263086,
+  "profile": "ppo",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "7a2edec75844122e371805078947c2967a28b043dede31afcf541edd64dcbe29",
+  "state": 319
+ },
+ {
+  "game": 66,
+  "deck_seed": 20263066,
+  "profile": "ppo",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "eebb28a46de650ba72a18df07fae7b764968839a7b845dac9eb09c8a0b92c7f6",
+  "state": 320
+ },
+ {
+  "game": 118,
+  "deck_seed": 20263118,
+  "profile": "ppo",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "371d3171a72eeb7cf98e44a43ceede90ceff397e42094315b407cc2682d88a80",
+  "state": 321
+ },
+ {
+  "game": 34,
+  "deck_seed": 20263034,
+  "profile": "ppo",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "2054ca611918be442f04527cdd5855f1f6c1e45a0c3dec2660f6e8a933d0cf89",
+  "state": 322
+ },
+ {
+  "game": 80,
+  "deck_seed": 20263080,
+  "profile": "ppo",
+  "candidate": 41,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "e657428cf2bead7e8bee1adcb67fe2d773c7aa46283c88dd1af92d8daa7c1d03",
+  "state": 323
+ },
+ {
+  "game": 100,
+  "deck_seed": 20263100,
+  "profile": "ppo",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 2,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "beaa96697e0466d807081ca1147e23c50a5459cc2b9a72a2b74bf25f959dbcf6",
+  "state": 324
+ },
+ {
+  "game": 118,
+  "deck_seed": 20263118,
+  "profile": "ppo",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "7c9746dc7705f3ad4b8c1e7239783101105e28283108af6fc3d68148abe8c1dd",
+  "state": 325
+ },
+ {
+  "game": 68,
+  "deck_seed": 20263068,
+  "profile": "ppo",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "de0dcb58a761e09eb8dc42528690924c0f164f1f8a46ed1c3e9dee7d9d26dd58",
+  "state": 326
+ },
+ {
+  "game": 14,
+  "deck_seed": 20263014,
+  "profile": "ppo",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "7fa1aed7eeba5e69d6f0c1406ac345e794d6ca5bac14c179bf3ab7316f6fde67",
+  "state": 327
+ },
+ {
+  "game": 68,
+  "deck_seed": 20263068,
+  "profile": "ppo",
+  "candidate": 43,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "f84b28efea856f9386cdb985669c7e0e0f742bf993ddbedc5b1f953d6c75c948",
+  "state": 328
+ },
+ {
+  "game": 24,
+  "deck_seed": 20263024,
+  "profile": "ppo",
+  "candidate": 47,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "8f995a38175a4167c942b337d18a998f90c63dee7dd544fd361dd5a80e6797c1",
+  "state": 329
+ },
+ {
+  "game": 16,
+  "deck_seed": 20263016,
+  "profile": "ppo",
+  "candidate": 43,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "36aa16aafc477627317c14009c72ec365bff3d25ab1f32a72171451e761b0222",
+  "state": 330
+ },
+ {
+  "game": 114,
+  "deck_seed": 20263114,
+  "profile": "ppo",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "fbcd1cce6b68d759ee3933bed087ae29c152cc128a217e07972df87551bf410f",
+  "state": 331
+ },
+ {
+  "game": 20,
+  "deck_seed": 20263020,
+  "profile": "ppo",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "d37210b4d73c79f678102d3f87cd147cc3a3b84e98e76b211095537eea39e397",
+  "state": 332
+ },
+ {
+  "game": 2,
+  "deck_seed": 20263002,
+  "profile": "ppo",
+  "candidate": 43,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "bfc61e141366ffffaa8f1a0e05034eef97c787534fb4717cd91acaf1dade57df",
+  "state": 333
+ },
+ {
+  "game": 82,
+  "deck_seed": 20263082,
+  "profile": "ppo",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 2,
+  "role": 1,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "3f93b1ee0d8d83ef65a677b8a5a74e610d5eaafc0086feec4c7c04ed35eab2be",
+  "state": 334
+ },
+ {
+  "game": 80,
+  "deck_seed": 20263080,
+  "profile": "ppo",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 1,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9c84a6fda3f7a24ce8023578873501bf0525bcd3381991ed7691ba77fb478575",
+  "state": 335
+ },
+ {
+  "game": 90,
+  "deck_seed": 20263090,
+  "profile": "ppo",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "bc8b6ba2d1f30e26ba04689e90dc0292d84a7758427c6f03b24acc9a745fe07c",
+  "state": 336
+ },
+ {
+  "game": 28,
+  "deck_seed": 20263028,
+  "profile": "ppo",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3566325d9d44f449cf56920f46fd10bcf473c04d40775c46855c8f3831292f0f",
+  "state": 337
+ },
+ {
+  "game": 62,
+  "deck_seed": 20263062,
+  "profile": "ppo",
+  "candidate": 2,
+  "round": 0,
+  "tercile": 0,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "2a09829c1cbc48dd1f30e10878f77ac2d0a2bb7dd8c2c5918e4a31d63c972ead",
+  "state": 338
+ },
+ {
+  "game": 114,
+  "deck_seed": 20263114,
+  "profile": "ppo",
+  "candidate": 2,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f04e82034799d7ef1466623400c2572dd71d7745e5b116389e0f488262db6ae2",
+  "state": 339
+ },
+ {
+  "game": 76,
+  "deck_seed": 20263076,
+  "profile": "ppo",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "61fd4919d95c0ae835582c6f45a05f624155cdf9bf587591ffa493a7a301fb34",
+  "state": 340
+ },
+ {
+  "game": 38,
+  "deck_seed": 20263038,
+  "profile": "ppo",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "4b26c81bbdc148a06e70bb56cf0caa0a8dcb3bb3be7fd9a14d035fc06c53e7d7",
+  "state": 341
+ },
+ {
+  "game": 34,
+  "deck_seed": 20263034,
+  "profile": "ppo",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "04ae6a788a7bc775c2761aba1874fb7a3151d33ea131a2313610a349671502ba",
+  "state": 342
+ },
+ {
+  "game": 124,
+  "deck_seed": 20263124,
+  "profile": "ppo",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "40c9ca40408f2c09fad4a1e2a91fd100b41a404bb48978d87d9d8e80bc2403eb",
+  "state": 343
+ },
+ {
+  "game": 22,
+  "deck_seed": 20263022,
+  "profile": "ppo",
+  "candidate": 9,
+  "round": 3,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "57ed4ce0a16d7688d4fe61185e5cad24d99b65a1385d18ffaa7ef770d79e91ec",
+  "state": 344
+ },
+ {
+  "game": 116,
+  "deck_seed": 20263116,
+  "profile": "ppo",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "1895a6a5e3ee29f2b4e4f335680c10ac30690098cd1e92e390588263f7da0246",
+  "state": 345
+ },
+ {
+  "game": 0,
+  "deck_seed": 20263000,
+  "profile": "ppo",
+  "candidate": 9,
+  "round": 3,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "307197e56c72caba714f16592ec88d868555585983270b7112fd259ecd558bdc",
+  "state": 346
+ },
+ {
+  "game": 88,
+  "deck_seed": 20263088,
+  "profile": "ppo",
+  "candidate": 0,
+  "round": 0,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6650f2288e6a048d3f309006411ddbf36e0be1940a3216ec63129a12c165e6bf",
+  "state": 347
+ },
+ {
+  "game": 64,
+  "deck_seed": 20263064,
+  "profile": "ppo",
+  "candidate": 9,
+  "round": 3,
+  "tercile": 0,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "64cd7e29e03b9d45c4d05a0626f9e778a096a63b5a4cbb7138b50c898ea84bcb",
+  "state": 348
+ },
+ {
+  "game": 16,
+  "deck_seed": 20263016,
+  "profile": "ppo",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "632707a4d0f2c661be05eb268b1996ce7069f7d6dc912728c0160853351b90d4",
+  "state": 349
+ },
+ {
+  "game": 82,
+  "deck_seed": 20263082,
+  "profile": "ppo",
+  "candidate": 32,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "f1ceebe17cf461895338556c219094c5090e53d88b07a2001e7c1fafc3ac859e",
+  "state": 350
+ },
+ {
+  "game": 20,
+  "deck_seed": 20263020,
+  "profile": "ppo",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "c340e24016faaec01d0fec447a60a7107e9eda7ab4e0abebf82eb5ea01775253",
+  "state": 351
+ },
+ {
+  "game": 22,
+  "deck_seed": 20263022,
+  "profile": "ppo",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "8b9b7d129d27499c4af9cb07b15c3c09e3d9eeb49d52808593f99c47901b54ed",
+  "state": 352
+ },
+ {
+  "game": 90,
+  "deck_seed": 20263090,
+  "profile": "ppo",
+  "candidate": 27,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b9d7d0c782af8ce8e1c337330907d5d0d7462c48c938c48c0383f67a06ab102e",
+  "state": 353
+ },
+ {
+  "game": 122,
+  "deck_seed": 20263122,
+  "profile": "ppo",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "d5df49728cabf3c47a9104566f648c7b0c5111ac74f5576e3d6de4a8345de5a5",
+  "state": 354
+ },
+ {
+  "game": 12,
+  "deck_seed": 20263012,
+  "profile": "ppo",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "02f35da780d66a0bd973db95ecb9626872b606a8e8b3e88ee3493a6e9ec31625",
+  "state": 355
+ },
+ {
+  "game": 118,
+  "deck_seed": 20263118,
+  "profile": "ppo",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f7dfac9a58295e3a13af6259de08f68b309aac7d16bafe774ca6e8508165ecd1",
+  "state": 356
+ },
+ {
+  "game": 44,
+  "deck_seed": 20263044,
+  "profile": "ppo",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6e162ae453c466c436163cca00d94c3902e90ac950811ce67c210a3376721a91",
+  "state": 357
+ },
+ {
+  "game": 66,
+  "deck_seed": 20263066,
+  "profile": "ppo",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ab172b5d0f4f78a2341e9ada6d143bb85bc62aac79d549f075fde190d7ddef1e",
+  "state": 358
+ },
+ {
+  "game": 72,
+  "deck_seed": 20263072,
+  "profile": "ppo",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "a76e087fc0c83e1b570b2363468b1981e4742a99c836b01178bd2f47def9341f",
+  "state": 359
+ },
+ {
+  "game": 56,
+  "deck_seed": 20263056,
+  "profile": "ppo",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "af13cb7147151e9ad532e1fb503392dced8d5bff467d9e1ba78f95cee636270f",
+  "state": 360
+ },
+ {
+  "game": 12,
+  "deck_seed": 20263012,
+  "profile": "ppo",
+  "candidate": 31,
+  "round": 10,
+  "tercile": 1,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "e19940d4d679480913547dbc97baa275b49b38b7d162dfd4b0af5f9a1936b799",
+  "state": 361
+ },
+ {
+  "game": 32,
+  "deck_seed": 20263032,
+  "profile": "ppo",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "43149ff075b33e633b087468d45db64635fd980a4dadf86f9ad8b71e9328f123",
+  "state": 362
+ },
+ {
+  "game": 10,
+  "deck_seed": 20263010,
+  "profile": "ppo",
+  "candidate": 18,
+  "round": 6,
+  "tercile": 1,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "c65b7d6c72f0efb5209ef2904cba672bf76f050653f08def1cc9e4609d378a36",
+  "state": 363
+ },
+ {
+  "game": 114,
+  "deck_seed": 20263114,
+  "profile": "ppo",
+  "candidate": 55,
+  "round": 18,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "216444e2e537f86ebf904f036136252ed4e05f1ca57c4a801944889ab10b71d6",
+  "state": 364
+ },
+ {
+  "game": 76,
+  "deck_seed": 20263076,
+  "profile": "ppo",
+  "candidate": 35,
+  "round": 11,
+  "tercile": 2,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "digest": "cb6ad3febf7743d026597d49be613c2f65a7388d7aab247809da1d13dfcb8b7a",
+  "state": 365
+ },
+ {
+  "game": 18,
+  "deck_seed": 20263018,
+  "profile": "ppo",
+  "candidate": 34,
+  "round": 11,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "65c569be0f60c45bc0ae6050c8519e35b998046a0d6143eb52095ccc0df4d7a3",
+  "state": 366
+ },
+ {
+  "game": 96,
+  "deck_seed": 20263096,
+  "profile": "ppo",
+  "candidate": 43,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "de22ba15000f7f930c16e47f8e22fed5db7a820d56b09e875b08ce60e51c1b1a",
+  "state": 367
+ },
+ {
+  "game": 104,
+  "deck_seed": 20263104,
+  "profile": "ppo",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "915cff346ff299f3a27d8d937c1d4645cfd7d3cd8ca486cf8dff0a01a0641320",
+  "state": 368
+ },
+ {
+  "game": 64,
+  "deck_seed": 20263064,
+  "profile": "ppo",
+  "candidate": 34,
+  "round": 11,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "a1fffdc8d78e18ddf0400bf93f462d9ea9fd75142909cb5e92313e2fff685a59",
+  "state": 369
+ },
+ {
+  "game": 20,
+  "deck_seed": 20263020,
+  "profile": "ppo",
+  "candidate": 34,
+  "round": 11,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "772a1301002cf9e22ebd6a92ae95fa3a926595a27cdd085ecaa56321cf85fb3b",
+  "state": 370
+ },
+ {
+  "game": 10,
+  "deck_seed": 20263010,
+  "profile": "ppo",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "6371d4096095fe919aa8feeb043f10bc471f1021556722f0295389335a3a4db6",
+  "state": 371
+ },
+ {
+  "game": 84,
+  "deck_seed": 20263084,
+  "profile": "ppo",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "ffc1a06cbd839fb9c8862e01d3b1cbee27b025145c48f784caaf1b2717f146dd",
+  "state": 372
+ },
+ {
+  "game": 108,
+  "deck_seed": 20263108,
+  "profile": "ppo",
+  "candidate": 35,
+  "round": 11,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "322eed74c24d9355b3825eae1bfdec610fd9c3b4a4c3932d1c482392cdb09509",
+  "state": 373
+ },
+ {
+  "game": 62,
+  "deck_seed": 20263062,
+  "profile": "ppo",
+  "candidate": 53,
+  "round": 17,
+  "tercile": 2,
+  "selector": 1,
+  "role": 2,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "285c1b4ca01ca56d122dd708208319d3f9c78702d20f5e61cf4fa5f665cf29c1",
+  "state": 374
+ },
+ {
+  "game": 62,
+  "deck_seed": 20263062,
+  "profile": "ppo",
+  "candidate": 34,
+  "round": 11,
+  "tercile": 2,
+  "selector": 0,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "92b8bf056f62e4638f6bb9b17321a8da80ad8e1216ef4f56afa13797687bb33f",
+  "state": 375
+ },
+ {
+  "game": 0,
+  "deck_seed": 20263000,
+  "profile": "ppo",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "7557ea6bc61b62ae3e3630f183b3b8e44702ddf96b87d0f968952a15747bff69",
+  "state": 376
+ },
+ {
+  "game": 26,
+  "deck_seed": 20263026,
+  "profile": "ppo",
+  "candidate": 36,
+  "round": 12,
+  "tercile": 2,
+  "selector": 2,
+  "role": 2,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "74dfe306ef6ffc5bf56429d6a73e00086527701168ddb11710ea5188426bd972",
+  "state": 377
+ },
+ {
+  "game": 22,
+  "deck_seed": 20263022,
+  "profile": "ppo",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "86e2f74b26e21b15428dc16462aea90a3b7209f6af66b93b1fd4b9e67c949245",
+  "state": 378
+ },
+ {
+  "game": 64,
+  "deck_seed": 20263064,
+  "profile": "ppo",
+  "candidate": 5,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "7705234c14229fa32a55240942f0a9a12183d6231a8be5159fa6336b0ab8ae55",
+  "state": 379
+ },
+ {
+  "game": 28,
+  "deck_seed": 20263028,
+  "profile": "ppo",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "370130dc0840a34901934e44d89f27d1c278d2189ae93e0df7545634f254a5ba",
+  "state": 380
+ },
+ {
+  "game": 46,
+  "deck_seed": 20263046,
+  "profile": "ppo",
+  "candidate": 2,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6d6fb43522850705c67107e9110db1c42e81e544484d66c6721d42633fa2a102",
+  "state": 381
+ },
+ {
+  "game": 10,
+  "deck_seed": 20263010,
+  "profile": "ppo",
+  "candidate": 16,
+  "round": 5,
+  "tercile": 0,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "34125b880c8f0d993b7872113a6b75da92a97fc41a2491ef4966389c113b6bad",
+  "state": 382
+ },
+ {
+  "game": 120,
+  "deck_seed": 20263120,
+  "profile": "ppo",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "705398960feb6bb3c45dcb482ade064794b698ba773bf188849bc449171b4a21",
+  "state": 383
+ },
+ {
+  "game": 78,
+  "deck_seed": 20263078,
+  "profile": "ppo",
+  "candidate": 11,
+  "round": 3,
+  "tercile": 0,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "eab714f711f8fc79140a669ba6eda8ceac985463721a6158504bfbfcdd948667",
+  "state": 384
+ },
+ {
+  "game": 100,
+  "deck_seed": 20263100,
+  "profile": "ppo",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "207f1c9a976b130e17b7770e4988f7b5b68bbad5c59c88d21f8e2d5c6fa9555c",
+  "state": 385
+ },
+ {
+  "game": 110,
+  "deck_seed": 20263110,
+  "profile": "ppo",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "a6dac6c457ffdddd7053dcc652b8866984bbb616ab3d34b278bf15d80d0e0335",
+  "state": 386
+ },
+ {
+  "game": 10,
+  "deck_seed": 20263010,
+  "profile": "ppo",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "576666f9840d07a5934198fdf9a755faf5f069265c51b06734de92b8b4b1614e",
+  "state": 387
+ },
+ {
+  "game": 24,
+  "deck_seed": 20263024,
+  "profile": "ppo",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "65bee260541211cda62375d96d77c68ff31751aec936b547f3493fe585b6d7e7",
+  "state": 388
+ },
+ {
+  "game": 74,
+  "deck_seed": 20263074,
+  "profile": "ppo",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "a1046e44dc4bc0672049223a3713c376d798de222cb163ba95a0c2f93351fcb8",
+  "state": 389
+ },
+ {
+  "game": 100,
+  "deck_seed": 20263100,
+  "profile": "ppo",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d3a99f7e4df4c4de2a55dbc8123aaea69f6e3a86d7f2a711f01996d8cd264e9e",
+  "state": 390
+ },
+ {
+  "game": 38,
+  "deck_seed": 20263038,
+  "profile": "ppo",
+  "candidate": 8,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "ed0a34bd4f773bc478f7d7844362fd640d39e24de91ba80a9a3ddea07e1c4e84",
+  "state": 391
+ },
+ {
+  "game": 8,
+  "deck_seed": 20263008,
+  "profile": "ppo",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "43913059f5a7d9ab56e31ce7367b8eba2c189f0062bd8c51562777e7a8352c1a",
+  "state": 392
+ },
+ {
+  "game": 6,
+  "deck_seed": 20263006,
+  "profile": "ppo",
+  "candidate": 19,
+  "round": 6,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3ebeb7f0bce9e16e7020d3d1d0975cf5d09d4b2f71e00691697ce7344c7d5c77",
+  "state": 393
+ },
+ {
+  "game": 28,
+  "deck_seed": 20263028,
+  "profile": "ppo",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "9e16885f661babeb9d47397187bdc536d1b56e5c898a8803c348740179d58802",
+  "state": 394
+ },
+ {
+  "game": 0,
+  "deck_seed": 20263000,
+  "profile": "ppo",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "ed362d79f27be736673edfc58f36372955a8080b1816dadc9ffd7426a038a72f",
+  "state": 395
+ },
+ {
+  "game": 86,
+  "deck_seed": 20263086,
+  "profile": "ppo",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "1005dfc829d20f2660382f84d07bc20b877c66d948627e7c2f42e7aa2e8bb177",
+  "state": 396
+ },
+ {
+  "game": 76,
+  "deck_seed": 20263076,
+  "profile": "ppo",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "1842938d33b4073816ad6a615d09a05a5b83d7e9e849677037cb8e2cc9b89f42",
+  "state": 397
+ },
+ {
+  "game": 8,
+  "deck_seed": 20263008,
+  "profile": "ppo",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "4a35cabaf9f6d304201d3a05a1241b7ae27faa2116b2b5adbadb32f8cc266e5b",
+  "state": 398
+ },
+ {
+  "game": 72,
+  "deck_seed": 20263072,
+  "profile": "ppo",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "006e4a3e7fe47cacaa4281bb4494adec4185225e4ff00f46d737cc4bc6ff02aa",
+  "state": 399
+ },
+ {
+  "game": 16,
+  "deck_seed": 20263016,
+  "profile": "ppo",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "0a89eb00554768aeb35c7ba136aba00ddc42997ba7e53b46ae967130893f1a72",
+  "state": 400
+ },
+ {
+  "game": 102,
+  "deck_seed": 20263102,
+  "profile": "ppo",
+  "candidate": 18,
+  "round": 6,
+  "tercile": 1,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "c1207e34eb370e398079fa00ce1a7f84730d8b40f005054171bc665197ce8022",
+  "state": 401
+ },
+ {
+  "game": 2,
+  "deck_seed": 20263002,
+  "profile": "ppo",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "e213c5b3bc67918e0e26665f40287f7872419c12b5deb0d4e80884efa010aa26",
+  "state": 402
+ },
+ {
+  "game": 12,
+  "deck_seed": 20263012,
+  "profile": "ppo",
+  "candidate": 29,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "75125c95be0a6d606181b1ac6a8620e697e36114e7c907d5b53bc5e940e619d8",
+  "state": 403
+ },
+ {
+  "game": 50,
+  "deck_seed": 20263050,
+  "profile": "ppo",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "487c9fbe10f537ec9fff63c9a177e5412799dc6eab7cd71ea8c401bfe8209663",
+  "state": 404
+ },
+ {
+  "game": 94,
+  "deck_seed": 20263094,
+  "profile": "ppo",
+  "candidate": 19,
+  "round": 6,
+  "tercile": 1,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "77f27ce1b289e6da07e5ea235ead1c8d554770061aadcecec5e831e0fcfee8c2",
+  "state": 405
+ },
+ {
+  "game": 80,
+  "deck_seed": 20263080,
+  "profile": "ppo",
+  "candidate": 48,
+  "round": 16,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "c4b4dd94df6ed8634ffd6a29bd524537b61360bbb7ec7e6694094e307370be9f",
+  "state": 406
+ },
+ {
+  "game": 104,
+  "deck_seed": 20263104,
+  "profile": "ppo",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b9bf43ee312382a542c62cd838e0e8a3fcdec925ff8d08c306d1b13b8efb36b5",
+  "state": 407
+ },
+ {
+  "game": 88,
+  "deck_seed": 20263088,
+  "profile": "ppo",
+  "candidate": 39,
+  "round": 13,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "e747ad5b471697651224a4340d5bbf12a285bfff7794774ca6f4f3a873ed2b03",
+  "state": 408
+ },
+ {
+  "game": 86,
+  "deck_seed": 20263086,
+  "profile": "ppo",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "f05d86d1d3fb91ff6781de9d3fd92849630dba458d3d3cbdfd0e1c5e62c472e6",
+  "state": 409
+ },
+ {
+  "game": 20,
+  "deck_seed": 20263020,
+  "profile": "ppo",
+  "candidate": 38,
+  "round": 12,
+  "tercile": 2,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "386230744375ddbc4ad6785d2b8424e6784dcb49663f33dcfc09f716970864b6",
+  "state": 410
+ },
+ {
+  "game": 52,
+  "deck_seed": 20263052,
+  "profile": "ppo",
+  "candidate": 35,
+  "round": 11,
+  "tercile": 2,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "9787fd230d5083d0da254c3900ef65bcceae738bd9fb3b3ad7ac23fa1b4bcbe3",
+  "state": 411
+ },
+ {
+  "game": 114,
+  "deck_seed": 20263114,
+  "profile": "ppo",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "e65f60db990e012d51355bcf629ff878b62d6f7b77e032ac71429ae663523136",
+  "state": 412
+ },
+ {
+  "game": 124,
+  "deck_seed": 20263124,
+  "profile": "ppo",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "809dd3a89e8950e2f3d1d924eb183843c4f8b6306e622166fd069d44f28119ec",
+  "state": 413
+ },
+ {
+  "game": 22,
+  "deck_seed": 20263022,
+  "profile": "ppo",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "2954e5ad90399d6f6a3062022474eb0eb61461841dc4249415fdaaee9cda80f6",
+  "state": 414
+ },
+ {
+  "game": 54,
+  "deck_seed": 20263054,
+  "profile": "ppo",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "890c0120b2ff084708a988a09d8128f784c8fc22f998f9abedeb0072ba202601",
+  "state": 415
+ },
+ {
+  "game": 26,
+  "deck_seed": 20263026,
+  "profile": "ppo",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3a95d98fbb27bcec35a98026b1b10888e11e7c3cc94d893256067582e313b59e",
+  "state": 416
+ },
+ {
+  "game": 44,
+  "deck_seed": 20263044,
+  "profile": "ppo",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f04ae3a9c7272c1fb913966bd39550ce8c8d7c9fc369c735fafc3c38af51dfe9",
+  "state": 417
+ },
+ {
+  "game": 44,
+  "deck_seed": 20263044,
+  "profile": "ppo",
+  "candidate": 41,
+  "round": 13,
+  "tercile": 2,
+  "selector": 2,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "digest": "c2bdef7517bae50133e780c823b08949b51ba5da07c62f74e6f8d65c49134a2c",
+  "state": 418
+ },
+ {
+  "game": 38,
+  "deck_seed": 20263038,
+  "profile": "ppo",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 3,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "42ce48262bcf8cd057a7b7ba679bd1c71106ad059c2108c0ea9865a4f00306ca",
+  "state": 419
+ },
+ {
+  "game": 4,
+  "deck_seed": 20263004,
+  "profile": "ppo",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "3ef87d0010d8425c126936ba98a805cc863da2d3bcf825aabec21bbe64f58bba",
+  "state": 420
+ },
+ {
+  "game": 34,
+  "deck_seed": 20263034,
+  "profile": "ppo",
+  "candidate": 11,
+  "round": 3,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "5a452f706ff9ddb11a2446244a7031ca926752ee6004241d5feb2bfb80710369",
+  "state": 421
+ },
+ {
+  "game": 84,
+  "deck_seed": 20263084,
+  "profile": "ppo",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "b926b35bc1bdf55c4a205b14b37c3b2868934ebd0baec6d8fec77cc4035ec000",
+  "state": 422
+ },
+ {
+  "game": 34,
+  "deck_seed": 20263034,
+  "profile": "ppo",
+  "candidate": 5,
+  "round": 1,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "cef25abd4dd683f499fc4dfb3776bdf13414d2dd5eb0fed38ef2b1379e9e8264",
+  "state": 423
+ },
+ {
+  "game": 40,
+  "deck_seed": 20263040,
+  "profile": "ppo",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "fbd6cf24fd71abd871b69adf60de35fdcbffd27e19409cb2f079e02d60463da1",
+  "state": 424
+ },
+ {
+  "game": 66,
+  "deck_seed": 20263066,
+  "profile": "ppo",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "1bba2040d3a4eefa312f9e2f0233e082121e7824c5b75b46d4a062aa4a540b9c",
+  "state": 425
+ },
+ {
+  "game": 2,
+  "deck_seed": 20263002,
+  "profile": "ppo",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "05c7a5c6a249086e9c905213567652271ea74b94b2d6f1de66915daba54a324d",
+  "state": 426
+ },
+ {
+  "game": 28,
+  "deck_seed": 20263028,
+  "profile": "ppo",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "3f43a1752b89438f3d7c868dd8c584907ca607bc3b40fc209b0e8da029f0a1d6",
+  "state": 427
+ },
+ {
+  "game": 8,
+  "deck_seed": 20263008,
+  "profile": "ppo",
+  "candidate": 6,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "29cb0db2b4f51c44a8ee92bc912be76973e80a19263c58755aff5948ea712491",
+  "state": 428
+ },
+ {
+  "game": 14,
+  "deck_seed": 20263014,
+  "profile": "ppo",
+  "candidate": 7,
+  "round": 2,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "02670069617bd2b3d2cd170829fe12021a5c751849530f041f0ec123118bdc8c",
+  "state": 429
+ },
+ {
+  "game": 40,
+  "deck_seed": 20263040,
+  "profile": "ppo",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "18606c039ec56a5bd48dc17b448614b0a3fd9912f94ea64794131e3783bff5de",
+  "state": 430
+ },
+ {
+  "game": 26,
+  "deck_seed": 20263026,
+  "profile": "ppo",
+  "candidate": 13,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "f16423be408f404667b920fa78e1376a80153d0aab7bec58159142ad363b2486",
+  "state": 431
+ },
+ {
+  "game": 114,
+  "deck_seed": 20263114,
+  "profile": "ppo",
+  "candidate": 5,
+  "round": 1,
+  "tercile": 0,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "9f42baf5fc7f3124c8ea690d7bd16b387457a506a09b6f599d9d5864a52e27b3",
+  "state": 432
+ },
+ {
+  "game": 20,
+  "deck_seed": 20263020,
+  "profile": "ppo",
+  "candidate": 1,
+  "round": 0,
+  "tercile": 0,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "1a6035d5b047af009f7e3876d932e4537482d50fec887ac08e3d11f2dd86d991",
+  "state": 433
+ },
+ {
+  "game": 24,
+  "deck_seed": 20263024,
+  "profile": "ppo",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "430b2c355bfc230db8f8fc01e035e7ab86120d31eb9385381a7ee14625e5a742",
+  "state": 434
+ },
+ {
+  "game": 76,
+  "deck_seed": 20263076,
+  "profile": "ppo",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "84fd1c77938d2008225b6a349d444aa90abc19d66c28f9dd8146ba5155db1c86",
+  "state": 435
+ },
+ {
+  "game": 62,
+  "deck_seed": 20263062,
+  "profile": "ppo",
+  "candidate": 32,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "ebe2dc8674acd2dfa2f0f6be74f362c997886320e7807b70d5878a2c861bf961",
+  "state": 436
+ },
+ {
+  "game": 70,
+  "deck_seed": 20263070,
+  "profile": "ppo",
+  "candidate": 31,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "058e07f00ea1b42204fe661d4f02e7b56c85718e6eb555ff2858ab97adde844e",
+  "state": 437
+ },
+ {
+  "game": 42,
+  "deck_seed": 20263042,
+  "profile": "ppo",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "72b89aa0b2bef74e5dede221fa3d22411c199ca1c3fd39f3e4d32e1cf3f3d534",
+  "state": 438
+ },
+ {
+  "game": 120,
+  "deck_seed": 20263120,
+  "profile": "ppo",
+  "candidate": 32,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "e4b696cfad1ddf48805915ee63f7a0574eedf130c1f19952ec3f311818e27fae",
+  "state": 439
+ },
+ {
+  "game": 34,
+  "deck_seed": 20263034,
+  "profile": "ppo",
+  "candidate": 21,
+  "round": 7,
+  "tercile": 1,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "bcd75518b0a682ba60013a77bb874a5de1517eb7a1c207382be6590a3d4a4bbf",
+  "state": 440
+ },
+ {
+  "game": 36,
+  "deck_seed": 20263036,
+  "profile": "ppo",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "digest": "1d51aa6d553ebb0080175cb5c86a8512a7b23760054f634df675c58504945cc2",
+  "state": 441
+ },
+ {
+  "game": 100,
+  "deck_seed": 20263100,
+  "profile": "ppo",
+  "candidate": 32,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "561e4ecb4fed869c39a75a2c4756c0ca19e65132247a9009f7786d966f0ecbfb",
+  "state": 442
+ },
+ {
+  "game": 44,
+  "deck_seed": 20263044,
+  "profile": "ppo",
+  "candidate": 27,
+  "round": 9,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "403a79e6ca592d7d0e2b34fbfaf42c75f6801760b3255b005ed4cec978499126",
+  "state": 443
+ },
+ {
+  "game": 76,
+  "deck_seed": 20263076,
+  "profile": "ppo",
+  "candidate": 22,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "c592408e851dd84c58544a1aa2a8c5ac1e4a4268a6767ddd29da0e2aa26a092e",
+  "state": 444
+ },
+ {
+  "game": 0,
+  "deck_seed": 20263000,
+  "profile": "ppo",
+  "candidate": 32,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "54ba1c0cbdc5537f963b514ed02c7e2702bb024dbea50865d71a70a93c527559",
+  "state": 445
+ },
+ {
+  "game": 46,
+  "deck_seed": 20263046,
+  "profile": "ppo",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "a449be153e4b312faee432d193f422c39f1adc4bfbbcbc083133bc2e55615fc7",
+  "state": 446
+ },
+ {
+  "game": 116,
+  "deck_seed": 20263116,
+  "profile": "ppo",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "d4ca3ad6c5f51943eeb211b50f1660dcf19b4cbdd780965f4449bfdc0b00f92a",
+  "state": 447
+ },
+ {
+  "game": 94,
+  "deck_seed": 20263094,
+  "profile": "ppo",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "00ab8bbc4aa63875474cdf390d36e29457a9f0bad5c96cbb54093466afa9bbc6",
+  "state": 448
+ },
+ {
+  "game": 22,
+  "deck_seed": 20263022,
+  "profile": "ppo",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b3f73ccd1a5d546193bc66f1fd1abe00f066fbfcb9b8821aa0b1280947ebb6d8",
+  "state": 449
+ },
+ {
+  "game": 34,
+  "deck_seed": 20263034,
+  "profile": "ppo",
+  "candidate": 39,
+  "round": 13,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "5044ba4d064ec0a571bed67768f2906bd5f792ecca77a70d6edf333c1cee7d9c",
+  "state": 450
+ },
+ {
+  "game": 72,
+  "deck_seed": 20263072,
+  "profile": "ppo",
+  "candidate": 43,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "9accc120610ca1d561d188a2a30c278e70ac81706c0d4b16047b1b853f9a37bc",
+  "state": 451
+ },
+ {
+  "game": 38,
+  "deck_seed": 20263038,
+  "profile": "ppo",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "b944ce045b01a7ecc5edb498471171fb1275d7238b8989b06d17358b635b02a6",
+  "state": 452
+ },
+ {
+  "game": 60,
+  "deck_seed": 20263060,
+  "profile": "ppo",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "69da587485a42bbc091282e87fa23c265cb2e7fce6d5ac64d530ef6fcdf87dae",
+  "state": 453
+ },
+ {
+  "game": 34,
+  "deck_seed": 20263034,
+  "profile": "ppo",
+  "candidate": 53,
+  "round": 17,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "digest": "e613ef8b51743e19873a65e2947d7a99e19677751dcdc3ac16f0f12e54ad8c47",
+  "state": 454
+ },
+ {
+  "game": 124,
+  "deck_seed": 20263124,
+  "profile": "ppo",
+  "candidate": 37,
+  "round": 12,
+  "tercile": 2,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "c2fc23a016a8b547a99c79b9c4e95b144cdc1d30e7895e051230f9dc0843fa12",
+  "state": 455
+ },
+ {
+  "game": 40,
+  "deck_seed": 20263040,
+  "profile": "ppo",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9d0a71d6b8819546b7329ba81aa5299850de089169f42c324afd5a249f66cf60",
+  "state": 456
+ },
+ {
+  "game": 26,
+  "deck_seed": 20263026,
+  "profile": "ppo",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "17350dd7083ce0294e388eb2861504c27ea09470464c5a690d61b255ab458a5b",
+  "state": 457
+ },
+ {
+  "game": 6,
+  "deck_seed": 20263006,
+  "profile": "ppo",
+  "candidate": 36,
+  "round": 12,
+  "tercile": 2,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "29a5977d4592842676473246f14316f772b8a1c313b3a8687b902030b31f8244",
+  "state": 458
+ },
+ {
+  "game": 48,
+  "deck_seed": 20263048,
+  "profile": "ppo",
+  "candidate": 47,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "digest": "8e1d2aa992e4a73da8020dc9ca81ff40089dca80cb371365b6a0bb20e8775a6a",
+  "state": 459
+ },
+ {
+  "game": 100,
+  "deck_seed": 20263100,
+  "profile": "ppo",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "digest": "4ad3920eaf44a93e13273b91c51843ebc4cc369373df3ac2b50356fee460de07",
+  "state": 460
+ },
+ {
+  "game": 82,
+  "deck_seed": 20263082,
+  "profile": "ppo",
+  "candidate": 43,
+  "round": 14,
+  "tercile": 2,
+  "selector": 0,
+  "role": 4,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "digest": "f4c45365142517d292779f88ed154bff4f41efb76572c4c8cd36c1ccf0c7e89b",
+  "state": 461
+ },
+ {
+  "game": 38,
+  "deck_seed": 20263038,
+  "profile": "ppo",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "95e06153ce83ab0b8e1d87dc358e202c30c5ad2057f9a8191bd2ec44e2974db5",
+  "state": 462
+ },
+ {
+  "game": 50,
+  "deck_seed": 20263050,
+  "profile": "ppo",
+  "candidate": 4,
+  "round": 1,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "3006c58ab94cee39e22fe5ba530269512be7ab1db269e4d04f8b0a3a2ec227bd",
+  "state": 463
+ },
+ {
+  "game": 94,
+  "deck_seed": 20263094,
+  "profile": "ppo",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "459bd3f6cbfadebf1ec231a27be03e3c123d43a68baaea9db5386358287df624",
+  "state": 464
+ },
+ {
+  "game": 58,
+  "deck_seed": 20263058,
+  "profile": "ppo",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "98ffd3cf82e7ca23aa3932aa10d9a5bde9a898ca33b83ad5879e50501e3eadc0",
+  "state": 465
+ },
+ {
+  "game": 96,
+  "deck_seed": 20263096,
+  "profile": "ppo",
+  "candidate": 10,
+  "round": 3,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "58b46618921bbb18690eb6726939fac09e6085cbaed1a3ee070f8205c26fa5f8",
+  "state": 466
+ },
+ {
+  "game": 36,
+  "deck_seed": 20263036,
+  "profile": "ppo",
+  "candidate": 5,
+  "round": 1,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "805faac906771a2c76765850af1548852a1ab505e8749c0a3f8ce5c982377013",
+  "state": 467
+ },
+ {
+  "game": 26,
+  "deck_seed": 20263026,
+  "profile": "ppo",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "241eb729293173e96cdb0afbf20fa9a39f3e8d2b1ed6ab9286ee49520f8fc49f",
+  "state": 468
+ },
+ {
+  "game": 92,
+  "deck_seed": 20263092,
+  "profile": "ppo",
+  "candidate": 6,
+  "round": 2,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "bf05c23caf1179ea7b432b0ea3ee9a446e03c974e04c169132f664e281d92d9f",
+  "state": 469
+ },
+ {
+  "game": 30,
+  "deck_seed": 20263030,
+  "profile": "ppo",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "digest": "12bc1e5b23f47acfebf679d731361292aee660a8ba5fa632b6d72906d52612f2",
+  "state": 470
+ },
+ {
+  "game": 116,
+  "deck_seed": 20263116,
+  "profile": "ppo",
+  "candidate": 12,
+  "round": 4,
+  "tercile": 0,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "5eafde47e24bf911330eb7bb4bea15d879e7b4f5f6226fd449b3d18b830e3a01",
+  "state": 471
+ },
+ {
+  "game": 4,
+  "deck_seed": 20263004,
+  "profile": "ppo",
+  "candidate": 17,
+  "round": 5,
+  "tercile": 0,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "digest": "6c887931a38e701127de0a31bca466db8b8b1061e218fed79c469790eee9f2e3",
+  "state": 472
+ },
+ {
+  "game": 46,
+  "deck_seed": 20263046,
+  "profile": "ppo",
+  "candidate": 14,
+  "round": 4,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "0be0d2571965e74902937f43d03d1d77f2e236ad951a479737606cdf1be0abeb",
+  "state": 473
+ },
+ {
+  "game": 98,
+  "deck_seed": 20263098,
+  "profile": "ppo",
+  "candidate": 9,
+  "round": 3,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "a95998477499f9738792233553ccdef10e855ce675d397ac9097578d746cce16",
+  "state": 474
+ },
+ {
+  "game": 0,
+  "deck_seed": 20263000,
+  "profile": "ppo",
+  "candidate": 15,
+  "round": 5,
+  "tercile": 0,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "972fbeeaaa9b71ce9e9398aad918ddff01b9e549771091cdc4f7eebb20e74135",
+  "state": 475
+ },
+ {
+  "game": 80,
+  "deck_seed": 20263080,
+  "profile": "ppo",
+  "candidate": 24,
+  "round": 8,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "fbe15209937a8b1c3b63208e12e3628500538f1039b0f39dac927caedbd7acd7",
+  "state": 476
+ },
+ {
+  "game": 120,
+  "deck_seed": 20263120,
+  "profile": "ppo",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "5fd957d397a40051532c70a9e612e8c538b3473adce7552c0728d86252409b40",
+  "state": 477
+ },
+ {
+  "game": 62,
+  "deck_seed": 20263062,
+  "profile": "ppo",
+  "candidate": 30,
+  "round": 10,
+  "tercile": 1,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "e2189d1fea8c38203ead2c1e249612063694f1e3ec978a1580b51d49d6ed81ed",
+  "state": 478
+ },
+ {
+  "game": 50,
+  "deck_seed": 20263050,
+  "profile": "ppo",
+  "candidate": 23,
+  "round": 7,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "001fd4f9b4180d171b31e9f5e20a5cd0504277e8b88b5e9eef8bd4b30ebb91e1",
+  "state": 479
+ },
+ {
+  "game": 4,
+  "deck_seed": 20263004,
+  "profile": "ppo",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "05d1778341f284a78196ce8a62cb09f077249cb5f9e58629bc4adadf14c44fbc",
+  "state": 480
+ },
+ {
+  "game": 92,
+  "deck_seed": 20263092,
+  "profile": "ppo",
+  "candidate": 24,
+  "round": 8,
+  "tercile": 1,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "6b661b64163077a18d72a6365eda97e980f8ffd2cfc3e3af2f3bb44395a46312",
+  "state": 481
+ },
+ {
+  "game": 22,
+  "deck_seed": 20263022,
+  "profile": "ppo",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "23ea2f84c833665713c6583cca85a01eb6db7a3ce7e596be662a8b397c05954c",
+  "state": 482
+ },
+ {
+  "game": 50,
+  "deck_seed": 20263050,
+  "profile": "ppo",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "f3ff0409d568b9eba6f4b4a2c4e64396d837487d074ff92caa194af00de3840e",
+  "state": 483
+ },
+ {
+  "game": 90,
+  "deck_seed": 20263090,
+  "profile": "ppo",
+  "candidate": 25,
+  "round": 8,
+  "tercile": 1,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "37fe65c2160070a5c7864da4ddd2f52538709e586c0fe5dcc95841b566f4956b",
+  "state": 484
+ },
+ {
+  "game": 94,
+  "deck_seed": 20263094,
+  "profile": "ppo",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f46ec3feba05f267f70fe6d8b68c480137010cc6cad77c265d4ac94e1d3cdf78",
+  "state": 485
+ },
+ {
+  "game": 90,
+  "deck_seed": 20263090,
+  "profile": "ppo",
+  "candidate": 19,
+  "round": 6,
+  "tercile": 1,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "7656e1b84b09a3398b558efaf75ee1d057241f842b0502ef697fa27608b7b4e5",
+  "state": 486
+ },
+ {
+  "game": 48,
+  "deck_seed": 20263048,
+  "profile": "ppo",
+  "candidate": 28,
+  "round": 9,
+  "tercile": 1,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "digest": "05b1bef908a976ef080693dd69f1bfcffa45e0f2e8d4626b9c05f670295c133d",
+  "state": 487
+ },
+ {
+  "game": 30,
+  "deck_seed": 20263030,
+  "profile": "ppo",
+  "candidate": 26,
+  "round": 8,
+  "tercile": 1,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "digest": "e379909d2e4c9f5ae6bc30bb09104db35861086801950e2dfda2c245922bc3e7",
+  "state": 488
+ },
+ {
+  "game": 70,
+  "deck_seed": 20263070,
+  "profile": "ppo",
+  "candidate": 20,
+  "round": 6,
+  "tercile": 1,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "digest": "d1abb1e76c5671a76fc7df9f0e63141fc02036300036ceba75c0d9b04ca315d9",
+  "state": 489
+ },
+ {
+  "game": 58,
+  "deck_seed": 20263058,
+  "profile": "ppo",
+  "candidate": 46,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "33e8acf378a01a9de395fa6db58cfdad9fa245a0bb0ba046241014e2e9664b2d",
+  "state": 490
+ },
+ {
+  "game": 84,
+  "deck_seed": 20263084,
+  "profile": "ppo",
+  "candidate": 36,
+  "round": 12,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "520b67475126489d3ea059acc6328e7ddaeda80abb5fbf1444d05ca79d9b8361",
+  "state": 491
+ },
+ {
+  "game": 52,
+  "deck_seed": 20263052,
+  "profile": "ppo",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "61a0a2bf4683cf7aeea5bcab5cd3152847c9a544f3b7322143662584c0acc690",
+  "state": 492
+ },
+ {
+  "game": 106,
+  "deck_seed": 20263106,
+  "profile": "ppo",
+  "candidate": 35,
+  "round": 11,
+  "tercile": 2,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "b21de2780127de03dc6474217451125702b7f122b601e8ee29fc26406b1e0904",
+  "state": 493
+ },
+ {
+  "game": 14,
+  "deck_seed": 20263014,
+  "profile": "ppo",
+  "candidate": 39,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "0406fe0bc096c59ec9c07933312bfdd0da142e5ddaf58845f706bd520698dbd9",
+  "state": 494
+ },
+ {
+  "game": 54,
+  "deck_seed": 20263054,
+  "profile": "ppo",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "digest": "cce8927c2a99a535c4a86ce05bd66b2f8d3854109c0892f24ef28db416dc0723",
+  "state": 495
+ },
+ {
+  "game": 48,
+  "deck_seed": 20263048,
+  "profile": "ppo",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "9142fc9c81c793b89913c1385928241e09203ddc4cb582462e3f6e24c5e038bb",
+  "state": 496
+ },
+ {
+  "game": 84,
+  "deck_seed": 20263084,
+  "profile": "ppo",
+  "candidate": 45,
+  "round": 15,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "f910811b95fa387022d5e097387dc802aa74778ce7cd034fe3f9fd6f328d4295",
+  "state": 497
+ },
+ {
+  "game": 114,
+  "deck_seed": 20263114,
+  "profile": "ppo",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "51f2778d3b939d2ac4966ebbbb9be351ef8aa47ccb39c3d7f5e9097fbb6c4f5f",
+  "state": 498
+ },
+ {
+  "game": 68,
+  "deck_seed": 20263068,
+  "profile": "ppo",
+  "candidate": 42,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "1501393c6678c060867e5f64b7103c082e7d1018607f25eb0c1918b08a330cd5",
+  "state": 499
+ },
+ {
+  "game": 40,
+  "deck_seed": 20263040,
+  "profile": "ppo",
+  "candidate": 49,
+  "round": 16,
+  "tercile": 2,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "digest": "7afd2f11d8657b83e16a5f1cb3c670db9e8fcbaef70360f5e79e99384b6a7181",
+  "state": 500
+ },
+ {
+  "game": 24,
+  "deck_seed": 20263024,
+  "profile": "ppo",
+  "candidate": 40,
+  "round": 13,
+  "tercile": 2,
+  "selector": 0,
+  "role": 5,
+  "available_roles": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "5ac05834dcf43d1356cf79cf9c910ace39adf384855b9ee75d8459adf3dfd9fb",
+  "state": 501
+ },
+ {
+  "game": 66,
+  "deck_seed": 20263066,
+  "profile": "ppo",
+  "candidate": 44,
+  "round": 14,
+  "tercile": 2,
+  "selector": 1,
+  "role": 5,
+  "available_roles": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "digest": "63917c4ff1769b46aa5b1fe7613b199530a317ceb85db26cad3c8e6509d1df02",
+  "state": 502
+ },
+ {
+  "game": 62,
+  "deck_seed": 20263062,
+  "profile": "ppo",
+  "candidate": 33,
+  "round": 11,
+  "tercile": 2,
+  "selector": 2,
+  "role": 5,
+  "available_roles": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "digest": "fd7efc03d2f7f9a822672546ee9459d1fd3795b17e9057037cb0f90d146cbb26",
+  "state": 503
+ }
+]

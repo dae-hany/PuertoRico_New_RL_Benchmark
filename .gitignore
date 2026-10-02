@@ -8,3 +8,6 @@ __pycache__/
 .idea/
 .DS_Store
 *.swp
+check_reproduction_output/
+figures_tables/output/
+figures_tables/preview/

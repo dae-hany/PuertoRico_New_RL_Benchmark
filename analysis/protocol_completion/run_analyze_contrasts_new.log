@@ -1,0 +1,11 @@
+{"unfinished_rollouts": 0, "craftsman_choice_nonzero": 0, "pass_roles_residual_nonzero": 0, "pass_roles_digest_mismatch": 0, "states": 504, "source_games": 125}
+ppo_new_s0 {'nonsel_total_vp': (0.3164, [0.1124, 0.5121]), 'nonsel_choice_vp': (-0.0166, [-0.1681, 0.1303]), 'nonsel_total_joint': (0.034, [0.0258, 0.0423]), 'sel_total_joint': (-0.0666, [-0.0837, -0.0499])}
+ppo_new_s1 {'nonsel_total_vp': (0.4107, [0.1947, 0.6311]), 'nonsel_choice_vp': (0.0671, [-0.1146, 0.2488]), 'nonsel_total_joint': (0.0286, [0.0203, 0.0368]), 'sel_total_joint': (-0.0563, [-0.0725, -0.04])}
+ppo_new_s2 {'nonsel_total_vp': (0.4915, [0.227, 0.7466]), 'nonsel_choice_vp': (0.0199, [-0.1835, 0.209]), 'nonsel_total_joint': (0.0251, [0.0154, 0.0349]), 'sel_total_joint': (-0.0507, [-0.0703, -0.0312])}
+ppo_new_s3 {'nonsel_total_vp': (0.4824, [0.2783, 0.6889]), 'nonsel_choice_vp': (0.0751, [-0.0763, 0.2247]), 'nonsel_total_joint': (0.0322, [0.0236, 0.0412]), 'sel_total_joint': (-0.0635, [-0.0817, -0.0462])}
+ppo_new_s4 {'nonsel_total_vp': (0.3694, [0.1563, 0.576]), 'nonsel_choice_vp': (-0.0157, [-0.1877, 0.1554]), 'nonsel_total_joint': (0.0261, [0.016, 0.0365]), 'sel_total_joint': (-0.0522, [-0.0731, -0.0319])}
+ppo_mean {'nonsel_total_vp': (0.4141, [0.2531, 0.5767]), 'nonsel_choice_vp': (0.026, [-0.0913, 0.1424]), 'nonsel_total_joint': (0.0292, [0.022, 0.0366]), 'sel_total_joint': (-0.0578, [-0.0726, -0.0437])}
+
+real	0m2.747s
+user	0m2.524s
+sys	0m0.221s

@@ -1,0 +1,123 @@
+{
+ "opponent": "two copies of SP-PPO-0 (champion profile)",
+ "decks": 128,
+ "games_per_policy": 768,
+ "unfinished_games": 0,
+ "replicates": 20000,
+ "rng_seed": 20261014,
+ "status": "exploratory, computed after the results (DEVIATIONS.md D9)",
+ "git_head": "2ac6c09db7bae314b9e06afccb2e0921e432404d",
+ "script_sha256": "fc4c96727237c8b94f0e30cce622a13b26c83807db55210ed6ec640c0935ec5f",
+ "input_sha256": {
+  "paper/revision2/claude/experiments/results/eval_champion/new_standard_s0__champion__intact_d1.json": "d37fe11a926ee066bc23171fe6d2899b48be384758beb72fa27e466bd7d7cbda",
+  "paper/revision2/claude/experiments/results/eval_champion/new_standard_s1__champion__intact_d1.json": "74d7d45f094efb70a376becef6df5dcc7ac451a4eae7a3b91882610b30de22df",
+  "paper/revision2/claude/experiments/results/eval_champion/new_standard_s2__champion__intact_d1.json": "bdd61c60c3205fb3ab712986c5713d357361c21829d085da57f6a375e5bc35c1",
+  "paper/revision2/claude/experiments/results/eval_champion/new_standard_s3__champion__intact_d1.json": "6fe2173298caf56c9bb248558b826b1b7fb9ab6079980946e2cfa6e3595c0074",
+  "paper/revision2/claude/experiments/results/eval_champion/new_standard_s4__champion__intact_d1.json": "f335ae6f6f98049d786da50d266732d7eaafc9c99d230b4889f11b987f866c49",
+  "paper/revision2/claude/experiments/results/eval_champion/new_selector_only_s0__champion__intact_d1.json": "35de0071984a94a244202ba91c0aa2562aee2ec4483342641e39924f35581ae7",
+  "paper/revision2/claude/experiments/results/eval_champion/new_selector_only_s1__champion__intact_d1.json": "15740f569a0369dcf97200e6ff8eec17456d182a7b8b914b356c85bccc9ae3ab",
+  "paper/revision2/claude/experiments/results/eval_champion/new_selector_only_s2__champion__intact_d1.json": "a5b7ac62e8543a7aca0f91594fa3fad7288896d78f7395875eb6907c022dba99",
+  "paper/revision2/claude/experiments/results/eval_champion/new_selector_only_s3__champion__intact_d1.json": "b8e98af0de938203eac4a77777b63f60e40203b8377a0a7a2594e1e8d16fbfe9",
+  "paper/revision2/claude/experiments/results/eval_champion/new_selector_only_s4__champion__intact_d1.json": "f2460be0fa9dec0ac450be889d541707638ecfcb0d9a3a62c74176ade926d1c5",
+  "paper/revision2/claude/experiments/results/eval_champion/new_nonselector_default_s0__champion__intact_d1.json": "6762f155ffb0bd49c94b789aa5c3643fe5980241ae22676c42ec3eaf932756c8",
+  "paper/revision2/claude/experiments/results/eval_champion/new_nonselector_default_s1__champion__intact_d1.json": "22c36e98e1f5e098f7dfd4466caf8f6140e0bd62960e21db95ccf64110d6e1e6",
+  "paper/revision2/claude/experiments/results/eval_champion/new_nonselector_default_s2__champion__intact_d1.json": "7f6647a326b18edbe96cdab90891dbc1d10185cb2a3601e779932a7109d2f30d",
+  "paper/revision2/claude/experiments/results/eval_champion/new_nonselector_default_s3__champion__intact_d1.json": "099a2d3675c50d3accdf64e74176f533612669c3fc379ec1aca51e53fbe3080e",
+  "paper/revision2/claude/experiments/results/eval_champion/new_nonselector_default_s4__champion__intact_d1.json": "97f4e4203b9de1dfd3dba2c8940f007165743d8476e28493e624af197d6b2cb5",
+  "paper/revision2/claude/experiments/results/eval_champion/new_ownphase_default_s0__champion__intact_d1.json": "78ec9eeb135c5f0081631c7273619f64d7fee9906f301ef5086b06ccc437c1f3",
+  "paper/revision2/claude/experiments/results/eval_champion/new_ownphase_default_s1__champion__intact_d1.json": "41d5356a8abd3736cf8e667c4dbc910c82716c2b0fe3abb125e5e35bc002bc15",
+  "paper/revision2/claude/experiments/results/eval_champion/new_ownphase_default_s2__champion__intact_d1.json": "541a32087210bc78cf6bff1657bb1f915d4a0ee3450f031886c7550a2df1ace8",
+  "paper/revision2/claude/experiments/results/eval_champion/new_ownphase_default_s3__champion__intact_d1.json": "074fa02dbdc31aa1a9af101f2a85628047d5e816152d137814fc919139ae0e71",
+  "paper/revision2/claude/experiments/results/eval_champion/new_ownphase_default_s4__champion__intact_d1.json": "d65f4339b3174857d9d7a0ba0cce776e332b2262601887d8e7ab9fe44ad37c2e",
+  "paper/revision2/claude/experiments/results/eval_champion/new_random_phase_s0__champion__intact_d1.json": "8fbbddbf47dea25218e034e626b104005622c8c8185132bee78beb279978a7ae",
+  "paper/revision2/claude/experiments/results/eval_champion/new_random_phase_s1__champion__intact_d1.json": "bcb6a36e00a16839ccff28db4238fca132658b058fdb11d6f76fc51417339eaa",
+  "paper/revision2/claude/experiments/results/eval_champion/new_random_phase_s2__champion__intact_d1.json": "93e01403f7796ee87119be3627de16283822411213b16170ffacb0d8f1f4a335",
+  "paper/revision2/claude/experiments/results/eval_champion/new_random_phase_s3__champion__intact_d1.json": "3d49a6616a7be9fc2e0d13b522194ae81e137170ef20610a4c69e4c364a8bd67",
+  "paper/revision2/claude/experiments/results/eval_champion/new_random_phase_s4__champion__intact_d1.json": "6cf9c5ba0042b1cc97cca3b0f41f75daed061abe4eb411fb231e404b4dbc7ada"
+ },
+ "groups": {
+  "new_standard": {
+   "win": {
+    "estimate": 0.28229166666666666,
+    "ci95": [
+     0.2411458333333333,
+     0.3208333333333333
+    ]
+   }
+  },
+  "new_selector_only": {
+   "win": {
+    "estimate": 0.009895833333333333,
+    "ci95": [
+     0.0026041666666666665,
+     0.01927083333333333
+    ]
+   }
+  },
+  "new_nonselector_default": {
+   "win": {
+    "estimate": 0.026041666666666664,
+    "ci95": [
+     0.016145833333333335,
+     0.03697916666666667
+    ]
+   }
+  },
+  "new_ownphase_default": {
+   "win": {
+    "estimate": 0.0005208333333333333,
+    "ci95": [
+     0.0,
+     0.003125
+    ]
+   }
+  },
+  "new_random_phase": {
+   "win": {
+    "estimate": 0.011458333333333333,
+    "ci95": [
+     0.003645833333333333,
+     0.020833333333333336
+    ]
+   }
+  }
+ },
+ "contrasts": {
+  "new_standard__minus__new_selector_only": {
+   "win": {
+    "estimate": 0.27239583333333334,
+    "ci95": [
+     0.23020833333333326,
+     0.3114583333333334
+    ]
+   }
+  },
+  "new_standard__minus__new_nonselector_default": {
+   "win": {
+    "estimate": 0.25625,
+    "ci95": [
+     0.21354166666666663,
+     0.2958333333333334
+    ]
+   }
+  },
+  "new_nonselector_default__minus__new_ownphase_default": {
+   "win": {
+    "estimate": 0.02552083333333333,
+    "ci95": [
+     0.015625,
+     0.03697916666666666
+    ]
+   }
+  },
+  "new_nonselector_default__minus__new_random_phase": {
+   "win": {
+    "estimate": 0.014583333333333332,
+    "ci95": [
+     0.0015624999999999944,
+     0.028124999999999997
+    ]
+   }
+  }
+ }
+}

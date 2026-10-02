@@ -1,0 +1,59 @@
+{
+ "F2": [
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  },
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ ],
+ "AVA2": [
+  {
+   "kind": "ava"
+  },
+  {
+   "kind": "ava"
+  }
+ ],
+ "O1": [
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_00507904.pt"
+  },
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_00507904.pt"
+  }
+ ],
+ "O2": [
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_01507328.pt"
+  },
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_01507328.pt"
+  }
+ ],
+ "O3": [
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_02506752.pt"
+  },
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_02506752.pt"
+  }
+ ],
+ "O4": [
+  {
+   "kind": "ava"
+  },
+  {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ ]
+}

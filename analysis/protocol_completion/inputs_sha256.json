@@ -1,0 +1,40 @@
+{
+ "programs": {
+  "paper/revision2/claude/experiments/analyze_roles.py": "4dcda3e7cbedc49374ccaeec4981164f1ddcde5b318dee98788e5fa31ea6ec8e",
+  "paper/revision2/claude/experiments/analyze_contrasts.py": "281d9279864fd1004151d27f86033bd0f3dc1b5383123d74d03b704d7ebbfa80",
+  "paper/revision2/claude/experiments/analyze_training.py": "1340fca0b2c4fd98742173ec5a2545634d26c8a19e2bc0fb54669da91984b844",
+  "paper/revision2/claude/experiments/stats.py": "325500cacda5eeb19fb5f6a5d232e3303e0f528481256ea964afd1128940b342",
+  "paper/revision2/claude/experiments/common.py": "0facbebc30a782dcef9ac568ed6a9e6bcbf055352a991cecce328540ba356376",
+  "paper/revision2/claude/experiments/PROTOCOL.md": "21893ff1451a130bef4f6b544157c48530244e6ce30008ac5a9a9ae8dd78c357",
+  "paper/revision2/claude/experiments/DEVIATIONS.md": "83a80d52e8dc0d31cca8b620b4fe64fd4c2e59ec968f26c557a67d639c8344eb"
+ },
+ "inputs": {
+  "role_values/*.jsonl": {
+   "files": 5,
+   "sha256_of_sorted_file_hashes": "cf4d8d890e767bcc5b953583f9e8251a44a5ee55c3c6c1be296759e021454758"
+  },
+  "role_values/choices.json": "5f9ef185136a1c40b07d8d744768cefd78bc9646da6f31951e7fd5a6e33ef769",
+  "contrasts_new/*.jsonl": {
+   "files": 5,
+   "sha256_of_sorted_file_hashes": "231907b1c0479d23ad0046e40a2171b452615820fed75103d5b5fd283ea40fd8"
+  },
+  "bank/index.json": "f303e355388153de5e9147e28ee1b1251525fa4fe2667281fe6594188749d176",
+  "eval_final/*.json": {
+   "files": 213,
+   "sha256_of_sorted_file_hashes": "64e6ee04f1f569dfc95cea81d8335fa7994a17d95a21ec86d46d2c23252b675d"
+  },
+  "eval_champion/*.json": {
+   "files": 36,
+   "sha256_of_sorted_file_hashes": "9ff108c91aadac2224b97383cb9975235534fe8d453809561543dd53a89a2c33"
+  },
+  "eval_curve/*.json": {
+   "files": 501,
+   "sha256_of_sorted_file_hashes": "dc17808bb53ec4fcdbe014a56402e594562209e25160dd2cdc1714e162345e04"
+  }
+ },
+ "outputs_absent_at_commit": {
+  "roles.json": true,
+  "contrasts_new.json": true,
+  "training.json": true
+ }
+}

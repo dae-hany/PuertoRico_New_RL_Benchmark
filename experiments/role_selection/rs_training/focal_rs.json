@@ -1,0 +1,208 @@
+[
+ {
+  "label": "rs_S_s0",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/S_s0/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_S_s1",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/S_s1/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_S_s2",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/S_s2/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_S_s3",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/S_s3/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_S_s4",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/S_s4/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_S_s5",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/S_s5/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_S_s6",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/S_s6/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_S_s7",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/S_s7/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_D_s0",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/D_s0/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_D_s1",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/D_s1/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_D_s2",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/D_s2/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_D_s3",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/D_s3/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_D_s4",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/D_s4/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_D_s5",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/D_s5/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_D_s6",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/D_s6/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_D_s7",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/D_s7/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_Rnd_s0",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/Rnd_s0/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_Rnd_s1",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/Rnd_s1/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_Rnd_s2",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/Rnd_s2/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_Rnd_s3",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/Rnd_s3/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_Rnd_s4",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/Rnd_s4/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_Rnd_s5",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/Rnd_s5/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_Rnd_s6",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/Rnd_s6/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "rs_Rnd_s7",
+  "spec": {
+   "kind": "rs",
+   "learner": "experiments/role_selection/rs_training/runs/Rnd_s7/checkpoints/ckpt_final.pt",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "ref_sppo0",
+  "spec": {
+   "kind": "ppo",
+   "checkpoint": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ },
+ {
+  "label": "ref_random_roles",
+  "spec": {
+   "kind": "random_roles",
+   "inphase": "results/rerun_20260804/std_sp_full_s0/checkpoints/ckpt_final.pt"
+  }
+ }
+]

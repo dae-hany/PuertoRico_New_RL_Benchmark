@@ -1,0 +1,152 @@
+{
+ "bank": "confirm",
+ "scale": "win",
+ "replicates": 20000,
+ "rng_seed": 20261011,
+ "status": "exploratory, added after the confirmatory test (DEVIATIONS.md D9)",
+ "definition": "[Reg_rev_b(g1) - Reg_rev_b(g2)] - [Reg_non_b(g1) - Reg_non_b(g2)]",
+ "git_head": "2ac6c09db7bae314b9e06afccb2e0921e432404d",
+ "script_sha256": "34e59149fa98f0448dbc15a88fa7b55eb9e9ad5b377903b944c9ac77c3d56aa0",
+ "input_sha256": {
+  "./paper/rev2_role_choice/measurements/role_choice/results/confirm_values/ppo_std_s0.jsonl": "a4c043d8dc26e61402cf8a204dbbad412df5a3963fa58bc68651c88024ef5190",
+  "./paper/rev2_role_choice/measurements/role_choice/results/confirm_values/ppo_std_s1.jsonl": "a7c423f44bdcd566fa08cef08f7428c0bef05d0e9d86c02dccc45dd57207625f",
+  "./paper/rev2_role_choice/measurements/role_choice/results/confirm_values/ppo_std_s2.jsonl": "069d481d4c47fd4d6008ad60ee3a5c0775e52a9d9c2043c150073fc9393a2d87",
+  "./paper/rev2_role_choice/measurements/role_choice/results/confirm_values/ppo_std_s3.jsonl": "34f6a58aae9bf273cafe3a32b51f70719ff42ae2d4ef8905ac30a773ca04cd7d",
+  "./paper/rev2_role_choice/measurements/role_choice/results/confirm_values/ppo_std_s4.jsonl": "b13019cb371cd48e503fd071c3a501be143dd7557fe89ca617f46fcf9ff004f8",
+  "./paper/rev2_role_choice/measurements/role_choice/results/choices_confirm.json": "70fe2d5903bbcde91c6ccb67a2fa19a310856e591b690d8f575ca976c2af70f2"
+ },
+ "reproduction": {
+  "arch_selector_only__minus__arch_standard.Reg_rev_A": {
+   "reproduced": {
+    "estimate": 0.028772182254196615,
+    "ci95": [
+     0.01776275507600473,
+     0.040294798178787956
+    ]
+   },
+   "confirm_json": {
+    "estimate": 0.028772182254196615,
+    "ci95": [
+     0.01776275507600473,
+     0.040294798178787956
+    ]
+   }
+  },
+  "arch_selector_only__minus__arch_standard.Reg_non_A": {
+   "reproduced": {
+    "estimate": 0.006544061302681994,
+    "ci95": [
+     -0.002306516394849095,
+     0.015796138551967508
+    ]
+   },
+   "confirm_json": {
+    "estimate": 0.006544061302681994,
+    "ci95": [
+     -0.002306516394849095,
+     0.015796138551967508
+    ]
+   }
+  },
+  "new_selector_only__minus__new_standard.Reg_rev_A": {
+   "reproduced": {
+    "estimate": 0.023491606714628313,
+    "ci95": [
+     0.012520494985050314,
+     0.03458295184790593
+    ]
+   },
+   "confirm_json": {
+    "estimate": 0.023491606714628313,
+    "ci95": [
+     0.012520494985050314,
+     0.03458295184790593
+    ]
+   }
+  },
+  "new_selector_only__minus__new_standard.Reg_non_A": {
+   "reproduced": {
+    "estimate": 0.0060638569604086895,
+    "ci95": [
+     -0.003915016095183427,
+     0.01669454479558714
+    ]
+   },
+   "confirm_json": {
+    "estimate": 0.0060638569604086895,
+    "ci95": [
+     -0.003915016095183427,
+     0.01669454479558714
+    ]
+   }
+  },
+  "new_nonselector_default__minus__new_standard.Reg_rev_D": {
+   "reproduced": {
+    "estimate": 0.015708726238587045,
+    "ci95": [
+     0.004651020904817154,
+     0.026857045955836257
+    ]
+   },
+   "confirm_json": {
+    "estimate": 0.015708726238587045,
+    "ci95": [
+     0.004651020904817154,
+     0.026857045955836257
+    ]
+   }
+  },
+  "new_nonselector_default__minus__new_standard.Reg_non_D": {
+   "reproduced": {
+    "estimate": 0.009834255328273075,
+    "ci95": [
+     0.001211312680769055,
+     0.018047994688764092
+    ]
+   },
+   "confirm_json": {
+    "estimate": 0.009834255328273075,
+    "ci95": [
+     0.001211312680769055,
+     0.018047994688764092
+    ]
+   }
+  }
+ },
+ "contrasts": {
+  "arch_selector_only__minus__arch_standard__A": {
+   "extra_loss_rev": 0.028772182254196615,
+   "extra_loss_non": 0.006544061302681994,
+   "rev_minus_non": {
+    "estimate": 0.02222812095151462,
+    "ci95": [
+     0.00951632866211049,
+     0.03479597569943265
+    ]
+   }
+  },
+  "new_selector_only__minus__new_standard__A": {
+   "extra_loss_rev": 0.023491606714628313,
+   "extra_loss_non": 0.0060638569604086895,
+   "rev_minus_non": {
+    "estimate": 0.017427749754219624,
+    "ci95": [
+     0.006005914702320792,
+     0.02915634140374378
+    ]
+   }
+  },
+  "new_nonselector_default__minus__new_standard__D": {
+   "extra_loss_rev": 0.015708726238587045,
+   "extra_loss_non": 0.009834255328273075,
+   "rev_minus_non": {
+    "estimate": 0.00587447091031397,
+    "ci95": [
+     -0.007713214445131169,
+     0.018558096732562857
+    ]
+   }
+  }
+ },
+ "reproduction_max_abs_difference": 0.0
+}

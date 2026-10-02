@@ -1,0 +1,15 @@
+ppo_std_s0: 50/504 states, 705s
+ppo_std_s0: 100/504 states, 1043s
+ppo_std_s0: 150/504 states, 1386s
+ppo_std_s0: 200/504 states, 1674s
+ppo_std_s0: 250/504 states, 1930s
+ppo_std_s0: 300/504 states, 2192s
+ppo_std_s0: 350/504 states, 2441s
+ppo_std_s0: 400/504 states, 2665s
+ppo_std_s0: 450/504 states, 2873s
+ppo_std_s0: 500/504 states, 3013s
+ppo_std_s0: done in 3024s
+skip ppo_std_s1
+skip ppo_std_s2
+skip ppo_std_s3
+skip ppo_std_s4

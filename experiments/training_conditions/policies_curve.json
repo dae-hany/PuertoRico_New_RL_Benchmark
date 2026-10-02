@@ -1,0 +1,1002 @@
+[
+ {
+  "label": "new_standard_s0_step00507904",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_standard_s0_step01015808",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_standard_s0_step01507328",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_standard_s0_step02015232",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_standard_s0_step02506752",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_standard_s0_step03014656",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_standard_s0_step03506176",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_standard_s0_step04014080",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_standard_s0_step04505600",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_standard_s0_step05013504",
+  "checkpoint": "results/training_conditions/train/standard_s0/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_standard_s1_step00507904",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_standard_s1_step01015808",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_standard_s1_step01507328",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_standard_s1_step02015232",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_standard_s1_step02506752",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_standard_s1_step03014656",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_standard_s1_step03506176",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_standard_s1_step04014080",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_standard_s1_step04505600",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_standard_s1_step05013504",
+  "checkpoint": "results/training_conditions/train/standard_s1/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_standard_s2_step00507904",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_standard_s2_step01015808",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_standard_s2_step01507328",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_standard_s2_step02015232",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_standard_s2_step02506752",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_standard_s2_step03014656",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_standard_s2_step03506176",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_standard_s2_step04014080",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_standard_s2_step04505600",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_standard_s2_step05013504",
+  "checkpoint": "results/training_conditions/train/standard_s2/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_standard_s3_step00507904",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_standard_s3_step01015808",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_standard_s3_step01507328",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_standard_s3_step02015232",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_standard_s3_step02506752",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_standard_s3_step03014656",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_standard_s3_step03506176",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_standard_s3_step04014080",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_standard_s3_step04505600",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_standard_s3_step05013504",
+  "checkpoint": "results/training_conditions/train/standard_s3/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_standard_s4_step00507904",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_standard_s4_step01015808",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_standard_s4_step01507328",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_standard_s4_step02015232",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_standard_s4_step02506752",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_standard_s4_step03014656",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_standard_s4_step03506176",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_standard_s4_step04014080",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_standard_s4_step04505600",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_standard_s4_step05013504",
+  "checkpoint": "results/training_conditions/train/standard_s4/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step00507904",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step01015808",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step01507328",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step02015232",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step02506752",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step03014656",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step03506176",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step04014080",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step04505600",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_selector_only_s0_step05013504",
+  "checkpoint": "results/training_conditions/train/selector_only_s0/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step00507904",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step01015808",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step01507328",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step02015232",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step02506752",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step03014656",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step03506176",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step04014080",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step04505600",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_selector_only_s1_step05013504",
+  "checkpoint": "results/training_conditions/train/selector_only_s1/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step00507904",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step01015808",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step01507328",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step02015232",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step02506752",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step03014656",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step03506176",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step04014080",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step04505600",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_selector_only_s2_step05013504",
+  "checkpoint": "results/training_conditions/train/selector_only_s2/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step00507904",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step01015808",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step01507328",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step02015232",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step02506752",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step03014656",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step03506176",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step04014080",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step04505600",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_selector_only_s3_step05013504",
+  "checkpoint": "results/training_conditions/train/selector_only_s3/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step00507904",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step01015808",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step01507328",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step02015232",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step02506752",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step03014656",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step03506176",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step04014080",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step04505600",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_selector_only_s4_step05013504",
+  "checkpoint": "results/training_conditions/train/selector_only_s4/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step00507904",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step01015808",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step01507328",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step02015232",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step02506752",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step03014656",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step03506176",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step04014080",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step04505600",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_nonselector_default_s0_step05013504",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s0/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step00507904",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step01015808",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step01507328",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step02015232",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step02506752",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step03014656",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step03506176",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step04014080",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step04505600",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_nonselector_default_s1_step05013504",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s1/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step00507904",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step01015808",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step01507328",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step02015232",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step02506752",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step03014656",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step03506176",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step04014080",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step04505600",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_nonselector_default_s2_step05013504",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s2/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step00507904",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step01015808",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step01507328",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step02015232",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step02506752",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step03014656",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step03506176",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step04014080",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step04505600",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_nonselector_default_s3_step05013504",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s3/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step00507904",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step01015808",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step01507328",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step02015232",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step02506752",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step03014656",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step03506176",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step04014080",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step04505600",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_nonselector_default_s4_step05013504",
+  "checkpoint": "results/training_conditions/train/nonselector_default_s4/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step00507904",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step01015808",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step01507328",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step02015232",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step02506752",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step03014656",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step03506176",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step04014080",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step04505600",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_ownphase_default_s0_step05013504",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s0/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step00507904",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step01015808",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step01507328",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step02015232",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step02506752",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step03014656",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step03506176",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step04014080",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step04505600",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_ownphase_default_s1_step05013504",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s1/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step00507904",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step01015808",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step01507328",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step02015232",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step02506752",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step03014656",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step03506176",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step04014080",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step04505600",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_ownphase_default_s2_step05013504",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s2/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step00507904",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step01015808",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step01507328",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step02015232",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step02506752",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step03014656",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step03506176",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step04014080",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step04505600",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_ownphase_default_s3_step05013504",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s3/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step00507904",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step01015808",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step01507328",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step02015232",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step02506752",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step03014656",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step03506176",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step04014080",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step04505600",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_ownphase_default_s4_step05013504",
+  "checkpoint": "results/training_conditions/train/ownphase_default_s4/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step00507904",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step01015808",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step01507328",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step02015232",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step02506752",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step03014656",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step03506176",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step04014080",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step04505600",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_random_phase_s0_step05013504",
+  "checkpoint": "results/training_conditions/train/random_phase_s0/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step00507904",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step01015808",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step01507328",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step02015232",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step02506752",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step03014656",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step03506176",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step04014080",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step04505600",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_random_phase_s1_step05013504",
+  "checkpoint": "results/training_conditions/train/random_phase_s1/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step00507904",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step01015808",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step01507328",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step02015232",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step02506752",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step03014656",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step03506176",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step04014080",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step04505600",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_random_phase_s2_step05013504",
+  "checkpoint": "results/training_conditions/train/random_phase_s2/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step00507904",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step01015808",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step01507328",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step02015232",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step02506752",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step03014656",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step03506176",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step04014080",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step04505600",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_random_phase_s3_step05013504",
+  "checkpoint": "results/training_conditions/train/random_phase_s3/checkpoints/ckpt_05013504.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step00507904",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_00507904.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step01015808",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_01015808.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step01507328",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_01507328.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step02015232",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_02015232.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step02506752",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_02506752.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step03014656",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_03014656.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step03506176",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_03506176.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step04014080",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_04014080.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step04505600",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_04505600.pt"
+ },
+ {
+  "label": "new_random_phase_s4_step05013504",
+  "checkpoint": "results/training_conditions/train/random_phase_s4/checkpoints/ckpt_05013504.pt"
+ }
+]
