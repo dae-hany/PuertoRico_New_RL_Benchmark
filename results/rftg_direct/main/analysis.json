@@ -1,0 +1,190 @@
+{
+  "stage": "main",
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261004,
+  "resampling_unit": "source_game",
+  "weighting": "equal eligible candidate-state pairs; equal eligible rank states",
+  "counts": {
+    "source_games": 2048,
+    "states": 7672,
+    "branches": 30688,
+    "source_unfinished": 19,
+    "branch_unfinished": 296,
+    "eligible_pairs": 12479,
+    "completed_pairs": 12329,
+    "changed_placements": 5253,
+    "shared_pairs": 2865,
+    "rank_states": 4807,
+    "rank_resolved": 4705,
+    "strict_reversals": 27,
+    "selector_win_up": 374,
+    "selector_win_down": 795,
+    "rank_best_sets_changed": 708
+  },
+  "phase_counts": {
+    "3": {
+      "pairs": 6820,
+      "completed": 6734,
+      "changed": 2190,
+      "up": 179,
+      "down": 269
+    },
+    "5": {
+      "pairs": 5659,
+      "completed": 5595,
+      "changed": 3063,
+      "up": 195,
+      "down": 526
+    }
+  },
+  "states_by_round": {
+    "3": 2048,
+    "6": 2048,
+    "9": 2037,
+    "12": 1539
+  },
+  "metrics": {
+    "selector_difference": {
+      "bounds": [
+        -0.043753505889895024,
+        -0.024681464860966423
+      ],
+      "denominator": 12479,
+      "outer95": [
+        -0.050032125941766564,
+        -0.01858731573029978
+      ]
+    },
+    "opponent_difference": {
+      "bounds": [
+        0.024681464860966423,
+        0.043753505889895024
+      ],
+      "denominator": 12479,
+      "outer95": [
+        0.018640502764729883,
+        0.04998874924233196
+      ]
+    },
+    "develop_difference": {
+      "bounds": [
+        -0.02404692082111437,
+        -0.0030791788856304987
+      ],
+      "denominator": 6820,
+      "outer95": [
+        -0.030855174025774444,
+        0.003663540445486518
+      ]
+    },
+    "settle_difference": {
+      "bounds": [
+        -0.06750309241915532,
+        -0.050715674147375864
+      ],
+      "denominator": 5659,
+      "outer95": [
+        -0.07792672028596961,
+        -0.04051429044665698
+      ]
+    },
+    "win_changed": {
+      "bounds": [
+        0.09367737799503165,
+        0.10569757192082699
+      ],
+      "denominator": 12479,
+      "outer95": [
+        0.0877682280192246,
+        0.1122213053282096
+      ]
+    },
+    "placement_changed": {
+      "bounds": [
+        0.42094719128135266,
+        0.42094719128135266
+      ],
+      "denominator": 12479,
+      "outer95": [
+        0.41047817973620593,
+        0.43136208116621205
+      ]
+    },
+    "vp_margin_difference": {
+      "bounds": [
+        -0.6802660394192555,
+        -0.6802660394192555
+      ],
+      "denominator": 12329,
+      "outer95": [
+        -0.7724364746618491,
+        -0.5912476907988758
+      ]
+    },
+    "strict_reversal": {
+      "bounds": [
+        0.005616808820470148,
+        0.026835864364468484
+      ],
+      "denominator": 4807,
+      "outer95": [
+        0.003575917252923765,
+        0.032827784729793884
+      ]
+    },
+    "conditional_choice_loss": {
+      "bounds": [
+        0.042126066153526105,
+        0.06334512169752445
+      ],
+      "denominator": 4807,
+      "outer95": [
+        0.03763440860215054,
+        0.07038124680339801
+      ]
+    }
+  },
+  "pilot_cluster_influence_sd": 0.1432685589217651,
+  "first_strict_reversal_examples": [
+    {
+      "seed": 20270099,
+      "round": 6,
+      "opponent_action": 7,
+      "S": [
+        1,
+        0
+      ],
+      "D": [
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 20270116,
+      "round": 9,
+      "opponent_action": 8,
+      "S": [
+        0,
+        1
+      ],
+      "D": [
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 20270249,
+      "round": 6,
+      "opponent_action": 7,
+      "S": [
+        1,
+        0
+      ],
+      "D": [
+        0,
+        1
+      ]
+    }
+  ],
+  "partial_game_winners_used": false
+}

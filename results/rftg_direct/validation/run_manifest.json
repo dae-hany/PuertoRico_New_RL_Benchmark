@@ -1,0 +1,47 @@
+{
+  "stage": "validation",
+  "started_at": "2026-10-04T03:56:34.175429+09:00",
+  "binary_sha256": "da6493ceaf3f8ab476db0ea3950d6d2ffef2dfe757e4be2141b3f6d95e96a359",
+  "protocol_sha256": "a1ba0b446de5e73e131507fbe1941a2dca9d98b93423bcf05536b3390326f459",
+  "source_hashes": {
+    "build_direct.py": "0ebfc058c19698520d6433756e21de050997e14dc9dc67fcbaec215d2bd5a14a",
+    "rftg_direct.c": "b4dc2486d62e6480b40c14924543a3367a1e56f274ca55432b2a511e5d7eb57f",
+    "run_stage.py": "b96d23b4a3c2fd2707b13e7048776ed44b4e3386cb34cf465dfb21439068e2f7"
+  },
+  "tasks": [
+    [
+      "seat0_order0",
+      20267000,
+      8,
+      0,
+      1,
+      0
+    ],
+    [
+      "seat0_order1",
+      20267000,
+      8,
+      0,
+      1,
+      1
+    ],
+    [
+      "seat1_order0",
+      20267000,
+      8,
+      1,
+      1,
+      0
+    ],
+    [
+      "seat1_order1",
+      20267000,
+      8,
+      1,
+      1,
+      1
+    ]
+  ],
+  "workers": 4,
+  "training": false
+}

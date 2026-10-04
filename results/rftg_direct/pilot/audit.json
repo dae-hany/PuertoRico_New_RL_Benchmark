@@ -1,0 +1,24 @@
+{
+  "stage": "pilot",
+  "passed": true,
+  "source_games": 16,
+  "states": 57,
+  "branches": 228,
+  "unfinished_branches": 1,
+  "checks": {
+    "branch_families": 114,
+    "shared_phase_controls": 20,
+    "unchanged_no_placement_controls": 70,
+    "original_choice_controls": 0,
+    "repeated_standard_controls": 0
+  },
+  "elapsed_seconds": 8.150359281999954,
+  "completed_at": "2026-10-04T04:00:35.614738+09:00",
+  "runs": [
+    {
+      "name": "pilot",
+      "seconds": 8.134135167000068,
+      "sha256": "2aedfe9a5d2675638c30551ac38e56bff64a4eab8a0aedd21bf29b5cd90049b5"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "stage": "pilot",
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261004,
+  "resampling_unit": "source_game",
+  "weighting": "equal eligible candidate-state pairs; equal eligible rank states",
+  "counts": {
+    "source_games": 16,
+    "states": 57,
+    "branches": 228,
+    "source_unfinished": 0,
+    "branch_unfinished": 1,
+    "eligible_pairs": 94,
+    "completed_pairs": 93,
+    "changed_placements": 44,
+    "shared_pairs": 20,
+    "rank_states": 37,
+    "rank_resolved": 36,
+    "strict_reversals": 0,
+    "selector_win_up": 3,
+    "selector_win_down": 5,
+    "rank_best_sets_changed": 6
+  },
+  "phase_counts": {
+    "3": {
+      "pairs": 50,
+      "completed": 49,
+      "changed": 19,
+      "up": 2,
+      "down": 2
+    },
+    "5": {
+      "pairs": 44,
+      "completed": 44,
+      "changed": 25,
+      "up": 1,
+      "down": 3
+    }
+  },
+  "states_by_round": {
+    "3": 16,
+    "6": 16,
+    "9": 16,
+    "12": 9
+  },
+  "metrics": {
+    "selector_difference": {
+      "bounds": [
+        -0.02127659574468085,
+        -0.010638297872340425
+      ],
+      "denominator": 94,
+      "outer95": [
+        -0.07001470588235294,
+        0.04395604395604396
+      ]
+    },
+    "opponent_difference": {
+      "bounds": [
+        0.02127659574468085,
+        0.031914893617021274
+      ],
+      "denominator": 94,
+      "outer95": [
+        -0.030612244897959183,
+        0.07608695652173914
+      ]
+    },
+    "develop_difference": {
+      "bounds": [
+        0.0,
+        0.02
+      ],
+      "denominator": 50,
+      "outer95": [
+        -0.06,
+        0.08695652173913043
+      ]
+    },
+    "settle_difference": {
+      "bounds": [
+        -0.045454545454545456,
+        -0.045454545454545456
+      ],
+      "denominator": 44,
+      "outer95": [
+        -0.13333333333333333,
+        0.043478260869565216
+      ]
+    },
+    "win_changed": {
+      "bounds": [
+        0.0851063829787234,
+        0.09574468085106383
+      ],
+      "denominator": 94,
+      "outer95": [
+        0.029404625928041127,
+        0.1619047619047619
+      ]
+    },
+    "placement_changed": {
+      "bounds": [
+        0.46808510638297873,
+        0.46808510638297873
+      ],
+      "denominator": 94,
+      "outer95": [
+        0.35353535353535354,
+        0.5757575757575758
+      ]
+    },
+    "vp_margin_difference": {
+      "bounds": [
+        -0.7741935483870968,
+        -0.7741935483870968
+      ],
+      "denominator": 93,
+      "outer95": [
+        -1.8279569892473118,
+        0.1919507575757548
+      ]
+    },
+    "strict_reversal": {
+      "bounds": [
+        0.0,
+        0.02702702702702703
+      ],
+      "denominator": 37,
+      "outer95": [
+        0.0,
+        0.09375
+      ]
+    },
+    "conditional_choice_loss": {
+      "bounds": [
+        0.04054054054054054,
+        0.06756756756756757
+      ],
+      "denominator": 37,
+      "outer95": [
+        0.0,
+        0.1388888888888889
+      ]
+    }
+  },
+  "pilot_cluster_influence_sd": 0.11594423034395845,
+  "first_strict_reversal_examples": [],
+  "partial_game_winners_used": false
+}

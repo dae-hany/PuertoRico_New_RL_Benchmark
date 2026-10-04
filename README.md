@@ -17,6 +17,7 @@ In Puerto Rico, the player who selects a role gives every other player an opport
 | `run_web_game.py`, `static/` | A browser interface for playing against the agents |
 | `experiments/` | The scripts that ran the experiments of the paper (table below) |
 | `experiments/role_selection/` | The role-selection experiments of the final revision, with their results (`experiments/role_selection/README.md`) |
+| `experiments/rftg_direct/` | Fixed-policy measurements of one granted phase in Race for the Galaxy, with validated branching and a separate pilot/main protocol |
 | `analysis/` | Analysis scripts and their outputs (`summary.json` in each folder) |
 | `figures_tables/` | Scripts that regenerate the figures and tables of the paper, and the manuscript's own tables and figures in `figures_tables/reference/` |
 | `results/` | The result files behind every reported number |
@@ -67,6 +68,8 @@ venv/bin/python figures_tables/make_figures.py                # Supplementary Fi
 venv/bin/python figures_tables/make_role_choice.py            # Supplementary Fig. S7
 venv/bin/python analysis/paper_numbers/compute.py             # numbers printed by no table or figure
 venv/bin/python analysis/role_selection_numbers.py            # numbers of the role-selection experiments
+venv/bin/python experiments/rftg_direct/analyze.py main        # direct RftG effects and conditional phase preferences
+venv/bin/python figures_tables/make_rftg_direct.py             # Supplementary Table S35
 ```
 
 The table and figure scripts write to `figures_tables/output/`. Each folder of `analysis/` holds one analysis and its output, `experiments/role_selection/README.md` lists the analyses of the role-selection experiments, and `docs/PAPER_MAP.md` lists which file and script give each number of the paper.
@@ -81,6 +84,7 @@ The table and figure scripts write to `figures_tables/output/`. Each folder of `
 | §VII-B | Strength ladders | `experiments/run_xi_ladder_rev4.sh`, `run_xi_rev4_anchors*.sh`, `run_xi_rev4_yardstick*.sh` | `results/xi_ladder_rev4/`, `results/xi_ladder_rev4_ppoyard/` | CPU hours |
 | §VII-C, §VII-D | Role selection under three versions of a phase, on two state banks | `experiments/role_selection/role_choice/run_stage_a.sh` (`make_bank.py`, `run_branch.py`, `record_choices.py`) | `experiments/role_selection/role_choice/results/` | many CPU hours with 36 to 64 workers |
 | §VII-C | Rollout-based selectors | `experiments/role_selection/rollout_selector/rollout_selector.py` | `experiments/role_selection/rollout_selector/results/` | CPU hours |
+| §VII-C, Supp. §25 | Direct RftG opportunity measurements | `experiments/rftg_direct/` (see its README) | `results/rftg_direct/` | about 5 minutes with four workers on Ryzen 7 7800X3D / WSL2 Ubuntu; analysis takes seconds |
 | §VII-D | Role-selection learners (RS-S, RS-D, RS-Rnd) | `experiments/role_selection/rs_training/run_rs.sh` (`pilot_rs.py`, `train_rs.py`), then `experiments/role_selection/eval_matches.py` | `experiments/role_selection/rs_training/` | about 7 CPU hours per learner with two threads (24 learners) |
 | §VII-E | Lesion, its controls, and the training-condition experiment | `experiments/training_conditions/run_all.sh` | `results/training_conditions/` | about 3 CPU hours per training run (25 runs) |
 | §VII-E | Intermediate opponents | `experiments/role_selection/eval_matches.py` with `experiments/role_selection/opponent_ladder/focal_main.json` and `opponents.json` | `experiments/role_selection/opponent_ladder/results/` | CPU hours |

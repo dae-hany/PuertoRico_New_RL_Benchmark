@@ -1,0 +1,47 @@
+{
+  "engine_commit": "eedc94a6ae2b5b582d7989d9df74b6d4fd881d47",
+  "upstream_sha256": {
+    "rftg.h": "676d0a1b42011b2c9e22bf923224b4a0168e435a788690945d57f81c5779681c",
+    "net.h": "6257f552921ec3ccb1fbc8475d8bdf8316cfec28a3a1e04bfba723ce90ee77e4",
+    "engine.c": "84dc4f337d73e8ba6a56cbaa88e73176bd204026758bca7187f83f50843a325f",
+    "init.c": "2fd8e5044b1481ef49241577b426ebdcd36d58ae57fbcc5eef127d0b12041b1b",
+    "ai.c": "d3e76c4f804f3f57145ffe1b77495a62bd78a0eb83c6d8a522ed4b72875250a3",
+    "net.c": "ce8ec419133d7402a4eb54c676c4a4ce437a089d1bcdf5d04c88377240beb838",
+    "cards.txt": "f489a8c6b39408b14c43567a3f2f7841eb693ff92cb37fd61f2113e342b40799",
+    "COPYING": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c",
+    "AUTHORS": "2b12d0ed8076c58eb181f6a8bfa5bd87d2e7067f2b04d796cb50efb671f2a5b9",
+    "README": "17705bb663c735b0281b9c3ca4922458bbbe8518c31b7df804fd04999b575dea",
+    "network/rftg.eval.0.2.net": "58eecd7f1e9eada45552fcd65341a94cdf5c7ebb49b14834ea63df7f86e9c7d5",
+    "network/rftg.role.0.2.net": "5b3c61b00492cfd91e06f1b499abd9df240ec801ce71ead1a0037866086841d6"
+  },
+  "source_sha256": {
+    "rftg_direct.c": "b4dc2486d62e6480b40c14924543a3367a1e56f274ca55432b2a511e5d7eb57f",
+    "build_direct.py": "0ebfc058c19698520d6433756e21de050997e14dc9dc67fcbaec215d2bd5a14a"
+  },
+  "released_harness_sha256": "0eb3580c5b3aa1032bd0111fcdc4197eb8179c6c5756813906daddac957c1467",
+  "generated_engine_sha256": "3b69bb6e5370271ede264574916eae35b9c02e113b5881dc59fd479fafeff5c9",
+  "generated_ai_sha256": "1bddce460ef112853d8ea8af65ed500d65c644286fb7ab118ee12f2c6a019d5a",
+  "executable_sha256": "da6493ceaf3f8ab476db0ea3950d6d2ffef2dfe757e4be2141b3f6d95e96a359",
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "python": "3.12.3",
+  "numpy": "2.5.3",
+  "scipy_for_legacy_table_checks": "1.18.1",
+  "operating_system": "WSL2 Ubuntu 24.04",
+  "processor": "AMD Ryzen 7 7800X3D",
+  "workers": 4,
+  "compile_options": [
+    "-O2",
+    "-std=gnu99",
+    "-Wall",
+    "-lm"
+  ],
+  "validation": "validation/audit.json",
+  "pilot": "pilot/audit.json",
+  "main": "main/audit.json",
+  "reanalysis_and_generated_tables_verified": true,
+  "windows_ubuntu_analysis_identical": true,
+  "standalone_case_replay_identical": true,
+  "case_replay_seed": 20270099,
+  "original_upstream_sources_modified": false,
+  "engine_hook_only_in_generated_build_copy": true
+}

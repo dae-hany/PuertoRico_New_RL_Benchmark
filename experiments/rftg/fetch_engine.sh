@@ -12,7 +12,7 @@ python3 - <<'PY'
 import hashlib, json, shutil
 m = json.load(open("upstream_manifest.json"))
 for name, digest in m["upstream_sha256"].items():
-    shutil.copyfile(f"vendor/rftg_src/{name}", f"vendor/rftg/{name}")
+    shutil.copyfile(f"vendor/rftg_src/src/{name}", f"vendor/rftg/{name}")
     got = hashlib.sha256(open(f"vendor/rftg/{name}", "rb").read()).hexdigest()
     assert got == digest, (name, got)
 print("engine files verified:", len(m["upstream_sha256"]))

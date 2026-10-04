@@ -62,6 +62,7 @@ Section numbers are those of the final manuscript: §VI-C and §VI-D describe th
 | Deviations | §18 | — | `docs/DEVIATIONS_REV2.md` | ok |
 | Formal statements and proofs | §19–§23 | — | — | ok (text) |
 | AVA | §24 | code | `agents/action_value_agent.py`, `agents/AVA_REFERENCE.md` | ok (code) |
+| Direct RftG outcomes and conditional candidate preference, Table S35 | §25; main §VII-C | `results/rftg_direct/main/` | `experiments/rftg_direct/analyze.py main`; `figures_tables/make_rftg_direct.py` | fixed protocol after separate pilot; full-state conditional scope |
 
 ## Code of the experiments
 
@@ -72,6 +73,7 @@ Section numbers are those of the final manuscript: §VI-C and §VI-D describe th
 | Ξ measurement and ladders | `xi_measure.py`, `experiments/run_xi_*.sh` | `analysis/analyze_xi_rev4.py` |
 | Training conditions (S, A, N, O, R) | `experiments/training_conditions/train_conditions.py`, `run_all.sh` | `experiments/training_conditions/eval_conditions.py` |
 | Race for the Galaxy | `experiments/rftg/{fetch_engine.sh, build.py, rftg_lab.c, run_e5.sh}` (engine fetched at commit eedc94a) | same |
+| Direct Race for the Galaxy measurement | `experiments/rftg_direct/{build_direct.py, rftg_direct.c, run_stage.py}`; protocols in `docs/PROTOCOL_RFTG_DIRECT*.md` | `experiments/rftg_direct/analyze.py`; no training |
 | Other measurements of the training-condition protocol (E1, E2, E2b, E4) | `experiments/training_conditions/{phase_bank.py, phase_contrasts.py, role_values.py, run_other_estimands.sh}` | `experiments/training_conditions/analyze_{archived_curves,contrasts,roles}.py` |
 | Role selection under three versions of a phase | `RS/role_choice/{make_bank.py, run_branch.py, record_choices.py, run_stage_a.sh}` | `RS/role_choice/analyze.py` |
 | Role-selection learners | `RS/rs_training/{pilot_rs.py, train_rs.py, run_rs.sh}` | `RS/eval_matches.py`, `RS/analyze_matches.py` |

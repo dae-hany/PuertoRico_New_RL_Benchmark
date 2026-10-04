@@ -40,6 +40,7 @@ ENV = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
 
 # (script and arguments, output file it rewrites); run from the repository root
 QUICK = [
+    (["experiments/rftg_direct/analyze.py", "main"], "results/rftg_direct/main/analysis.json"),
     (["analysis/behavior/analyze.py"], "analysis/behavior/summary.json"),
     (["analysis/h2_reanalysis/analyze.py"], "analysis/h2_reanalysis/summary.json"),
     (["analysis/ladder_reanalysis/analyze.py"], "analysis/ladder_reanalysis/summary.json"),
@@ -158,6 +159,9 @@ def check_tables(results):
         proc = run(["analysis/rank_table/analyze.py", str(Path(tmp) / "tab_rank.tex")])
         if proc.returncode != 0:
             results.append(("FAIL", "analysis/rank_table/analyze.py", proc.stderr.strip()[-200:]))
+        proc = run(["figures_tables/make_rftg_direct.py"], env=env)
+        if proc.returncode != 0:
+            results.append(("FAIL", "figures_tables/make_rftg_direct.py", proc.stderr.strip()[-200:]))
         for ref in sorted(REF_TABLES.glob("*.tex")):
             new = Path(tmp) / ref.name
             if not new.exists():

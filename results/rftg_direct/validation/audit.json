@@ -1,0 +1,41 @@
+{
+  "stage": "validation",
+  "passed": true,
+  "source_games": 16,
+  "states": 58,
+  "branches": 406,
+  "unfinished_branches": 0,
+  "checks": {
+    "branch_families": 116,
+    "shared_phase_controls": 22,
+    "unchanged_no_placement_controls": 86,
+    "original_choice_controls": 58,
+    "repeated_standard_controls": 116,
+    "released_baseline_matches": 16,
+    "reverse_order_identical": true
+  },
+  "elapsed_seconds": 5.681299459999991,
+  "completed_at": "2026-10-04T03:56:39.875249+09:00",
+  "runs": [
+    {
+      "name": "seat0_order0",
+      "seconds": 5.630499302999851,
+      "sha256": "4a9d6390fe3e3df4999a5e94c8361bf6f71b298754774f8a0f14af8c74eef789"
+    },
+    {
+      "name": "seat0_order1",
+      "seconds": 5.581197096999858,
+      "sha256": "4d7bb634bdf021b9883bcbe3fd72f60d1bccdd7b489d5e022f0f6b1fae952aed"
+    },
+    {
+      "name": "seat1_order0",
+      "seconds": 5.57996534699987,
+      "sha256": "92be3893b4b53a2d1562ddc30a52f241629372c8d6b76a0381f982e55c6caf5d"
+    },
+    {
+      "name": "seat1_order1",
+      "seconds": 5.580148021000014,
+      "sha256": "01ecb0196d65216567ae4718a6d9d27017de118f1494b4f9ba4570b1596381e8"
+    }
+  ]
+}

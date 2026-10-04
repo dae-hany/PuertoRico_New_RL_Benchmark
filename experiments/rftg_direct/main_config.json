@@ -1,0 +1,7 @@
+{
+  "first_seed": 20270000,
+  "source_games": 2048,
+  "batch_size": 32,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261004
+}
