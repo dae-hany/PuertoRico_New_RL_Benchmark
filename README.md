@@ -1,6 +1,6 @@
 # Puerto Rico: A Reinforcement Learning Benchmark with Action Opportunity Externality
 
-This repository contains the environment, the agents, the experiment scripts, and the result files of the paper *Puerto Rico: A Reinforcement Learning Benchmark with Action Opportunity Externality*. It is anonymized for review.
+This repository contains the environment, the agents, the experiment scripts, and the result files of the paper *Puerto Rico: A Reinforcement Learning Benchmark with Action Opportunity Externality*. It is maintained by 최대한 ([dae-hany](https://github.com/dae-hany)), Chonnam National University.
 
 In Puerto Rico, the player who selects a role gives every other player an opportunity to act in that phase. The paper calls this structure an **action opportunity externality (AOE)**. The repository provides the three-player game as a multi-agent environment, a variant in which only the selecting player acts (the **AOE ablation**), and everything needed to regenerate the figures, tables, and numbers of the paper and its Supplementary Material.
 
